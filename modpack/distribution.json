@@ -560,6 +560,26 @@
           }
         },
         {
+          "id": "modpack.main-forge:mekanismempowered:e2f79a0a",
+          "name": "MekanismEmpowered-20.1-1.3.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 212803,
+            "MD5": "e2f79a0aa52ffa5a19ceb31a77a51d8b",
+            "url": "https://mediafilez.forgecdn.net/files/8433/968/MekanismEmpowered-20.1-1.3.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:mekanismempoweredcore:257203f1",
+          "name": "MekanismEmpoweredCore-20.1-1.3.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 468956,
+            "MD5": "257203f106caf1037d6b3ee998b0baac",
+            "url": "https://mediafilez.forgecdn.net/files/8433/969/MekanismEmpoweredCore-20.1-1.3.1.jar"
+          }
+        },
+        {
           "id": "modpack.main-forge:mekanismgenerators:5ecedb27",
           "name": "MekanismGenerators-1.20.1-10.4.16.80",
           "type": "ForgeMod",
@@ -577,6 +597,16 @@
             "size": 216415,
             "MD5": "a80ed62bfb5638eef5a18471e3fca528",
             "url": "https://cdn.modrinth.com/data/TXcBL9V3/versions/WjsK3QoO/MekanismPipezFix-1.20.1-1.0.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:mekanismspectatormodule:61789299",
+          "name": "MekanismSpectatorModule-1.20.1-1.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 14820,
+            "MD5": "617892992cbdd09837b3e071d2eb9e1b",
+            "url": "https://mediafilez.forgecdn.net/files/6369/802/MekanismSpectatorModule-1.20.1-1.2.jar"
           }
         },
         {
@@ -617,6 +647,16 @@
             "size": 2233413,
             "MD5": "6c2b6b72de2b8641bd1ca82556b62ae2",
             "url": "https://cdn.modrinth.com/data/7tl2Pt3c/versions/1IR2M8cY/MythicBotany-1.20.1-4.0.4.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:nesm:557928fd",
+          "name": "NESM-1.20.1-1.0.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 62318,
+            "MD5": "557928fd0bc39f75fa899c67d1ae003e",
+            "url": "https://mediafilez.forgecdn.net/files/7273/546/NESM-1.20.1-1.0.1.jar"
           }
         },
         {
@@ -730,6 +770,16 @@
           }
         },
         {
+          "id": "modpack.main-forge:apothic_infnite:ee73cbeb",
+          "name": "apothic_infnite-2000.000007-all",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 693016,
+            "MD5": "ee73cbeb2978bbd0fa7352480f9a7035",
+            "url": "https://mediafilez.forgecdn.net/files/8569/361/apothic_infnite-2000.000007-all.jar"
+          }
+        },
+        {
           "id": "modpack.main-forge:appliedenergistics:5883aefc",
           "name": "appliedenergistics2-forge-15.4.12",
           "type": "ForgeMod",
@@ -747,6 +797,16 @@
             "size": 580602,
             "MD5": "76b40d407b6bf0257dd1dab6d3d395d5",
             "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:aster_risk:de88a315",
+          "name": "aster_risk-1.5.1-forge-1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1918165,
+            "MD5": "de88a315420fd3cdf48a224ba6e7f7b6",
+            "url": "https://mediafilez.forgecdn.net/files/8704/648/aster_risk-1.5.1-forge-1.20.1.jar"
           }
         },
         {
@@ -837,6 +897,16 @@
             "size": 245643,
             "MD5": "dd13eed6de02864d464437c640ff7452",
             "url": "https://cdn.modrinth.com/data/WrpuIfhw/versions/7fc0hJN6/corpse-forge-1.20.1-1.0.23.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:crazyenchant:c25ef60f",
+          "name": "crazyenchant-1.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 82271,
+            "MD5": "c25ef60ffcbf5b890f841159e1efae7e",
+            "url": "https://mediafilez.forgecdn.net/files/8271/832/crazyenchant-1.1.0.jar"
           }
         },
         {
@@ -937,6 +1007,26 @@
             "size": 123034,
             "MD5": "f52f538207a4829d7060550092ce2383",
             "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:ftb-library-forge:9de2c769",
+          "name": "ftb-library-forge-2001.2.13",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 780558,
+            "MD5": "9de2c76938392445e735a98b352da9d4",
+            "url": "https://mediafilez.forgecdn.net/files/8226/927/ftb-library-forge-2001.2.13.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:ftb-ultimine-forge:a96e4705",
+          "name": "ftb-ultimine-forge-2001.1.8",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 129653,
+            "MD5": "a96e4705c8ce3bcac03608153ecceb05",
+            "url": "https://mediafilez.forgecdn.net/files/7880/472/ftb-ultimine-forge-2001.1.8.jar"
           }
         },
         {
@@ -1090,6 +1180,16 @@
           }
         },
         {
+          "id": "modpack.main-forge:mekanism_easy_dust:ad6a179b",
+          "name": "mekanism_easy_dust-1.0.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 33513,
+            "MD5": "ad6a179ba1899512f9766483ea1c6e56",
+            "url": "https://mediafilez.forgecdn.net/files/7210/647/mekanism_easy_dust-1.0.0.jar"
+          }
+        },
+        {
           "id": "modpack.main-forge:mekanism_enchantable-forge:d4f84e1b",
           "name": "mekanism_enchantable-forge-1.20.1-v0.1.3",
           "type": "ForgeMod",
@@ -1110,6 +1210,46 @@
           }
         },
         {
+          "id": "modpack.main-forge:mekanism_optimizer:50b82864",
+          "name": "mekanism_optimizer-1.20.1-1.4.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 836350,
+            "MD5": "50b8286491a9484c40b746bbb35e7c8e",
+            "url": "https://mediafilez.forgecdn.net/files/9394/800/mekanism_optimizer-1.20.1-1.4.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:mekanism_the_valine:7a901411",
+          "name": "mekanism_the_valine-1.20.1-1.0.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 9333,
+            "MD5": "7a901411dea3ee44fa32927948eb3979",
+            "url": "https://mediafilez.forgecdn.net/files/8097/269/mekanism_the_valine-1.20.1-1.0.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:mekanismcardboardtooltip-forge:fca91817",
+          "name": "mekanismcardboardtooltip-forge-1.20.1-1.4.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 24192,
+            "MD5": "fca918174c06823af03d56d1112e16df",
+            "url": "https://mediafilez.forgecdn.net/files/5299/534/mekanismcardboardtooltip-forge-1.20.1-1.4.0.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:mekccupgrades:c570cb13",
+          "name": "mekccupgrades-1.5.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 181517,
+            "MD5": "c570cb13fad0e45078a8788ad72d2999",
+            "url": "https://mediafilez.forgecdn.net/files/8093/792/mekccupgrades-1.5.0.jar"
+          }
+        },
+        {
           "id": "modpack.main-forge:mezz_config:89d8d8f4",
           "name": "mezz_config-1.20.1-forge-0.7.1",
           "type": "ForgeMod",
@@ -1117,6 +1257,16 @@
             "size": 387068,
             "MD5": "89d8d8f4b587c5a64cd9d2f5fab0dddd",
             "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/wcPo3ErK/mezz_config-1.20.1-forge-0.7.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:mlrm:fa02a933",
+          "name": "mlrm-1.20.1-1.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 21101,
+            "MD5": "fa02a9338840c09da75efd973b44a8ef",
+            "url": "https://mediafilez.forgecdn.net/files/6229/445/mlrm-1.20.1-1.2.jar"
           }
         },
         {
