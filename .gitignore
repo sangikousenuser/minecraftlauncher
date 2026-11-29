@@ -9,4 +9,5 @@
 .DS_Store
 
 # CurseForge 限定などで公開リポジトリから再配布しない MOD（--relink で公式 URL に切り替える）
-/modpack/files/mods/
+/modpack/files/mods/*
+!/modpack/files/mods/compatfix-1.8.0.jar
