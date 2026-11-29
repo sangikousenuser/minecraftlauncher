@@ -1030,6 +1030,16 @@
           }
         },
         {
+          "id": "modpack.main-forge:kotlin-for-forge:4.12.0",
+          "name": "Kotlin for Forge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 7442998,
+            "MD5": "d6a40dede74edbe646b34a1bafd53b4d",
+            "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/Zsh14XeQ/kotlinforforge-4.12.0-all.jar"
+          }
+        },
+        {
           "id": "modpack.main-forge:l:39a20693",
           "name": "l2complements-2.6.1",
           "type": "ForgeMod",
