@@ -18,6 +18,8 @@ win:
   target: 
     - target: 'nsis'
       arch: 'x64'
+  # README のダウンロードリンクが常に最新を指すよう、ファイル名にバージョンを入れない
+  artifactName: 'Friends-Modpack-Launcher-setup.${ext}'
 
 # Windows Installer Configuration
 nsis:

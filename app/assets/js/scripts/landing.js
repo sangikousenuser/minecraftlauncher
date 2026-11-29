@@ -197,6 +197,22 @@ document.getElementById('settingsMediaButton').onclick = async e => {
     switchView(getCurrentView(), VIEWS.settings)
 }
 
+// ゲームフォルダ（mods / resourcepacks / shaderpacks など）を開く。
+// ここの mods に自分で入れた MOD も一緒に読み込まれる（ランチャーは消さない）。
+document.getElementById('openFolderMediaButton').onclick = async () => {
+    const serverId = ConfigManager.getSelectedServer()
+    if(serverId == null) return
+    const fsx = require('fs-extra')
+    const gameDir = path.join(ConfigManager.getInstanceDirectory(), serverId)
+    for(const sub of ['mods', 'resourcepacks', 'shaderpacks']) {
+        fsx.ensureDirSync(path.join(gameDir, sub))
+    }
+    const err = await shell.openPath(gameDir)
+    if(err) {
+        loggerLanding.error('Failed to open game folder.', err)
+    }
+}
+
 // Bind avatar overlay button.
 document.getElementById('avatarOverlay').onclick = async e => {
     await prepareSettings()
