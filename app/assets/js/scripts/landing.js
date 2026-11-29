@@ -378,7 +378,7 @@ function showLaunchFailure(title, desc){
  * 
  * @param {boolean} launchAfter Whether we should begin to launch after scanning. 
  */
-async function asyncSystemScan(effectiveJavaOptions, launchAfter = true){
+async function asyncSystemScan(effectiveJavaOptions, launchAfter = true, autoInstall = true){
 
     setLaunchDetails(Lang.queryJS('landing.systemScan.checking'))
     toggleLaunchArea(true)
@@ -389,7 +389,17 @@ async function asyncSystemScan(effectiveJavaOptions, launchAfter = true){
         effectiveJavaOptions.supported
     )
 
-    if(jvmDetails == null) {
+    if(jvmDetails == null && autoInstall) {
+        // 対応する Java が無ければ、確認せずに自動でダウンロードしてインストールする。
+        // インストール後にもう一度探しても見つからない場合だけ、下の手動案内の画面を出す。
+        setLaunchDetails(Lang.queryJS('landing.systemScan.javaDownloadPrepare'))
+        try {
+            await downloadJava(effectiveJavaOptions, launchAfter, false)
+        } catch(err) {
+            loggerLanding.error('Unhandled error in Java Download', err)
+            showLaunchFailure(Lang.queryJS('landing.systemScan.javaDownloadFailureTitle'), Lang.queryJS('landing.systemScan.javaDownloadFailureText'))
+        }
+    } else if(jvmDetails == null) {
         // If the result is null, no valid Java installation was found.
         // Show this information to the user.
         setOverlayContent(
@@ -403,7 +413,7 @@ async function asyncSystemScan(effectiveJavaOptions, launchAfter = true){
             toggleOverlay(false)
             
             try {
-                downloadJava(effectiveJavaOptions, launchAfter)
+                downloadJava(effectiveJavaOptions, launchAfter, false)
             } catch(err) {
                 loggerLanding.error('Unhandled error in Java Download', err)
                 showLaunchFailure(Lang.queryJS('landing.systemScan.javaDownloadFailureTitle'), Lang.queryJS('landing.systemScan.javaDownloadFailureText'))
@@ -425,7 +435,7 @@ async function asyncSystemScan(effectiveJavaOptions, launchAfter = true){
                 setDismissHandler(() => {
                     toggleOverlay(false, true)
 
-                    asyncSystemScan(effectiveJavaOptions, launchAfter)
+                    asyncSystemScan(effectiveJavaOptions, launchAfter, false)
                 })
                 $('#overlayContent').fadeIn(250)
             })
@@ -451,7 +461,7 @@ async function asyncSystemScan(effectiveJavaOptions, launchAfter = true){
 
 }
 
-async function downloadJava(effectiveJavaOptions, launchAfter = true) {
+async function downloadJava(effectiveJavaOptions, launchAfter = true, autoInstallOnRescan = true) {
 
     // TODO Error handling.
     // asset can be null.
@@ -511,7 +521,7 @@ async function downloadJava(effectiveJavaOptions, launchAfter = true) {
 
     // TODO Callback hell
     // Refactor the launch functions
-    asyncSystemScan(effectiveJavaOptions, launchAfter)
+    asyncSystemScan(effectiveJavaOptions, launchAfter, autoInstallOnRescan)
 
 }
 
