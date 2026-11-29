@@ -1,6 +1,11 @@
 name: Build
 
-on: push
+# ランチャー本体のビルド。タグ (v1.0.0 など) を push した時か、手動実行でのみ動く。
+# modpack/ の更新ではビルドしない。
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
 
 jobs:
   release:

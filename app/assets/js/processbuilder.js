@@ -326,7 +326,9 @@ class ProcessBuilder {
     }
 
     _processAutoConnectArg(args){
-        if(ConfigManager.getAutoConnect() && this.server.rawServer.autoconnect){
+        // アドレス未設定（または暗号化されたまま）の場合は自動接続しない
+        const hasAddress = this.server.hostname && this.server.hostname !== 'hidden.invalid'
+        if(hasAddress && ConfigManager.getAutoConnect() && this.server.rawServer.autoconnect){
             if(mcVersionAtLeast('1.20', this.server.rawServer.minecraftVersion)){
                 args.push('--quickPlayMultiplayer')
                 args.push(`${this.server.hostname}:${this.server.port}`)
@@ -372,7 +374,7 @@ class ProcessBuilder {
 
         // Java Arguments
         if(process.platform === 'darwin'){
-            args.push('-Xdock:name=HeliosLauncher')
+            args.push('-Xdock:name=FriendsModpackLauncher')
             args.push('-Xdock:icon=' + path.join(__dirname, '..', 'images', 'minecraft.icns'))
         }
         args.push('-Xmx' + ConfigManager.getMaxRAM(this.server.rawServer.id))
@@ -423,7 +425,7 @@ class ProcessBuilder {
 
         // Java Arguments
         if(process.platform === 'darwin'){
-            args.push('-Xdock:name=HeliosLauncher')
+            args.push('-Xdock:name=FriendsModpackLauncher')
             args.push('-Xdock:icon=' + path.join(__dirname, '..', 'images', 'minecraft.icns'))
         }
         args.push('-Xmx' + ConfigManager.getMaxRAM(this.server.rawServer.id))
@@ -845,6 +847,11 @@ class ProcessBuilder {
                     const res = this._resolveModuleLibraries(mdl)
                     libs = {...libs, ...res}
                 }
+            } else if(type === Type.Forge) {
+                // Forge (インストーラー方式): 本体はインストーラー jar なのでクラスパスに入れず、
+                // version.json 由来のライブラリ（サブモジュール）だけを追加する。
+                const res = this._resolveModuleLibraries(mdl)
+                libs = {...libs, ...res}
             }
         }
 

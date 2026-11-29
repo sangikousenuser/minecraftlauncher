@@ -1,13 +1,13 @@
 {
-  "name": "helioslauncher",
+  "name": "friends-modpack-launcher",
   "version": "2.2.1",
-  "productName": "Helios Launcher",
-  "description": "Modded Minecraft Launcher",
-  "author": "Daniel Scalzi (https://github.com/dscalzi/)",
-  "license": "UNLICENSED",
-  "homepage": "https://github.com/dscalzi/HeliosLauncher",
+  "productName": "Friends Modpack Launcher",
+  "description": "Modpack launcher for our Minecraft server (based on HeliosLauncher)",
+  "author": "sangikousenuser",
+  "license": "MIT",
+  "homepage": "https://github.com/sangikousenuser/minecraftlauncher",
   "bugs": {
-    "url": "https://github.com/dscalzi/HeliosLauncher/issues"
+    "url": "https://github.com/sangikousenuser/minecraftlauncher/issues"
   },
   "private": true,
   "main": "index.js",
@@ -47,6 +47,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dscalzi/HeliosLauncher.git"
+    "url": "git+https://github.com/sangikousenuser/minecraftlauncher.git"
   }
 }

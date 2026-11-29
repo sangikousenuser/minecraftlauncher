@@ -1,0 +1,539 @@
+{
+  "$comment": "このファイルを編集して push すると、GitHub Actions が distribution.json を自動生成します。書き方は modpack/README.md を参照。",
+  "servers": [
+    {
+      "id": "main-forge",
+      "name": "身内MODサーバー",
+      "description": "Forge 1.20.1",
+      "version": "1.0.0",
+      "address": {
+        "env": "SERVER_ADDRESS",
+        "hint": "Discord で共有された合言葉"
+      },
+      "minecraftVersion": "1.20.1",
+      "mainServer": true,
+      "autoconnect": true,
+      "loader": {
+        "type": "forge",
+        "version": "recommended"
+      },
+      "javaOptions": {
+        "supported": ">=17 <22",
+        "suggestedMajor": 17,
+        "ram": {
+          "recommended": 6144,
+          "minimum": 4096
+        }
+      },
+      "mods": [
+        {
+          "name": "AdvancedAE-1.3.6-1.20.1",
+          "url": "https://cdn.modrinth.com/data/rxYaglEe/versions/d83Wdhdn/AdvancedAE-1.3.6-1.20.1.jar"
+        },
+        {
+          "name": "Apotheosis-1.20.1-7.4.8",
+          "url": "https://cdn.modrinth.com/data/rqFWfVlz/versions/tT3CLYvK/Apotheosis-1.20.1-7.4.8.jar"
+        },
+        {
+          "name": "ApothicAttributes-1.20.1-1.3.7",
+          "url": "https://cdn.modrinth.com/data/DGaH8Rh0/versions/fwL9CWGd/ApothicAttributes-1.20.1-1.3.7.jar"
+        },
+        {
+          "name": "Bookshelf-Forge-1.20.1-20.2.15",
+          "url": "https://cdn.modrinth.com/data/uy4Cnpcm/versions/7eS5OIHj/Bookshelf-Forge-1.20.1-20.2.15.jar"
+        },
+        {
+          "name": "Botania-1.20.1-456-FORGE",
+          "url": "https://cdn.modrinth.com/data/pfjLUfGv/versions/npY4sRWF/Botania-1.20.1-456-FORGE.jar"
+        },
+        {
+          "name": "BotanyPots-Forge-1.20.1-13.0.43",
+          "url": "https://cdn.modrinth.com/data/U6BUTZ7K/versions/GHNPFUnp/BotanyPots-Forge-1.20.1-13.0.43.jar"
+        },
+        {
+          "name": "Cognition-v2.4.12-1.20.1",
+          "url": "https://cdn.modrinth.com/data/9GdSY2FZ/versions/UFKszA5B/Cognition-v2.4.12-1.20.1.jar"
+        },
+        {
+          "name": "ColossalChests-1.20.1-1.8.7",
+          "url": "https://cdn.modrinth.com/data/V8HM9qmm/versions/YQproBHx/ColossalChests-1.20.1-1.8.7.jar"
+        },
+        {
+          "name": "CreativeCore_FORGE_v2.12.32_mc1.20.1",
+          "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/IbFWHI5h/CreativeCore_FORGE_v2.12.32_mc1.20.1.jar"
+        },
+        {
+          "name": "Cucumber-1.20.1-7.0.16",
+          "url": "https://cdn.modrinth.com/data/Rw1NrDzF/versions/xnLznSfT/Cucumber-1.20.1-7.0.16.jar"
+        },
+        {
+          "name": "CyclopsCore-1.20.1-1.22.5",
+          "url": "https://cdn.modrinth.com/data/Z9DM0LJ4/versions/YapwTrss/CyclopsCore-1.20.1-1.22.5.jar"
+        },
+        {
+          "name": "EnhancedVisuals_FORGE_v1.8.2_mc1.20.1",
+          "url": "https://cdn.modrinth.com/data/KjL0jE2w/versions/m3cjYtkA/EnhancedVisuals_FORGE_v1.8.2_mc1.20.1.jar"
+        },
+        {
+          "name": "FarmersDelight-1.20.1-1.3.4",
+          "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/SiIpcZzM/FarmersDelight-1.20.1-1.3.4.jar"
+        },
+        {
+          "name": "Hyperlink-1201.2.4",
+          "url": "https://cdn.modrinth.com/data/95tMsYuT/versions/yELimAYj/Hyperlink-1201.2.4.jar"
+        },
+        {
+          "name": "JustEnoughProfessions-forge-1.20.1-3.0.1",
+          "url": "https://cdn.modrinth.com/data/kB56GtWA/versions/ANKVJC3T/JustEnoughProfessions-forge-1.20.1-3.0.1.jar"
+        },
+        {
+          "name": "JustEnoughResources-1.20.1-1.4.0.247",
+          "url": "https://cdn.modrinth.com/data/uEfK2CXF/versions/jW52tbTk/JustEnoughResources-1.20.1-1.4.0.247.jar"
+        },
+        {
+          "name": "LibX-1.20.1-5.0.12",
+          "url": "https://cdn.modrinth.com/data/qEH6GYul/versions/Lc0q4GAj/LibX-1.20.1-5.0.12.jar"
+        },
+        {
+          "name": "Mantle-1.20.1-1.11.128",
+          "url": "https://cdn.modrinth.com/data/Cg6Uc79H/versions/WWRIIbP8/Mantle-1.20.1-1.11.128.jar"
+        },
+        {
+          "name": "Mekanism-1.20.1-10.4.16.80",
+          "url": "https://cdn.modrinth.com/data/Ce6I4WUE/versions/uxe1WQp4/Mekanism-1.20.1-10.4.16.80.jar"
+        },
+        {
+          "name": "Mekanism-Water-Generator-Rebuild-1201-1.1.9",
+          "url": "https://cdn.modrinth.com/data/4VYBNQnf/versions/Szll4S1P/Mekanism-Water-Generator-Rebuild-1201-1.1.9.jar"
+        },
+        {
+          "name": "MekanismAdditions-1.20.1-10.4.16.80",
+          "url": "https://cdn.modrinth.com/data/a6F3uASn/versions/RFiZ24he/MekanismAdditions-1.20.1-10.4.16.80.jar"
+        },
+        {
+          "name": "MekanismDelight-1.20.1-1.1.3",
+          "url": "https://cdn.modrinth.com/data/NEUFDicS/versions/7TaHijd8/MekanismDelight-1.20.1-1.1.3.jar"
+        },
+        {
+          "name": "MekanismEmpowered-20.1-1.3.1",
+          "src": "files/mods/MekanismEmpowered-20.1-1.3.1.jar"
+        },
+        {
+          "name": "MekanismEmpoweredCore-20.1-1.3.1",
+          "src": "files/mods/MekanismEmpoweredCore-20.1-1.3.1.jar"
+        },
+        {
+          "name": "MekanismGenerators-1.20.1-10.4.16.80",
+          "url": "https://cdn.modrinth.com/data/OFVYKsAk/versions/Th4Czz4N/MekanismGenerators-1.20.1-10.4.16.80.jar"
+        },
+        {
+          "name": "MekanismPipezFix-1.20.1-1.0.1",
+          "url": "https://cdn.modrinth.com/data/TXcBL9V3/versions/WjsK3QoO/MekanismPipezFix-1.20.1-1.0.1.jar"
+        },
+        {
+          "name": "MekanismSpectatorModule-1.20.1-1.2",
+          "src": "files/mods/MekanismSpectatorModule-1.20.1-1.2.jar"
+        },
+        {
+          "name": "MekanismTools-1.20.1-10.4.16.80",
+          "url": "https://cdn.modrinth.com/data/tqQpq1lt/versions/VzpFbUpF/MekanismTools-1.20.1-10.4.16.80.jar"
+        },
+        {
+          "name": "MysticalAgradditions-1.20.1-7.0.12",
+          "url": "https://cdn.modrinth.com/data/pl0jGXIx/versions/48qKWNA7/MysticalAgradditions-1.20.1-7.0.12.jar"
+        },
+        {
+          "name": "MysticalAgriculture-1.20.1-7.0.24",
+          "url": "https://cdn.modrinth.com/data/C95ReXie/versions/EEilTecF/MysticalAgriculture-1.20.1-7.0.24.jar"
+        },
+        {
+          "name": "MythicBotany-1.20.1-4.0.4",
+          "url": "https://cdn.modrinth.com/data/7tl2Pt3c/versions/1IR2M8cY/MythicBotany-1.20.1-4.0.4.jar"
+        },
+        {
+          "name": "NESM-1.20.1-1.0.1",
+          "src": "files/mods/NESM-1.20.1-1.0.1.jar"
+        },
+        {
+          "name": "Patchouli-1.20.1-85-FORGE",
+          "url": "https://cdn.modrinth.com/data/nU0bVIaL/versions/94dtOLgZ/Patchouli-1.20.1-85-FORGE.jar"
+        },
+        {
+          "name": "Placebo-1.20.1-8.6.3",
+          "url": "https://cdn.modrinth.com/data/tCkE8p2N/versions/6SkuAGoz/Placebo-1.20.1-8.6.3.jar"
+        },
+        {
+          "name": "Re-Avaritia-forge-1.20.1-1.4.4-release",
+          "url": "https://cdn.modrinth.com/data/QeB3NRC5/versions/PIZk2hki/Re-Avaritia-forge-1.20.1-1.4.4-release.jar"
+        },
+        {
+          "name": "SlashBladeResharped-1.20.1-1.9.65",
+          "url": "https://cdn.modrinth.com/data/8T53F0sy/versions/pdMMavGH/SlashBladeResharped-1.20.1-1.9.65.jar"
+        },
+        {
+          "name": "TConstruct-1.20.1-3.12.1.231",
+          "url": "https://cdn.modrinth.com/data/rxIIYO6c/versions/Fv0zTUuh/TConstruct-1.20.1-3.12.1.231.jar"
+        },
+        {
+          "name": "Tinkers-Thinking-0.2.4",
+          "url": "https://cdn.modrinth.com/data/yMtiecO6/versions/e69ugdV9/Tinkers-Thinking-0.2.4.jar"
+        },
+        {
+          "name": "TofuCraftReload-1.20.1-5.18.4.1",
+          "url": "https://cdn.modrinth.com/data/69rMY8bC/versions/1Uu5lEoE/TofuCraftReload-1.20.1-5.18.4.1.jar"
+        },
+        {
+          "name": "Torcherino-forge-1.20.1-20.0.0",
+          "url": "https://cdn.modrinth.com/data/BUIMWY7q/versions/wawVsjXv/Torcherino-forge-1.20.1-20.0.0.jar"
+        },
+        {
+          "name": "addonapi-mc1.20.1-2.1.0",
+          "url": "https://cdn.modrinth.com/data/1keAhoAI/versions/rIm6xwhy/addonapi-mc1.20.1-2.1.0.jar"
+        },
+        {
+          "name": "advancedae_addon-20.1.1",
+          "url": "https://cdn.modrinth.com/data/JaPlnBPl/versions/qpkxoVDv/advancedae_addon-20.1.1.jar"
+        },
+        {
+          "name": "aeinfinitybooster-forge-2.1.2+mc1.20.1",
+          "url": "https://cdn.modrinth.com/data/VQhDBNs8/versions/vBYlXz92/aeinfinitybooster-forge-2.1.2%2Bmc1.20.1.jar"
+        },
+        {
+          "name": "apothic_infnite-2000.000007-all",
+          "src": "files/mods/apothic_infnite-2000.000007-all.jar"
+        },
+        {
+          "name": "appliedenergistics2-forge-15.4.12",
+          "url": "https://cdn.modrinth.com/data/XxWD5pD3/versions/QRpVsqDI/appliedenergistics2-forge-15.4.12.jar"
+        },
+        {
+          "name": "architectury-9.2.14-forge",
+          "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar"
+        },
+        {
+          "name": "aster_risk-1.5.1-forge-1.20.1",
+          "src": "files/mods/aster_risk-1.5.1-forge-1.20.1.jar"
+        },
+        {
+          "name": "azurelib-neo-1.20.1-3.2.9",
+          "url": "https://cdn.modrinth.com/data/7zlUOZvb/versions/UseEzxfs/azurelib-neo-1.20.1-3.2.9.jar"
+        },
+        {
+          "name": "bagus_lib-1.20.1-5.6.1",
+          "url": "https://cdn.modrinth.com/data/95nSN4Rd/versions/EutpppUn/bagus_lib-1.20.1-5.6.1.jar"
+        },
+        {
+          "name": "balm-forge-1.20.1-7.3.44",
+          "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/dDN38ae7/balm-forge-1.20.1-7.3.44.jar"
+        },
+        {
+          "name": "biggerstacks-1.20.1-2026.06.17-all",
+          "url": "https://cdn.modrinth.com/data/hcK0pdrI/versions/uUorHnBg/biggerstacks-1.20.1-2026.06.17-all.jar"
+        },
+        {
+          "name": "carryon-forge-1.20.1-2.1.2.7",
+          "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/edGQD16r/carryon-forge-1.20.1-2.1.2.7.jar"
+        },
+        {
+          "name": "cloth-config-11.1.136-forge",
+          "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/t8TXrZvZ/cloth-config-11.1.136-forge.jar"
+        },
+        {
+          "name": "compatfix-1.8.0",
+          "src": "files/mods/compatfix-1.8.0.jar"
+        },
+        {
+          "name": "constructionwand-1.20.1-2.11",
+          "url": "https://cdn.modrinth.com/data/bV2crgLh/versions/XCgKj8gL/constructionwand-1.20.1-2.11.jar"
+        },
+        {
+          "name": "constructs_casting-2.2.5",
+          "url": "https://cdn.modrinth.com/data/nuBOPsPE/versions/UYAU4ZNo/constructs_casting-2.2.5.jar"
+        },
+        {
+          "name": "corpse-forge-1.20.1-1.0.23",
+          "url": "https://cdn.modrinth.com/data/WrpuIfhw/versions/7fc0hJN6/corpse-forge-1.20.1-1.0.23.jar"
+        },
+        {
+          "name": "crazyenchant-1.1.0",
+          "src": "files/mods/crazyenchant-1.1.0.jar"
+        },
+        {
+          "name": "create-1.20.1-6.0.8",
+          "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/8amzvn9x/create-1.20.1-6.0.8.jar"
+        },
+        {
+          "name": "create_enchantment_industry-1.4.1-for-create-6.0.8",
+          "url": "https://cdn.modrinth.com/data/JWGBpFUP/versions/caLmFTZ1/create_enchantment_industry-1.4.1-for-create-6.0.8.jar"
+        },
+        {
+          "name": "curios-forge-5.14.1+1.20.1",
+          "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar"
+        },
+        {
+          "name": "displaydelight-1.7.0",
+          "url": "https://cdn.modrinth.com/data/yXepZhp8/versions/fbMqu6gy/displaydelight-1.7.0.jar"
+        },
+        {
+          "name": "dummmmmmy-1.20-2.0.12-forge",
+          "url": "https://cdn.modrinth.com/data/Adega8YN/versions/c1HMqDvI/dummmmmmy-1.20-2.0.12-forge.jar"
+        },
+        {
+          "name": "easy-villagers-forge-1.20.1-1.1.39",
+          "url": "https://cdn.modrinth.com/data/Kaov2qgi/versions/mmqcSSvf/easy-villagers-forge-1.20.1-1.1.39.jar"
+        },
+        {
+          "name": "embeddium-0.3.31+mc1.20.1",
+          "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar"
+        },
+        {
+          "name": "entityculling-forge-1.12.1-mc1.20.1",
+          "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/Udu5Sovd/entityculling-forge-1.12.1-mc1.20.1.jar"
+        },
+        {
+          "name": "epic-structures-villages-2.0.0",
+          "url": "https://cdn.modrinth.com/data/4OeMBkiG/versions/hCRa4eFr/epic-structures-villages-2.0.0.jar"
+        },
+        {
+          "name": "ferritecore-6.0.1-forge",
+          "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar"
+        },
+        {
+          "name": "ftb-library-forge-2001.2.13",
+          "src": "files/mods/ftb-library-forge-2001.2.13.jar"
+        },
+        {
+          "name": "ftb-ultimine-forge-2001.1.8",
+          "src": "files/mods/ftb-ultimine-forge-2001.1.8.jar"
+        },
+        {
+          "name": "geckolib-forge-1.20.1-4.8.4",
+          "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/aC5KMoNg/geckolib-forge-1.20.1-4.8.4.jar"
+        },
+        {
+          "name": "guideme-20.1.15",
+          "url": "https://cdn.modrinth.com/data/Ck4E7v7R/versions/i7Tp1AHw/guideme-20.1.15.jar"
+        },
+        {
+          "name": "immersive_paintings-0.6.13+1.20.1-forge",
+          "url": "https://cdn.modrinth.com/data/6txNkua3/versions/DYpJU8lA/immersive_paintings-0.6.13%2B1.20.1-forge.jar"
+        },
+        {
+          "name": "improvedmobs-1.20.1-1.13.7-forge",
+          "url": "https://cdn.modrinth.com/data/23MovWyi/versions/hQPzm4z2/improvedmobs-1.20.1-1.13.7-forge.jar"
+        },
+        {
+          "name": "irons_lib-1.20.1-2.4.0",
+          "url": "https://cdn.modrinth.com/data/9nfaJPtX/versions/GxKHQobH/irons_lib-1.20.1-2.4.0.jar"
+        },
+        {
+          "name": "irons_restrictions-1.20.1-1.4.0",
+          "url": "https://cdn.modrinth.com/data/Hrfqig7V/versions/NiRVxSBs/irons_restrictions-1.20.1-1.4.0.jar"
+        },
+        {
+          "name": "irons_spellbooks-1.20.1-3.16.3",
+          "url": "https://cdn.modrinth.com/data/s4OWxYQQ/versions/hZaEegS9/irons_spellbooks-1.20.1-3.16.3.jar"
+        },
+        {
+          "name": "irons_spells_dynamic_skilltree_1.1.0",
+          "url": "https://cdn.modrinth.com/data/cdEXZLO4/versions/j2XQWLuk/irons_spells_dynamic_skilltree_1.1.0.jar"
+        },
+        {
+          "name": "jei-1.20.1-forge-15.74.0.234",
+          "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/6E4ps2ER/jei-1.20.1-forge-15.74.0.234.jar"
+        },
+        {
+          "name": "kotlinforforge-4.13.0-all",
+          "src": "files/mods/kotlinforforge-4.13.0-all.jar"
+        },
+        {
+          "name": "l2complements-2.6.1",
+          "url": "https://cdn.modrinth.com/data/oPrh2Lz3/versions/TvdiYrC4/l2complements-2.6.1.jar"
+        },
+        {
+          "name": "l2hostility-2.5.19",
+          "url": "https://cdn.modrinth.com/data/CbV689EN/versions/ou0FsY4Y/l2hostility-2.5.19.jar"
+        },
+        {
+          "name": "l2library-2.5.7",
+          "url": "https://cdn.modrinth.com/data/4Vh3BQ3F/versions/sQK4WsgJ/l2library-2.5.7.jar"
+        },
+        {
+          "name": "lionfishapi-3.0",
+          "url": "https://cdn.modrinth.com/data/FoVacERa/versions/CPftDBcY/lionfishapi-3.0.jar"
+        },
+        {
+          "name": "lootr-forge-1.20-0.7.35.94",
+          "url": "https://cdn.modrinth.com/data/EltpO5cN/versions/mWTXC1ZX/lootr-forge-1.20-0.7.35.94.jar"
+        },
+        {
+          "name": "mekanism_easy_dust-1.0.0",
+          "src": "files/mods/mekanism_easy_dust-1.0.0.jar"
+        },
+        {
+          "name": "mekanism_enchantable-forge-1.20.1-v0.1.3",
+          "url": "https://cdn.modrinth.com/data/OGG107yG/versions/cKML34qJ/mekanism_enchantable-forge-1.20.1-v0.1.3.jar"
+        },
+        {
+          "name": "mekanism_extras-1.20.1-1.5.0",
+          "url": "https://cdn.modrinth.com/data/HUZkxNTQ/versions/9T6CetkG/mekanism_extras-1.20.1-1.5.0.jar"
+        },
+        {
+          "name": "mekanism_optimizer-1.20.1-1.4.1",
+          "src": "files/mods/mekanism_optimizer-1.20.1-1.4.1.jar"
+        },
+        {
+          "name": "mekanism_the_valine-1.20.1-1.0.1",
+          "src": "files/mods/mekanism_the_valine-1.20.1-1.0.1.jar"
+        },
+        {
+          "name": "mekanismcardboardtooltip-forge-1.20.1-1.4.0",
+          "src": "files/mods/mekanismcardboardtooltip-forge-1.20.1-1.4.0.jar"
+        },
+        {
+          "name": "mekccupgrades-1.5.0",
+          "src": "files/mods/mekccupgrades-1.5.0.jar"
+        },
+        {
+          "name": "mezz_config-1.20.1-forge-0.7.1",
+          "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/wcPo3ErK/mezz_config-1.20.1-forge-0.7.1.jar"
+        },
+        {
+          "name": "mlrm-1.20.1-1.2",
+          "src": "files/mods/mlrm-1.20.1-1.2.jar"
+        },
+        {
+          "name": "modernfix-forge-5.27.93+mc1.20.1",
+          "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/PJeJimdc/modernfix-forge-5.27.93%2Bmc1.20.1.jar"
+        },
+        {
+          "name": "moonlight-1.20-2.16.39-forge",
+          "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/rF6052yd/moonlight-1.20-2.16.39-forge.jar"
+        },
+        {
+          "name": "oculus-mc1.20.1-1.8.0",
+          "url": "https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar"
+        },
+        {
+          "name": "pipez-forge-1.20.1-1.2.26",
+          "url": "https://cdn.modrinth.com/data/iRmWy6ga/versions/Mtjt7u5h/pipez-forge-1.20.1-1.2.26.jar"
+        },
+        {
+          "name": "player-animation-lib-forge-1.0.2-rc1+1.20",
+          "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/xe2EVE6q/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar"
+        },
+        {
+          "name": "polymorph-forge-0.49.11+1.20.1",
+          "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/5lNATnbO/polymorph-forge-0.49.11%2B1.20.1.jar"
+        },
+        {
+          "name": "pufferfish_unofficial_additions-1.20.1-2.2.4-all",
+          "url": "https://cdn.modrinth.com/data/IAao6ECB/versions/zBxbtY3a/pufferfish_unofficial_additions-1.20.1-2.2.4-all.jar"
+        },
+        {
+          "name": "puffish_attributes-0.8.2-1.20-forge",
+          "url": "https://cdn.modrinth.com/data/FCFcFw09/versions/IG5KY4Qf/puffish_attributes-0.8.2-1.20-forge.jar"
+        },
+        {
+          "name": "puffish_skills-0.19.2-1.20-forge",
+          "url": "https://cdn.modrinth.com/data/hqQqvaa4/versions/zfbPzmtb/puffish_skills-0.19.2-1.20-forge.jar"
+        },
+        {
+          "name": "rpgleveling-1.3.2",
+          "url": "https://cdn.modrinth.com/data/a5gSoH7l/versions/n97mN2rp/rpgleveling-1.3.2.jar"
+        },
+        {
+          "name": "sophisticatedbackpacks-1.20.1-3.26.21.2256",
+          "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/gKcE0zFj/sophisticatedbackpacks-1.20.1-3.26.21.2256.jar"
+        },
+        {
+          "name": "sophisticatedcore-1.20.1-1.5.33.2475",
+          "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/rFTJElZC/sophisticatedcore-1.20.1-1.5.33.2475.jar"
+        },
+        {
+          "name": "sophisticatedstorage-1.20.1-1.5.19.2243",
+          "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/ggHmyFPj/sophisticatedstorage-1.20.1-1.5.19.2243.jar"
+        },
+        {
+          "name": "squatgrow-forge-5.3.0+mc1.20.1",
+          "url": "https://cdn.modrinth.com/data/b5JMdB5V/versions/GqQjv0rk/squatgrow-forge-5.3.0%2Bmc1.20.1.jar"
+        },
+        {
+          "name": "superbwarfare-0.8.9.2-mc1.20.1-65d985a64-all",
+          "url": "https://cdn.modrinth.com/data/Cd3DYqzn/versions/81Iyv9ao/superbwarfare-0.8.9.2-mc1.20.1-65d985a64-all.jar"
+        },
+        {
+          "name": "supermartijn642configlib-1.1.8-forge-mc1.20",
+          "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/ZKor79dR/supermartijn642configlib-1.1.8-forge-mc1.20.jar"
+        },
+        {
+          "name": "supermartijn642corelib-1.1.26b-forge-mc1.20.1",
+          "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/IezBcT86/supermartijn642corelib-1.1.26b-forge-mc1.20.1.jar"
+        },
+        {
+          "name": "tcompat-1.20.1-2.1.0",
+          "url": "https://cdn.modrinth.com/data/7dqAlUms/versions/rPvJmwfO/tcompat-1.20.1-2.1.0.jar"
+        },
+        {
+          "name": "tconjei-1.20.1-1.6.1",
+          "url": "https://cdn.modrinth.com/data/DhBtjMiv/versions/1wiGg9QB/tconjei-1.20.1-1.6.1.jar"
+        },
+        {
+          "name": "tenshilib-1.20.1-1.7.6-forge",
+          "url": "https://cdn.modrinth.com/data/P2rffivS/versions/5elJ9ZTS/tenshilib-1.20.1-1.7.6-forge.jar"
+        },
+        {
+          "name": "ticex-mc1.20.1-0.7.1-all",
+          "url": "https://cdn.modrinth.com/data/ZDgJ7ogS/versions/PFQI81hP/ticex-mc1.20.1-0.7.1-all.jar"
+        },
+        {
+          "name": "tofucreate-1.20.1-1.0.0",
+          "url": "https://cdn.modrinth.com/data/SNoLi0im/versions/LN0rWFCY/tofucreate-1.20.1-1.0.0.jar"
+        },
+        {
+          "name": "tofudelight-1.20.1-4.1.0",
+          "url": "https://cdn.modrinth.com/data/aRSw5ou4/versions/ERIpMgna/tofudelight-1.20.1-4.1.0.jar"
+        },
+        {
+          "name": "toms_extensions-0.2.1",
+          "url": "https://cdn.modrinth.com/data/PAFek9AE/versions/iO1X0Ckd/toms_extensions-0.2.1.jar"
+        },
+        {
+          "name": "toms_storage-1.20-1.7.1",
+          "url": "https://cdn.modrinth.com/data/XZNI4Cpy/versions/XELeoPjZ/toms_storage-1.20-1.7.1.jar"
+        },
+        {
+          "name": "trashcans-1.1.2-forge-mc1.20.4",
+          "url": "https://cdn.modrinth.com/data/4QrnfueM/versions/6PALthRw/trashcans-1.1.2-forge-mc1.20.4.jar"
+        },
+        {
+          "name": "urushi-1.20.1-6.6.3",
+          "url": "https://cdn.modrinth.com/data/Tf60af6f/versions/hwMSIM0N/urushi-1.20.1-6.6.3.jar"
+        },
+        {
+          "name": "waystones-forge-1.20.1-14.1.21",
+          "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/Y0IgdaoP/waystones-forge-1.20.1-14.1.21.jar"
+        },
+        {
+          "name": "wind_spellbooks-1.20.1-1.0.0",
+          "url": "https://cdn.modrinth.com/data/nTApwmMc/versions/Rnn55z6s/wind_spellbooks-1.20.1-1.0.0.jar"
+        },
+        {
+          "name": "xaerominimap-forge-1.20.1-26.6.0",
+          "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/dB6E0CY9/xaerominimap-forge-1.20.1-26.6.0.jar"
+        },
+        {
+          "name": "xaeroworldmap-forge-1.20.1-1.47.0",
+          "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/KtEupJvB/xaeroworldmap-forge-1.20.1-1.47.0.jar"
+        }
+      ],
+      "files": [
+        {
+          "name": "Create_Experience_Backport",
+          "src": "files/datapacks/Create_Experience_Backport.zip",
+          "path": "datapacks/"
+        }
+      ]
+    }
+  ]
+}

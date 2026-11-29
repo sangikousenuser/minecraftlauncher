@@ -4,3 +4,9 @@
 /target/
 /logs/
 /dist/
+# 取り込み元の作業フォルダ（配布は modpack/ 経由）
+/new/
+.DS_Store
+
+# CurseForge 限定などで公開リポジトリから再配布しない MOD（--relink で公式 URL に切り替える）
+/modpack/files/mods/

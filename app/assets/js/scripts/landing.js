@@ -30,6 +30,70 @@ const {
 // Internal Requirements
 const DiscordWrapper          = require('./assets/js/discordwrapper')
 const ProcessBuilder          = require('./assets/js/processbuilder')
+const { syncManagedFiles }    = require('./assets/js/managedfiles')
+const {
+    ensureForgeInstalled,
+    needsForgeInstall
+}                             = require('./assets/js/forgeinstaller')
+const {
+    isEncrypted,
+    tryApplySavedAddress,
+    decryptAddress,
+    applyAddress,
+    savePassphrase,
+    addToServerList
+}                             = require('./assets/js/serveraddress')
+
+/**
+ * 合言葉の入力ダイアログを表示する。
+ * @returns {Promise<string|null>} 入力値。キャンセルなら null
+ */
+function promptPassphrase(serverName, hint, errorText) {
+    return new Promise(resolve => {
+        const wrap = document.createElement('div')
+        wrap.style.cssText = 'position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.6);font-family:inherit'
+        wrap.innerHTML = `
+            <div style="background:#1f2328;color:#fff;padding:24px 28px;border-radius:10px;width:360px;box-shadow:0 10px 30px rgba(0,0,0,.5)">
+                <div style="font-size:16px;font-weight:bold;margin-bottom:8px"></div>
+                <div class="pp-desc" style="white-space:pre-line;font-size:12px;opacity:.8;margin-bottom:12px;line-height:1.6"></div>
+                <input type="password" style="width:100%;box-sizing:border-box;padding:8px 10px;border-radius:6px;border:1px solid #555;background:#111;color:#fff;font-size:14px">
+                <div class="pp-err" style="color:#ff7b72;font-size:12px;min-height:18px;margin-top:6px"></div>
+                <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:8px">
+                    <button class="pp-cancel" style="padding:6px 14px;border-radius:6px;border:1px solid #555;background:transparent;color:#ccc;cursor:pointer">キャンセル</button>
+                    <button class="pp-ok" style="padding:6px 14px;border-radius:6px;border:none;background:#2ea043;color:#fff;cursor:pointer">OK</button>
+                </div>
+            </div>`
+        wrap.querySelector('div > div').textContent = `${serverName} の合言葉`
+        wrap.querySelector('.pp-desc').textContent = 'サーバーアドレスを設定するために合言葉が必要です（初回のみ）。' + (hint ? `\nヒント: ${hint}` : '')
+        wrap.querySelector('.pp-err').textContent = errorText || ''
+        const input = wrap.querySelector('input')
+        const done = (val) => { wrap.remove(); resolve(val) }
+        wrap.querySelector('.pp-ok').onclick = () => done(input.value)
+        wrap.querySelector('.pp-cancel').onclick = () => done(null)
+        input.addEventListener('keydown', e => {
+            if(e.key === 'Enter') done(input.value)
+            if(e.key === 'Escape') done(null)
+        })
+        document.body.appendChild(wrap)
+        input.focus()
+    })
+}
+
+async function askPassphraseUntilValid(serv) {
+    const enc = serv.rawServer.addressEncrypted
+    let error = ''
+    for(;;) {
+        const pass = await promptPassphrase(serv.rawServer.name, enc.hint, error)
+        if(pass == null) return false
+        const addr = decryptAddress(enc, pass)
+        if(addr != null) {
+            applyAddress(serv, addr)
+            await savePassphrase(ConfigManager.getLauncherDirectory(), serv.rawServer.id, pass)
+            return true
+        }
+        error = '合言葉が違います'
+    }
+}
 
 // Launch Elements
 const launch_content          = document.getElementById('launch_content')
@@ -474,6 +538,15 @@ async function dlAsync(login = true) {
         }
     }
 
+    // サーバーアドレスが暗号化されている場合は合言葉で復号する（初回のみ入力）
+    if(isEncrypted(serv) && !await tryApplySavedAddress(serv, ConfigManager.getLauncherDirectory())) {
+        const ok = await askPassphraseUntilValid(serv)
+        if(!ok) {
+            loggerLaunchSuite.info('Passphrase entry cancelled.')
+            return
+        }
+    }
+
     setLaunchDetails(Lang.queryJS('landing.dlAsync.pleaseWait'))
     toggleLaunchArea(true)
     setLaunchPercentage(0, 100)
@@ -536,6 +609,42 @@ async function dlAsync(login = true) {
     remote.getCurrentWindow().setProgressBar(-1)
 
     fullRepairModule.destroyReceiver()
+
+    // 配布リストから外されたデータパック・config などを削除する
+    try {
+        await syncManagedFiles(serv, ConfigManager.getInstanceDirectory())
+    } catch (err) {
+        loggerLaunchSuite.warn('Failed to clean up removed files.', err)
+    }
+
+    // ゲーム内の「マルチプレイ」のサーバーリストにも登録しておく
+    if(serv.rawServer.address && !serv.rawServer.address.startsWith('hidden.invalid')) {
+        try {
+            await addToServerList(
+                path.join(ConfigManager.getInstanceDirectory(), serv.rawServer.id),
+                serv.rawServer.name,
+                serv.rawServer.address
+            )
+        } catch(err) {
+            loggerLaunchSuite.warn('Failed to update servers.dat.', err)
+        }
+    }
+
+    // Forge（インストーラー方式）の場合、初回だけ各自の PC で Forge をインストールする
+    try {
+        if(await needsForgeInstall(serv, ConfigManager.getCommonDirectory())) {
+            setLaunchDetails('Forge をインストール中…（初回のみ数分かかります）')
+            await ensureForgeInstalled(
+                serv,
+                ConfigManager.getCommonDirectory(),
+                ConfigManager.getJavaExecutable(serv.rawServer.id)
+            )
+        }
+    } catch(err) {
+        loggerLaunchSuite.error('Error during Forge installation.', err)
+        showLaunchFailure('Forge のインストールに失敗しました', err.message || Lang.queryJS('landing.dlAsync.seeConsoleForDetails'))
+        return
+    }
 
     setLaunchDetails(Lang.queryJS('landing.dlAsync.preparingToLaunch'))
 
