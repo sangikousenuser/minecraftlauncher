@@ -22,7 +22,7 @@
         "supported": ">=17 <22",
         "suggestedMajor": 17,
         "ram": {
-          "recommended": 6144,
+          "recommended": 8192,
           "minimum": 4096
         }
       },
