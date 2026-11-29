@@ -54,7 +54,7 @@ function promptPassphrase(serverName, hint, errorText) {
         wrap.style.cssText = 'position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.6);font-family:inherit'
         wrap.innerHTML = `
             <div style="background:#1f2328;color:#fff;padding:24px 28px;border-radius:10px;width:360px;box-shadow:0 10px 30px rgba(0,0,0,.5)">
-                <div style="font-size:16px;font-weight:bold;margin-bottom:8px"></div>
+                <div class="pp-title" style="font-size:16px;font-weight:bold;margin-bottom:8px"></div>
                 <div class="pp-desc" style="white-space:pre-line;font-size:12px;opacity:.8;margin-bottom:12px;line-height:1.6"></div>
                 <input type="password" style="width:100%;box-sizing:border-box;padding:8px 10px;border-radius:6px;border:1px solid #555;background:#111;color:#fff;font-size:14px">
                 <div class="pp-err" style="color:#ff7b72;font-size:12px;min-height:18px;margin-top:6px"></div>
@@ -63,7 +63,7 @@ function promptPassphrase(serverName, hint, errorText) {
                     <button class="pp-ok" style="padding:6px 14px;border-radius:6px;border:none;background:#2ea043;color:#fff;cursor:pointer">OK</button>
                 </div>
             </div>`
-        wrap.querySelector('div > div').textContent = `${serverName} の合言葉`
+        wrap.querySelector('.pp-title').textContent = `${serverName} の合言葉`
         wrap.querySelector('.pp-desc').textContent = 'サーバーアドレスを設定するために合言葉が必要です（初回のみ）。' + (hint ? `\nヒント: ${hint}` : '')
         wrap.querySelector('.pp-err').textContent = errorText || ''
         const input = wrap.querySelector('input')
