@@ -61,7 +61,10 @@ exports.getAbsoluteMaxRAM = function(_ram){
 
 function resolveSelectedRAM(ram) {
     if(ram?.recommended != null) {
-        return `${ram.recommended}M`
+        // PC のメモリが少ない場合は、設定画面のスライダーの上限（PC に合わせた安全な値）までに抑える
+        const capMB = exports.getAbsoluteMaxRAM() * 1024
+        const minMB = ram.minimum ?? 0
+        return `${Math.max(minMB, Math.min(ram.recommended, capMB))}M`
     } else {
         // Legacy behavior
         const mem = os.totalmem()

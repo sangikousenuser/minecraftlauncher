@@ -1,0 +1,300 @@
+# 日本語訳。en_US.toml を読み込んだ後に上書きするので、ここに無いキーは英語のまま表示される。
+
+[ejs.landing]
+updateAvailableTooltip = "アップデートがあります"
+usernamePlaceholder = "ユーザー名"
+usernameEditButton = "編集"
+settingsTooltip = "設定"
+serverStatus = "サーバー"
+serverStatusPlaceholder = "オフライン"
+mojangStatus = "MOJANG の状態"
+mojangStatusTooltipTitle = "サービス"
+mojangStatusNETitle = "その他"
+newsButton = "ニュース"
+launchButton = "PLAY"
+launchButtonPlaceholder = "&#8226; サーバー未選択"
+launchDetails = "お待ちください…"
+newsNavigationStatus = "{currentPage} / {totalPages}"
+newsErrorLoadSpan = "ニュースを確認中…"
+newsErrorFailedSpan = "ニュースを読み込めませんでした"
+newsErrorRetryButton = "再試行"
+newsErrorNoneSpan = "ニュースはありません"
+
+[ejs.loginOptions]
+loginOptionsTitle = "ログイン方法"
+loginWithMicrosoft = "Microsoft でログイン"
+loginWithMojang = "Mojang でログイン"
+cancelButton = "キャンセル"
+
+[ejs.overlay]
+serverSelectHeader = "サーバーを選択"
+serverSelectConfirm = "選択"
+serverSelectCancel = "キャンセル"
+accountSelectHeader = "アカウントを選択"
+accountSelectConfirm = "選択"
+accountSelectCancel = "キャンセル"
+
+[ejs.settings]
+navHeaderText = "設定"
+navAccount = "アカウント"
+navMinecraft = "Minecraft"
+navMods = "MOD"
+navJava = "Java"
+navLauncher = "ランチャー"
+navAbout = "情報"
+navUpdates = "アップデート"
+navDone = "完了"
+tabAccountHeaderText = "アカウント設定"
+tabAccountHeaderDesc = "アカウントの追加・切り替え・ログアウトができます。"
+microsoftAccount = "Microsoft"
+addMicrosoftAccount = "+ Microsoft アカウントを追加"
+mojangAccount = "Mojang"
+addMojangAccount = "+ Mojang アカウントを追加"
+minecraftTabHeaderText = "Minecraft 設定"
+minecraftTabHeaderDesc = "ゲーム起動時の設定です。"
+gameResolutionTitle = "ゲームの解像度"
+launchFullscreenTitle = "フルスクリーンで起動する"
+autoConnectTitle = "起動時にサーバーへ自動で接続する"
+launchDetachedTitle = "ゲームをランチャーから切り離して起動する"
+launchDetachedDesc = "切り離さない場合、ランチャーを閉じるとゲームも終了します。"
+tabModsHeaderText = "MOD 設定"
+tabModsHeaderDesc = "MOD の有効・無効を切り替えます。"
+switchServerButton = "切り替え"
+requiredMods = "必須 MOD"
+optionalMods = "任意 MOD"
+dropinMods = "自分で追加した MOD"
+addMods = "MOD を追加"
+dropinRefreshNote = "（F5 で更新）"
+shaderpacks = "シェーダーパック"
+shaderpackDesc = "シェーダーの有効・無効を切り替えます。シェーダーは高性能な PC でないと重くなります。ここに自分のシェーダーパックを追加することもできます。"
+selectShaderpack = "シェーダーパックを選択"
+tabJavaHeaderText = "Java 設定"
+tabJavaHeaderDesc = "Java の設定を管理します（上級者向け）。"
+memoryTitle = "メモリ"
+maxRAM = "最大メモリ"
+minRAM = "最小メモリ"
+memoryDesc = "このサーバーの推奨は 8GB です。最小と最大を同じ値にするとカクつきが減ることがあります。PC のメモリが少ない場合は下げてください。"
+memoryTotalTitle = "合計"
+memoryAvailableTitle = "空き"
+javaExecutableTitle = "Java 実行ファイル"
+javaExecSelDialogTitle = "Java 実行ファイルを選択"
+javaExecSelButtonText = "ファイルを選択"
+javaExecDesc = "Java 実行ファイルはゲーム起動前に確認されます。"
+javaPathDesc = "パスは <strong>{pathSuffix}</strong> で終わる必要があります。"
+jvmOptsTitle = "追加の JVM オプション"
+jvmOptsDesc = "起動時に JVM に渡すオプションです。<em>-Xms</em> と <em>-Xmx</em> は含めないでください。"
+launcherTabHeaderText = "ランチャー設定"
+launcherTabHeaderDesc = "ランチャー自体の設定です。"
+allowPrereleaseTitle = "プレリリース版のアップデートを受け取る"
+allowPrereleaseDesc = "プレリリース版には、十分にテストされていない新機能が含まれることがあります。<br>プレリリース版を使っている場合は常に有効になります。"
+dataDirectoryTitle = "データフォルダ"
+selectDataDirectory = "データフォルダを選択"
+chooseFolder = "フォルダを選択"
+dataDirectoryDesc = "ゲームのファイルとランチャーが入れた Java はすべてデータフォルダに保存されます。<br>スクリーンショットとワールドのセーブは、サーバーごとのフォルダに保存されます。"
+aboutTabHeaderText = "情報"
+aboutTabHeaderDesc = "現在のバージョンの情報とリリースノートを表示します。"
+aboutTitle = "{appName}"
+stableRelease = "安定版"
+versionText = "バージョン "
+sourceGithub = "ソース（GitHub）"
+support = "サポート"
+devToolsConsole = "開発者コンソール"
+releaseNotes = "リリースノート"
+changelog = "変更履歴"
+noReleaseNotes = "リリースノートはありません"
+viewReleaseNotes = "GitHub でリリースノートを見る"
+launcherUpdatesHeaderText = "ランチャーのアップデート"
+launcherUpdatesHeaderDesc = "ランチャーのアップデートの確認・ダウンロード・インストールを行います。"
+checkForUpdates = "アップデートを確認"
+whatsNew = "新機能"
+updateReleaseNotes = "アップデート内容"
+
+[ejs.waiting]
+waitingText = "Microsoft の応答を待っています…"
+
+[ejs.welcome]
+continueButton = "続ける"
+
+
+[js.discord]
+waiting = "クライアントを待っています…"
+state = "サーバー: {shortId}"
+
+[js.index]
+microsoftLoginTitle = "Microsoft ログイン"
+microsoftLogoutTitle = "Microsoft ログアウト"
+
+[js.login]
+login = "ログイン"
+loggingIn = "ログイン中"
+success = "成功"
+tryAgain = "再試行"
+
+[js.login.error]
+invalidValue = "* 値が正しくありません"
+requiredValue = "* 必須です"
+
+[js.login.error.unknown]
+title = "ログイン中に不明なエラーが発生しました"
+desc = "不明なエラーが発生しました。詳しくはコンソールを確認してください。"
+
+[js.landing.launch]
+pleaseWait = "お待ちください…"
+failureTitle = "起動中にエラーが発生しました"
+failureText = "詳しくはコンソール（Ctrl + Shift + I）を確認してください。"
+okay = "OK"
+
+[js.landing.selectedAccount]
+noAccountSelected = "アカウント未選択"
+
+[js.landing.selectedServer]
+noSelection = "サーバー未選択"
+loading = "読み込み中…"
+
+[js.landing.serverStatus]
+server = "サーバー"
+offline = "オフライン"
+players = "プレイヤー"
+
+[js.landing.systemScan]
+checking = "システム情報を確認中…"
+noCompatibleJava = "対応する Java が<br>見つかりません"
+installJavaMessage = "Minecraft を起動するには 64bit 版の Java {major} が必要です。自動でインストールしますか？"
+installJava = "Java をインストール"
+installJavaManually = "手動でインストール"
+javaDownloadPrepare = "Java のダウンロードを準備中…"
+javaDownloadFailureTitle = "Java のダウンロード中にエラーが発生しました"
+javaDownloadFailureText = "詳しくはコンソール（Ctrl + Shift + I）を確認してください。"
+javaRequired = "起動には<br>Java が必要です"
+javaRequiredMessage = "起動には 64bit 版の Java {major} が必要です。<br><br>手動でインストールしてから、もう一度起動してください。"
+javaRequiredDismiss = "わかりました"
+javaRequiredCancel = "戻る"
+
+[js.landing.downloadJava]
+findJdkFailure = "OpenJDK が見つかりませんでした。"
+javaDownloadCorruptedError = "ダウンロードした JDK が壊れている可能性があります。"
+extractingJava = "Java を展開中"
+javaInstalled = "Java をインストールしました"
+
+[js.landing.dlAsync]
+loadingServerInfo = "サーバー情報を読み込み中…"
+fatalError = "致命的なエラー"
+unableToLoadDistributionIndex = "配布リストを読み込めませんでした。詳しくはコンソール（Ctrl + Shift + I）を確認してください。"
+pleaseWait = "お待ちください…"
+errorDuringLaunchTitle = "起動中にエラーが発生しました"
+seeConsoleForDetails = "詳しくはコンソール（Ctrl + Shift + I）を確認してください。"
+validatingFileIntegrity = "ファイルを確認中…"
+errorDuringFileVerificationTitle = "ファイルの確認中にエラーが発生しました"
+downloadingFiles = "ファイルをダウンロード中…"
+errorDuringFileDownloadTitle = "ファイルのダウンロード中にエラーが発生しました"
+preparingToLaunch = "起動の準備中…"
+launchingGame = "ゲームを起動中…"
+launchWrapperNotDownloaded = "必要なファイル（LaunchWrapper）を正しくダウンロードできなかったため、ゲームを起動できません。<br><br>ウイルス対策ソフトを一時的に止めてから、もう一度起動してみてください。"
+doneEnjoyServer = "準備完了！楽しんでください！"
+checkConsoleForDetails = "詳しくはコンソール（Ctrl + Shift + I）を確認してください。"
+
+[js.landing.news]
+checking = "ニュースを確認中"
+
+[js.landing.discord]
+loading = "ゲームを読み込み中…"
+joining = "サーバーに接続中！"
+joined = "プレイ中！"
+
+[js.overlay]
+dismiss = "閉じる"
+
+[js.settings.fileSelectors]
+executables = "実行ファイル"
+allFiles = "すべてのファイル"
+
+[js.settings.mstfLogin]
+errorTitle = "問題が発生しました"
+errorMessage = "Microsoft の認証に失敗しました。もう一度お試しください。"
+okButton = "OK"
+
+[js.settings.mstfLogout]
+errorTitle = "問題が発生しました"
+errorMessage = "Microsoft からのログアウトに失敗しました。もう一度お試しください。"
+okButton = "OK"
+
+[js.settings.authAccountSelect]
+selectButton = "このアカウントを使う"
+selectedButton = "使用中 &#10004;"
+
+[js.settings.authAccountLogout]
+lastAccountWarningTitle = "注意<br>最後のアカウントです"
+lastAccountWarningMessage = "ランチャーを使うには、少なくとも 1 つのアカウントにログインしている必要があります。ログアウトした後は、もう一度ログインが必要です。<br><br>ログアウトしますか？"
+confirmButton = "ログアウトする"
+cancelButton = "キャンセル"
+
+[js.settings.authAccountPopulate]
+username = "ユーザー名"
+uuid = "UUID"
+selectAccount = "このアカウントを使う"
+selectedAccount = "使用中 ✓"
+logout = "ログアウト"
+
+[js.settings.dropinMods]
+removeButton = "削除"
+deleteFailedTitle = "MOD {fullName} を<br>削除できませんでした"
+deleteFailedMessage = "ファイルが使用中でないことを確認して、もう一度お試しください。"
+failedToggleTitle = "MOD の切り替えに<br>失敗しました"
+okButton = "OK"
+
+[js.settings.serverListing]
+mainServer = "メインサーバー"
+
+[js.settings.java]
+selectedJava = "選択中: Java {version}（{vendor}）"
+invalidSelection = "無効な選択です"
+requiresJava = "64bit 版の Java {major} が必要です。"
+availableOptions = "Java {major} の選択肢（HotSpot VM）"
+
+[js.settings.about]
+preReleaseTitle = "プレリリース版"
+stableReleaseTitle = "安定版"
+releaseNotesFailed = "リリースノートを読み込めませんでした。"
+
+[js.settings.updates]
+newReleaseTitle = "新しいバージョンがあります"
+newPreReleaseTitle = "新しいプレリリース版があります"
+downloadingButton = "ダウンロード中…"
+downloadButton = 'GitHub からダウンロード<span style="font-size: 10px;color: gray;text-shadow: none !important;">ランチャーを閉じてから dmg を開いて更新してください。</span>'
+latestVersionTitle = "最新バージョンです"
+checkForUpdatesButton = "アップデートを確認"
+checkingForUpdatesButton = "アップデートを確認中…"
+
+[js.settings.msftLogin]
+errorTitle = "Microsoft ログインに失敗しました"
+errorMessage = "Microsoft アカウントを認証できませんでした。もう一度お試しください。"
+okButton = "OK"
+
+[js.uibinder.startup]
+fatalErrorTitle = "致命的なエラー: 配布リストを読み込めません"
+fatalErrorMessage = "配布リストをダウンロードできず、手元に保存されたものもありませんでした。<br><br>配布リストはサーバーの最新情報が入った必須のファイルで、これが無いとランチャーを起動できません。インターネットに接続されていることを確認して、ランチャーを起動し直してください。"
+closeButton = "閉じる"
+
+[js.uibinder.validateAccount]
+failedMessageTitle = "ログインを更新できませんでした"
+failedMessage = "<strong>{account}</strong> のログインを更新できませんでした。別のアカウントを選ぶか、もう一度ログインしてください。"
+failedMessageSelectAnotherAccount = "<strong>{account}</strong> のログインを更新できませんでした。もう一度ログインしてください。"
+loginButton = "ログイン"
+selectAnotherAccountButton = "別のアカウントを選ぶ"
+
+[js.uicore.autoUpdate]
+checkingForUpdateButton = "アップデートを確認中…"
+installNowButton = "今すぐインストール"
+checkForUpdatesButton = "アップデートを確認"
+
+[js.auth.microsoft.error]
+noProfileTitle = "ログインエラー:<br>プロフィールが未設定です"
+noProfileDesc = "この Microsoft アカウントには Minecraft のプロフィールがまだありません。最近ゲームを購入した場合や Xbox Game Pass で入手した場合は、<a href=\"https://minecraft.net/\">Minecraft.net</a> でプロフィールを設定してください。<br><br>まだゲームを購入していない場合も <a href=\"https://minecraft.net/\">Minecraft.net</a> から購入できます。"
+noXboxAccountTitle = "ログインエラー:<br>Xbox アカウントがありません"
+noXboxAccountDesc = "この Microsoft アカウントには Xbox アカウントが関連付けられていません。"
+xblBannedTitle = "ログインエラー:<br>Xbox Live を利用できません"
+xblBannedDesc = "この Microsoft アカウントの国・地域では Xbox Live を利用できません。"
+under18Title = "ログインエラー:<br>保護者の承認が必要です"
+under18Desc = "18 歳未満のアカウントは、保護者がファミリーに追加する必要があります。"
+unknownTitle = "ログイン中に不明なエラーが発生しました"
+unknownDesc = "不明なエラーが発生しました。詳しくはコンソールを確認してください。"
