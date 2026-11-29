@@ -6,7 +6,15 @@
       "name": "身内MODサーバー",
       "description": "Forge 1.20.1",
       "version": "1.0.0",
-      "address": "",
+      "address": "hidden.invalid:25565",
+      "addressEncrypted": {
+        "alg": "aes-256-gcm/scrypt",
+        "salt": "NLluKVzF9hOSvOKTnrbP7w==",
+        "iv": "hTcJXRmC80y1KLL6",
+        "tag": "USfssGDqNeXwnDfkyF+Ctw==",
+        "data": "QQJXiAj+UKXBK9r5zu4=",
+        "hint": "Discord で共有された合言葉"
+      },
       "minecraftVersion": "1.20.1",
       "mainServer": true,
       "autoconnect": true,
