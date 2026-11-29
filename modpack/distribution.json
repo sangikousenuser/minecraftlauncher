@@ -1,0 +1,1428 @@
+{
+  "version": "1.0.0",
+  "servers": [
+    {
+      "id": "main-forge",
+      "name": "身内MODサーバー",
+      "description": "Forge 1.20.1",
+      "version": "1.0.0",
+      "address": "",
+      "minecraftVersion": "1.20.1",
+      "mainServer": true,
+      "autoconnect": true,
+      "javaOptions": {
+        "supported": ">=17 <22",
+        "suggestedMajor": 17,
+        "ram": {
+          "recommended": 6144,
+          "minimum": 4096
+        }
+      },
+      "modules": [
+        {
+          "id": "net.minecraftforge:forge:1.20.1-47.4.28:installer",
+          "name": "Minecraft Forge 1.20.1-47.4.28",
+          "type": "Forge",
+          "artifact": {
+            "size": 8859760,
+            "MD5": "868ef4dec1c70f360b77200282702e3d",
+            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-installer.jar"
+          },
+          "subModules": [
+            {
+              "id": "1.20.1-forge-47.4.28",
+              "name": "Forge (version.json)",
+              "type": "VersionManifest",
+              "artifact": {
+                "size": 14028,
+                "MD5": "e6c7530cc46e204799772db14baa331f",
+                "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/generated/forge/1.20.1-forge-47.4.28.json"
+              }
+            },
+            {
+              "id": "cpw.mods:securejarhandler:2.1.10",
+              "name": "Forge (securejarhandler)",
+              "type": "Library",
+              "artifact": {
+                "size": 88749,
+                "MD5": "d9ff48d1c68388270388b803fa42611e",
+                "url": "https://maven.minecraftforge.net/cpw/mods/securejarhandler/2.1.10/securejarhandler-2.1.10.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm:9.9.1",
+              "name": "Forge (asm)",
+              "type": "Library",
+              "artifact": {
+                "size": 126252,
+                "MD5": "1888ad1f49038441bb2d12aa6dffe396",
+                "url": "https://maven.minecraftforge.net/org/ow2/asm/asm/9.9.1/asm-9.9.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-commons:9.9.1",
+              "name": "Forge (asm-commons)",
+              "type": "Library",
+              "artifact": {
+                "size": 75010,
+                "MD5": "7e0ef716c43d92d29e666f820df24e2c",
+                "url": "https://maven.minecraftforge.net/org/ow2/asm/asm-commons/9.9.1/asm-commons-9.9.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-tree:9.9.1",
+              "name": "Forge (asm-tree)",
+              "type": "Library",
+              "artifact": {
+                "size": 51963,
+                "MD5": "7eb17cd0d09b03fbe473e51edfc6e4d2",
+                "url": "https://maven.minecraftforge.net/org/ow2/asm/asm-tree/9.9.1/asm-tree-9.9.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-util:9.9.1",
+              "name": "Forge (asm-util)",
+              "type": "Library",
+              "artifact": {
+                "size": 94643,
+                "MD5": "fd4d359daf227302ab9cefd36476ca72",
+                "url": "https://maven.minecraftforge.net/org/ow2/asm/asm-util/9.9.1/asm-util-9.9.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-analysis:9.9.1",
+              "name": "Forge (asm-analysis)",
+              "type": "Library",
+              "artifact": {
+                "size": 35170,
+                "MD5": "68bd4a0266ad181cfca3f1603401ca68",
+                "url": "https://maven.minecraftforge.net/org/ow2/asm/asm-analysis/9.9.1/asm-analysis-9.9.1.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:accesstransformers:8.0.4",
+              "name": "Forge (accesstransformers)",
+              "type": "Library",
+              "artifact": {
+                "size": 77756,
+                "MD5": "f0d3533f9437ba4428eaee9f28f7ecd9",
+                "url": "https://maven.minecraftforge.net/net/minecraftforge/accesstransformers/8.0.4/accesstransformers-8.0.4.jar"
+              }
+            },
+            {
+              "id": "org.antlr:antlr4-runtime:4.9.1",
+              "name": "Forge (antlr4-runtime)",
+              "type": "Library",
+              "artifact": {
+                "size": 337868,
+                "MD5": "0dcc4b860d5d8d2852ab94d58c56ca2d",
+                "url": "https://maven.minecraftforge.net/org/antlr/antlr4-runtime/4.9.1/antlr4-runtime-4.9.1.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:eventbus:6.2.33",
+              "name": "Forge (eventbus)",
+              "type": "Library",
+              "artifact": {
+                "size": 64014,
+                "MD5": "0b419ea48f46de30ee4e6241e4fdf9d4",
+                "url": "https://maven.minecraftforge.net/net/minecraftforge/eventbus/6.2.33/eventbus-6.2.33.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:forgespi:7.0.1",
+              "name": "Forge (forgespi)",
+              "type": "Library",
+              "artifact": {
+                "size": 29831,
+                "MD5": "bd34d20287dc95201fe9475a8bbc2540",
+                "url": "https://maven.minecraftforge.net/net/minecraftforge/forgespi/7.0.1/forgespi-7.0.1.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:coremods:5.2.4",
+              "name": "Forge (coremods)",
+              "type": "Library",
+              "artifact": {
+                "size": 31872,
+                "MD5": "5295505357ba9b98450c5e3121f82191",
+                "url": "https://maven.minecraftforge.net/net/minecraftforge/coremods/5.2.4/coremods-5.2.4.jar"
+              }
+            },
+            {
+              "id": "cpw.mods:modlauncher:10.0.9",
+              "name": "Forge (modlauncher)",
+              "type": "Library",
+              "artifact": {
+                "size": 130343,
+                "MD5": "07507d18d72661f8ae6a5da75bbf35be",
+                "url": "https://maven.minecraftforge.net/cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:unsafe:0.2.0",
+              "name": "Forge (unsafe)",
+              "type": "Library",
+              "artifact": {
+                "size": 2834,
+                "MD5": "2d1016ebe4c1a63dd50a59d26bd12db1",
+                "url": "https://maven.minecraftforge.net/net/minecraftforge/unsafe/0.2.0/unsafe-0.2.0.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:mergetool:1.1.5:api",
+              "name": "Forge (mergetool)",
+              "type": "Library",
+              "artifact": {
+                "size": 2572,
+                "MD5": "8df9c5bf87d004ddb884eca99bc2a4b1",
+                "url": "https://maven.minecraftforge.net/net/minecraftforge/mergetool/1.1.5/mergetool-1.1.5-api.jar"
+              }
+            },
+            {
+              "id": "com.electronwill.night-config:core:3.6.4",
+              "name": "Forge (core)",
+              "type": "Library",
+              "artifact": {
+                "size": 199834,
+                "MD5": "d83ab07267e402131fb93d899a57f5cd",
+                "url": "https://maven.minecraftforge.net/com/electronwill/night-config/core/3.6.4/core-3.6.4.jar"
+              }
+            },
+            {
+              "id": "com.electronwill.night-config:toml:3.6.4",
+              "name": "Forge (toml)",
+              "type": "Library",
+              "artifact": {
+                "size": 31816,
+                "MD5": "bc95d0709fff2164b01fd09fbc988be8",
+                "url": "https://maven.minecraftforge.net/com/electronwill/night-config/toml/3.6.4/toml-3.6.4.jar"
+              }
+            },
+            {
+              "id": "org.apache.maven:maven-artifact:3.8.5",
+              "name": "Forge (maven-artifact)",
+              "type": "Library",
+              "artifact": {
+                "size": 58077,
+                "MD5": "ce473b0d9fbfd10fe147f03fe8707d67",
+                "url": "https://maven.minecraftforge.net/org/apache/maven/maven-artifact/3.8.5/maven-artifact-3.8.5.jar"
+              }
+            },
+            {
+              "id": "net.jodah:typetools:0.6.3",
+              "name": "Forge (typetools)",
+              "type": "Library",
+              "artifact": {
+                "size": 18281,
+                "MD5": "d4a375bf382f726cf1a650ccb38a736c",
+                "url": "https://maven.minecraftforge.net/net/jodah/typetools/0.6.3/typetools-0.6.3.jar"
+              }
+            },
+            {
+              "id": "net.minecrell:terminalconsoleappender:1.2.0",
+              "name": "Forge (terminalconsoleappender)",
+              "type": "Library",
+              "artifact": {
+                "size": 15977,
+                "MD5": "679363fa893293791e55a21f81342f87",
+                "url": "https://maven.minecraftforge.net/net/minecrell/terminalconsoleappender/1.2.0/terminalconsoleappender-1.2.0.jar"
+              }
+            },
+            {
+              "id": "org.jline:jline-reader:3.12.1",
+              "name": "Forge (jline-reader)",
+              "type": "Library",
+              "artifact": {
+                "size": 150765,
+                "MD5": "a2e7b012cd9802f83321187409174a94",
+                "url": "https://maven.minecraftforge.net/org/jline/jline-reader/3.12.1/jline-reader-3.12.1.jar"
+              }
+            },
+            {
+              "id": "org.jline:jline-terminal:3.12.1",
+              "name": "Forge (jline-terminal)",
+              "type": "Library",
+              "artifact": {
+                "size": 211712,
+                "MD5": "3c52be5ab5e3847be6e62269de924cb0",
+                "url": "https://maven.minecraftforge.net/org/jline/jline-terminal/3.12.1/jline-terminal-3.12.1.jar"
+              }
+            },
+            {
+              "id": "org.spongepowered:mixin:0.8.5",
+              "name": "Forge (mixin)",
+              "type": "Library",
+              "artifact": {
+                "size": 1089277,
+                "MD5": "19b3a2ae9e445a6e626fd7d1648cfcb8",
+                "url": "https://maven.minecraftforge.net/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar"
+              }
+            },
+            {
+              "id": "org.openjdk.nashorn:nashorn-core:15.4",
+              "name": "Forge (nashorn-core)",
+              "type": "Library",
+              "artifact": {
+                "size": 2167292,
+                "MD5": "a9b3360e6a486cf62c1952c7816b7d97",
+                "url": "https://maven.minecraftforge.net/org/openjdk/nashorn/nashorn-core/15.4/nashorn-core-15.4.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:JarJarSelector:0.3.19",
+              "name": "Forge (JarJarSelector)",
+              "type": "Library",
+              "artifact": {
+                "size": 17374,
+                "MD5": "2bb6cbe0e6c6fbcd8f92d2e6b1ea678e",
+                "url": "https://maven.minecraftforge.net/net/minecraftforge/JarJarSelector/0.3.19/JarJarSelector-0.3.19.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:JarJarMetadata:0.3.19",
+              "name": "Forge (JarJarMetadata)",
+              "type": "Library",
+              "artifact": {
+                "size": 15895,
+                "MD5": "9633546d299d4282ca68d10582be1c8f",
+                "url": "https://maven.minecraftforge.net/net/minecraftforge/JarJarMetadata/0.3.19/JarJarMetadata-0.3.19.jar"
+              }
+            },
+            {
+              "id": "cpw.mods:bootstraplauncher:1.1.2",
+              "name": "Forge (bootstraplauncher)",
+              "type": "Library",
+              "artifact": {
+                "size": 8284,
+                "MD5": "48f5255aa337344c467c0150d347813d",
+                "url": "https://maven.minecraftforge.net/cpw/mods/bootstraplauncher/1.1.2/bootstraplauncher-1.1.2.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:JarJarFileSystems:0.3.19",
+              "name": "Forge (JarJarFileSystems)",
+              "type": "Library",
+              "artifact": {
+                "size": 32195,
+                "MD5": "c2be1a88b63eb1b58b00ab6e498cd97d",
+                "url": "https://maven.minecraftforge.net/net/minecraftforge/JarJarFileSystems/0.3.19/JarJarFileSystems-0.3.19.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:fmlloader:1.20.1-47.4.28",
+              "name": "Forge (fmlloader)",
+              "type": "Library",
+              "artifact": {
+                "size": 270955,
+                "MD5": "ed8c927a9604ea95fcd80e155fa09ceb",
+                "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/1.20.1-47.4.28/fmlloader-1.20.1-47.4.28.jar"
+              }
+            },
+            {
+              "id": "net.minecraftforge:fmlearlydisplay:1.20.1-47.4.28",
+              "name": "Forge (fmlearlydisplay)",
+              "type": "Library",
+              "artifact": {
+                "size": 170512,
+                "MD5": "eb6c9b1a51fc133d55345ed72add8a02",
+                "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/1.20.1-47.4.28/fmlearlydisplay-1.20.1-47.4.28.jar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "modpack.main-forge:advancedae:cf346543",
+          "name": "AdvancedAE-1.3.6-1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2486306,
+            "MD5": "cf3465436ef170b81cb78adbc628138f",
+            "url": "https://cdn.modrinth.com/data/rxYaglEe/versions/d83Wdhdn/AdvancedAE-1.3.6-1.20.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:apotheosis:db02304c",
+          "name": "Apotheosis-1.20.1-7.4.8",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2803994,
+            "MD5": "db02304c99d20ff51d4c2427d33c9044",
+            "url": "https://cdn.modrinth.com/data/rqFWfVlz/versions/tT3CLYvK/Apotheosis-1.20.1-7.4.8.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:apothicattributes:d4f8d194",
+          "name": "ApothicAttributes-1.20.1-1.3.7",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 227511,
+            "MD5": "d4f8d1945416d5150cd67d27469b5ce9",
+            "url": "https://cdn.modrinth.com/data/DGaH8Rh0/versions/fwL9CWGd/ApothicAttributes-1.20.1-1.3.7.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:bookshelf-forge:984cc53b",
+          "name": "Bookshelf-Forge-1.20.1-20.2.15",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 343925,
+            "MD5": "984cc53b314436f57e3bf72b8a1ba62b",
+            "url": "https://cdn.modrinth.com/data/uy4Cnpcm/versions/7eS5OIHj/Bookshelf-Forge-1.20.1-20.2.15.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:botania:d220ce67",
+          "name": "Botania-1.20.1-456-FORGE",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 12226445,
+            "MD5": "d220ce67db728fe237bda7cf778839c0",
+            "url": "https://cdn.modrinth.com/data/pfjLUfGv/versions/npY4sRWF/Botania-1.20.1-456-FORGE.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:botanypots-forge:41150185",
+          "name": "BotanyPots-Forge-1.20.1-13.0.43",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1050211,
+            "MD5": "41150185ad7b2e35ed92d496aa3c07e0",
+            "url": "https://cdn.modrinth.com/data/U6BUTZ7K/versions/GHNPFUnp/BotanyPots-Forge-1.20.1-13.0.43.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:cognition:918d8b2a",
+          "name": "Cognition-v2.4.12-1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 647568,
+            "MD5": "918d8b2aeb27ad3d7588d2255132abc0",
+            "url": "https://cdn.modrinth.com/data/9GdSY2FZ/versions/UFKszA5B/Cognition-v2.4.12-1.20.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:colossalchests:81462a45",
+          "name": "ColossalChests-1.20.1-1.8.7",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 229172,
+            "MD5": "81462a456cb1edf85c5f94f9c5edcdaf",
+            "url": "https://cdn.modrinth.com/data/V8HM9qmm/versions/YQproBHx/ColossalChests-1.20.1-1.8.7.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:creativecore_forge:7aabe100",
+          "name": "CreativeCore_FORGE_v2.12.32_mc1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1158417,
+            "MD5": "7aabe100af362d0df92d8ea1dbc2667b",
+            "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/IbFWHI5h/CreativeCore_FORGE_v2.12.32_mc1.20.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:cucumber:d7d34a75",
+          "name": "Cucumber-1.20.1-7.0.16",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 271462,
+            "MD5": "d7d34a7584041977e493198a666c2db4",
+            "url": "https://cdn.modrinth.com/data/Rw1NrDzF/versions/xnLznSfT/Cucumber-1.20.1-7.0.16.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:cyclopscore:a4988217",
+          "name": "CyclopsCore-1.20.1-1.22.5",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 924124,
+            "MD5": "a4988217f9658b753e4aa90dedb8eab1",
+            "url": "https://cdn.modrinth.com/data/Z9DM0LJ4/versions/YapwTrss/CyclopsCore-1.20.1-1.22.5.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:enhancedvisuals_forge:8df8c904",
+          "name": "EnhancedVisuals_FORGE_v1.8.2_mc1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4726286,
+            "MD5": "8df8c9043267068df9f4e52de0116c93",
+            "url": "https://cdn.modrinth.com/data/KjL0jE2w/versions/m3cjYtkA/EnhancedVisuals_FORGE_v1.8.2_mc1.20.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:farmersdelight:a61302a3",
+          "name": "FarmersDelight-1.20.1-1.3.4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3311051,
+            "MD5": "a61302a31849ad9c37c6ac6e59268b75",
+            "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/SiIpcZzM/FarmersDelight-1.20.1-1.3.4.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:hyperlink:83fb95f8",
+          "name": "Hyperlink-1201.2.4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1601439,
+            "MD5": "83fb95f816543c3498255a3a6a0cb066",
+            "url": "https://cdn.modrinth.com/data/95tMsYuT/versions/yELimAYj/Hyperlink-1201.2.4.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:justenoughprofessions-forge:bee91e28",
+          "name": "JustEnoughProfessions-forge-1.20.1-3.0.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 24607,
+            "MD5": "bee91e2889507c9264155b4eb8e1b864",
+            "url": "https://cdn.modrinth.com/data/kB56GtWA/versions/ANKVJC3T/JustEnoughProfessions-forge-1.20.1-3.0.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:justenoughresources:413f7d42",
+          "name": "JustEnoughResources-1.20.1-1.4.0.247",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 276231,
+            "MD5": "413f7d427a16254ec8e08f78094a206d",
+            "url": "https://cdn.modrinth.com/data/uEfK2CXF/versions/jW52tbTk/JustEnoughResources-1.20.1-1.4.0.247.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:libx:2c7126e9",
+          "name": "LibX-1.20.1-5.0.12",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1253011,
+            "MD5": "2c7126e987fab7977637f59e1b473a93",
+            "url": "https://cdn.modrinth.com/data/qEH6GYul/versions/Lc0q4GAj/LibX-1.20.1-5.0.12.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:mantle:cecaa22f",
+          "name": "Mantle-1.20.1-1.11.128",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1668148,
+            "MD5": "cecaa22f3af88f2a32d16549c2832135",
+            "url": "https://cdn.modrinth.com/data/Cg6Uc79H/versions/WWRIIbP8/Mantle-1.20.1-1.11.128.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:mekanism:3791fb5c",
+          "name": "Mekanism-1.20.1-10.4.16.80",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 12558456,
+            "MD5": "3791fb5cf1e8b6f583d3a00d5115d1ee",
+            "url": "https://cdn.modrinth.com/data/Ce6I4WUE/versions/uxe1WQp4/Mekanism-1.20.1-10.4.16.80.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:mekanism-water-generator-rebuild:8836d686",
+          "name": "Mekanism-Water-Generator-Rebuild-1201-1.1.9",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 190236,
+            "MD5": "8836d6865cd66a9f473cae1941b885d6",
+            "url": "https://cdn.modrinth.com/data/4VYBNQnf/versions/Szll4S1P/Mekanism-Water-Generator-Rebuild-1201-1.1.9.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:mekanismadditions:af32e56e",
+          "name": "MekanismAdditions-1.20.1-10.4.16.80",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1136805,
+            "MD5": "af32e56e97b39d670c9b6cd0bbced4b7",
+            "url": "https://cdn.modrinth.com/data/a6F3uASn/versions/RFiZ24he/MekanismAdditions-1.20.1-10.4.16.80.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:mekanismdelight:722e39d9",
+          "name": "MekanismDelight-1.20.1-1.1.3",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 144618,
+            "MD5": "722e39d9f71ac8e11edf0b972318e667",
+            "url": "https://cdn.modrinth.com/data/NEUFDicS/versions/7TaHijd8/MekanismDelight-1.20.1-1.1.3.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:mekanismgenerators:5ecedb27",
+          "name": "MekanismGenerators-1.20.1-10.4.16.80",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1054586,
+            "MD5": "5ecedb27379b4543b28c0860f9c2fbf4",
+            "url": "https://cdn.modrinth.com/data/OFVYKsAk/versions/Th4Czz4N/MekanismGenerators-1.20.1-10.4.16.80.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:mekanismpipezfix:a80ed62b",
+          "name": "MekanismPipezFix-1.20.1-1.0.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 216415,
+            "MD5": "a80ed62bfb5638eef5a18471e3fca528",
+            "url": "https://cdn.modrinth.com/data/TXcBL9V3/versions/WjsK3QoO/MekanismPipezFix-1.20.1-1.0.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:mekanismtools:5fbc84c8",
+          "name": "MekanismTools-1.20.1-10.4.16.80",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 517999,
+            "MD5": "5fbc84c81cff26ba2d49c8ac7647f9e4",
+            "url": "https://cdn.modrinth.com/data/tqQpq1lt/versions/VzpFbUpF/MekanismTools-1.20.1-10.4.16.80.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:mysticalagradditions:ffc54a21",
+          "name": "MysticalAgradditions-1.20.1-7.0.12",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 335056,
+            "MD5": "ffc54a21effcee517c6eb5dd40087c9b",
+            "url": "https://cdn.modrinth.com/data/pl0jGXIx/versions/48qKWNA7/MysticalAgradditions-1.20.1-7.0.12.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:mysticalagriculture:a1822656",
+          "name": "MysticalAgriculture-1.20.1-7.0.24",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2372822,
+            "MD5": "a18226569270fc377fe3caf1089a3426",
+            "url": "https://cdn.modrinth.com/data/C95ReXie/versions/EEilTecF/MysticalAgriculture-1.20.1-7.0.24.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:mythicbotany:6c2b6b72",
+          "name": "MythicBotany-1.20.1-4.0.4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2233413,
+            "MD5": "6c2b6b72de2b8641bd1ca82556b62ae2",
+            "url": "https://cdn.modrinth.com/data/7tl2Pt3c/versions/1IR2M8cY/MythicBotany-1.20.1-4.0.4.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:patchouli:78bd223d",
+          "name": "Patchouli-1.20.1-85-FORGE",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 642732,
+            "MD5": "78bd223d069fa9491e940d99a8f426b3",
+            "url": "https://cdn.modrinth.com/data/nU0bVIaL/versions/94dtOLgZ/Patchouli-1.20.1-85-FORGE.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:placebo:13133ab9",
+          "name": "Placebo-1.20.1-8.6.3",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 282474,
+            "MD5": "13133ab9989e8474931cd7a86bd19cc5",
+            "url": "https://cdn.modrinth.com/data/tCkE8p2N/versions/6SkuAGoz/Placebo-1.20.1-8.6.3.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:re-avaritia-forge:57575c96",
+          "name": "Re-Avaritia-forge-1.20.1-1.4.4-release",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4380014,
+            "MD5": "57575c967c697cda48d418ba7ee57895",
+            "url": "https://cdn.modrinth.com/data/QeB3NRC5/versions/PIZk2hki/Re-Avaritia-forge-1.20.1-1.4.4-release.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:slashbladeresharped:7854fe87",
+          "name": "SlashBladeResharped-1.20.1-1.9.65",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3852898,
+            "MD5": "7854fe87f3b2498eeffc2c7f202c75b7",
+            "url": "https://cdn.modrinth.com/data/8T53F0sy/versions/pdMMavGH/SlashBladeResharped-1.20.1-1.9.65.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:tconstruct:5f962ca0",
+          "name": "TConstruct-1.20.1-3.12.1.231",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 23870231,
+            "MD5": "5f962ca00523f0512e513697fc9d3362",
+            "url": "https://cdn.modrinth.com/data/rxIIYO6c/versions/Fv0zTUuh/TConstruct-1.20.1-3.12.1.231.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:tinkers-thinking:e802f1b7",
+          "name": "Tinkers-Thinking-0.2.4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 6162902,
+            "MD5": "e802f1b77b4e2f419c724f40a5a5b04c",
+            "url": "https://cdn.modrinth.com/data/yMtiecO6/versions/e69ugdV9/Tinkers-Thinking-0.2.4.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:tofucraftreload:0d05f437",
+          "name": "TofuCraftReload-1.20.1-5.18.4.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 10490699,
+            "MD5": "0d05f43780451ea9da74cb078ecb7b56",
+            "url": "https://cdn.modrinth.com/data/69rMY8bC/versions/1Uu5lEoE/TofuCraftReload-1.20.1-5.18.4.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:torcherino-forge:c9354b94",
+          "name": "Torcherino-forge-1.20.1-20.0.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 120237,
+            "MD5": "c9354b94ffeee17d1979b420cf525d8e",
+            "url": "https://cdn.modrinth.com/data/BUIMWY7q/versions/wawVsjXv/Torcherino-forge-1.20.1-20.0.0.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:addonapi-mc:40872d2d",
+          "name": "addonapi-mc1.20.1-2.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 17542,
+            "MD5": "40872d2d4f7cbf5fe52cb488a4b51d5a",
+            "url": "https://cdn.modrinth.com/data/1keAhoAI/versions/rIm6xwhy/addonapi-mc1.20.1-2.1.0.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:advancedae_addon:182a2dc4",
+          "name": "advancedae_addon-20.1.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 649295,
+            "MD5": "182a2dc41d5d8b5dfcde7693d531ac0c",
+            "url": "https://cdn.modrinth.com/data/JaPlnBPl/versions/qpkxoVDv/advancedae_addon-20.1.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:aeinfinitybooster-forge:bf98b403",
+          "name": "aeinfinitybooster-forge-2.1.2+mc1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 41907,
+            "MD5": "bf98b403b78cc85354b44d63b5a90bc9",
+            "url": "https://cdn.modrinth.com/data/VQhDBNs8/versions/vBYlXz92/aeinfinitybooster-forge-2.1.2%2Bmc1.20.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:appliedenergistics:5883aefc",
+          "name": "appliedenergistics2-forge-15.4.12",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 8501298,
+            "MD5": "5883aefc479c0a8e5fd5530ba782c24a",
+            "url": "https://cdn.modrinth.com/data/XxWD5pD3/versions/QRpVsqDI/appliedenergistics2-forge-15.4.12.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:architectury:76b40d40",
+          "name": "architectury-9.2.14-forge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 580602,
+            "MD5": "76b40d407b6bf0257dd1dab6d3d395d5",
+            "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:azurelib-neo:7f6e4c48",
+          "name": "azurelib-neo-1.20.1-3.2.9",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1589160,
+            "MD5": "7f6e4c48ece57e5ea763e369b36f7087",
+            "url": "https://cdn.modrinth.com/data/7zlUOZvb/versions/UseEzxfs/azurelib-neo-1.20.1-3.2.9.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:bagus_lib:169b60e1",
+          "name": "bagus_lib-1.20.1-5.6.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 185510,
+            "MD5": "169b60e1fa35f0ba689a3d5c7d3021e1",
+            "url": "https://cdn.modrinth.com/data/95nSN4Rd/versions/EutpppUn/bagus_lib-1.20.1-5.6.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:balm-forge:05e9965a",
+          "name": "balm-forge-1.20.1-7.3.44",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 561741,
+            "MD5": "05e9965a5b81cfad51778e86113665ea",
+            "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/dDN38ae7/balm-forge-1.20.1-7.3.44.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:biggerstacks:b73801da",
+          "name": "biggerstacks-1.20.1-2026.06.17-all",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1275777,
+            "MD5": "b73801dae36ce1851da9e856ff9b2425",
+            "url": "https://cdn.modrinth.com/data/hcK0pdrI/versions/uUorHnBg/biggerstacks-1.20.1-2026.06.17-all.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:carryon-forge:8956b37c",
+          "name": "carryon-forge-1.20.1-2.1.2.7",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 439457,
+            "MD5": "8956b37c2ae11cc5522c8404a262c6b7",
+            "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/edGQD16r/carryon-forge-1.20.1-2.1.2.7.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:cloth-config:ca5de5ac",
+          "name": "cloth-config-11.1.136-forge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1181413,
+            "MD5": "ca5de5acbcb4a30c010aa6953bd7ef53",
+            "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/t8TXrZvZ/cloth-config-11.1.136-forge.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:constructionwand:e17b0f6b",
+          "name": "constructionwand-1.20.1-2.11",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 210312,
+            "MD5": "e17b0f6b4fa378d6750a9030a5aca9e0",
+            "url": "https://cdn.modrinth.com/data/bV2crgLh/versions/XCgKj8gL/constructionwand-1.20.1-2.11.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:constructs_casting:a624652a",
+          "name": "constructs_casting-2.2.5",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2001758,
+            "MD5": "a624652a910cc02873247297e582f89b",
+            "url": "https://cdn.modrinth.com/data/nuBOPsPE/versions/UYAU4ZNo/constructs_casting-2.2.5.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:corpse-forge:dd13eed6",
+          "name": "corpse-forge-1.20.1-1.0.23",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 245643,
+            "MD5": "dd13eed6de02864d464437c640ff7452",
+            "url": "https://cdn.modrinth.com/data/WrpuIfhw/versions/7fc0hJN6/corpse-forge-1.20.1-1.0.23.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:create:6ebc5c57",
+          "name": "create-1.20.1-6.0.8",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 19170905,
+            "MD5": "6ebc5c57638c1678359eac65b924c310",
+            "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/8amzvn9x/create-1.20.1-6.0.8.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:create_enchantment_industry:6098ed9a",
+          "name": "create_enchantment_industry-1.4.1-for-create-6.0.8",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 503399,
+            "MD5": "6098ed9ad4b21947f4cd36e3c6d78911",
+            "url": "https://cdn.modrinth.com/data/JWGBpFUP/versions/caLmFTZ1/create_enchantment_industry-1.4.1-for-create-6.0.8.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:curios-forge:2fdcc97c",
+          "name": "curios-forge-5.14.1+1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 398066,
+            "MD5": "2fdcc97cbc66c4b2492b407c792e7159",
+            "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:displaydelight:3044fc62",
+          "name": "displaydelight-1.7.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1163304,
+            "MD5": "3044fc6236cdf15c20da48addafaee79",
+            "url": "https://cdn.modrinth.com/data/yXepZhp8/versions/fbMqu6gy/displaydelight-1.7.0.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:dummmmmmy:cce8b858",
+          "name": "dummmmmmy-1.20-2.0.12-forge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 839685,
+            "MD5": "cce8b85852b9a3fff8570a19ec3d9e90",
+            "url": "https://cdn.modrinth.com/data/Adega8YN/versions/c1HMqDvI/dummmmmmy-1.20-2.0.12-forge.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:easy-villagers-forge:4d187798",
+          "name": "easy-villagers-forge-1.20.1-1.1.39",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 414689,
+            "MD5": "4d1877983b93513d1a3682f67c3c5a2b",
+            "url": "https://cdn.modrinth.com/data/Kaov2qgi/versions/mmqcSSvf/easy-villagers-forge-1.20.1-1.1.39.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:embeddium:1dfb2ee4",
+          "name": "embeddium-0.3.31+mc1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1320675,
+            "MD5": "1dfb2ee49ce9ad5d484ff3eea0d628b7",
+            "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:entityculling-forge:c256f485",
+          "name": "entityculling-forge-1.12.1-mc1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1528604,
+            "MD5": "c256f485ce2fa6440149b1e28c3ed4fd",
+            "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/Udu5Sovd/entityculling-forge-1.12.1-mc1.20.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:epic-structures-villages:73041c1e",
+          "name": "epic-structures-villages-2.0.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 18704814,
+            "MD5": "73041c1e6bd46553131c40d694bd6134",
+            "url": "https://cdn.modrinth.com/data/4OeMBkiG/versions/hCRa4eFr/epic-structures-villages-2.0.0.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:ferritecore:f52f5382",
+          "name": "ferritecore-6.0.1-forge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 123034,
+            "MD5": "f52f538207a4829d7060550092ce2383",
+            "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:geckolib-forge:1b8bd851",
+          "name": "geckolib-forge-1.20.1-4.8.4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1038209,
+            "MD5": "1b8bd851bc57e2b87e285b98a7d92c76",
+            "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/aC5KMoNg/geckolib-forge-1.20.1-4.8.4.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:guideme:0d892c2b",
+          "name": "guideme-20.1.15",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 9414827,
+            "MD5": "0d892c2b4af52459ac6a639040374916",
+            "url": "https://cdn.modrinth.com/data/Ck4E7v7R/versions/i7Tp1AHw/guideme-20.1.15.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:immersive_paintings:ab2fec89",
+          "name": "immersive_paintings-0.6.13+1.20.1-forge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4856103,
+            "MD5": "ab2fec8953068e5b3578dd4b8439bd4a",
+            "url": "https://cdn.modrinth.com/data/6txNkua3/versions/DYpJU8lA/immersive_paintings-0.6.13%2B1.20.1-forge.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:improvedmobs:d7bcb806",
+          "name": "improvedmobs-1.20.1-1.13.7-forge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 335652,
+            "MD5": "d7bcb806095c847fcbde0345231f6085",
+            "url": "https://cdn.modrinth.com/data/23MovWyi/versions/hQPzm4z2/improvedmobs-1.20.1-1.13.7-forge.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:irons_lib:07948869",
+          "name": "irons_lib-1.20.1-2.4.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1152936,
+            "MD5": "07948869e2ec79932dfc7556037606dd",
+            "url": "https://cdn.modrinth.com/data/9nfaJPtX/versions/GxKHQobH/irons_lib-1.20.1-2.4.0.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:irons_restrictions:d3e5364d",
+          "name": "irons_restrictions-1.20.1-1.4.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 874344,
+            "MD5": "d3e5364d96bb58196de304eb8e62ddfc",
+            "url": "https://cdn.modrinth.com/data/Hrfqig7V/versions/NiRVxSBs/irons_restrictions-1.20.1-1.4.0.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:irons_spellbooks:80430dfb",
+          "name": "irons_spellbooks-1.20.1-3.16.3",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 15570397,
+            "MD5": "80430dfbfab4af59e45ffb9d4d601762",
+            "url": "https://cdn.modrinth.com/data/s4OWxYQQ/versions/hZaEegS9/irons_spellbooks-1.20.1-3.16.3.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:irons_spells_dynamic_skilltree:7ce14cf7",
+          "name": "irons_spells_dynamic_skilltree_1.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 254720,
+            "MD5": "7ce14cf7e9bf74b8e3d987f918cc960a",
+            "url": "https://cdn.modrinth.com/data/cdEXZLO4/versions/j2XQWLuk/irons_spells_dynamic_skilltree_1.1.0.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:jei:1776262e",
+          "name": "jei-1.20.1-forge-15.74.0.234",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4805946,
+            "MD5": "1776262e184bcc5ec265b30987efa70f",
+            "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/6E4ps2ER/jei-1.20.1-forge-15.74.0.234.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:l:39a20693",
+          "name": "l2complements-2.6.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1211184,
+            "MD5": "39a20693b7856351e75774f5334fb172",
+            "url": "https://cdn.modrinth.com/data/oPrh2Lz3/versions/TvdiYrC4/l2complements-2.6.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:l:5027cb40",
+          "name": "l2hostility-2.5.19",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1410582,
+            "MD5": "5027cb40b76b2f427fc9ebfe9eb5b9af",
+            "url": "https://cdn.modrinth.com/data/CbV689EN/versions/ou0FsY4Y/l2hostility-2.5.19.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:l:c8c3b1f4",
+          "name": "l2library-2.5.7",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 980795,
+            "MD5": "c8c3b1f4d32e423d8c3e22af55572b2c",
+            "url": "https://cdn.modrinth.com/data/4Vh3BQ3F/versions/sQK4WsgJ/l2library-2.5.7.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:lionfishapi:76af08dd",
+          "name": "lionfishapi-3.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 101931,
+            "MD5": "76af08dd2f58d5557d13162d855f4cc9",
+            "url": "https://cdn.modrinth.com/data/FoVacERa/versions/CPftDBcY/lionfishapi-3.0.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:lootr-forge:56dd6966",
+          "name": "lootr-forge-1.20-0.7.35.94",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 463485,
+            "MD5": "56dd6966de4ba641cf00ef5b9ce8d2d7",
+            "url": "https://cdn.modrinth.com/data/EltpO5cN/versions/mWTXC1ZX/lootr-forge-1.20-0.7.35.94.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:mekanism_enchantable-forge:d4f84e1b",
+          "name": "mekanism_enchantable-forge-1.20.1-v0.1.3",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 48109,
+            "MD5": "d4f84e1b57b74aa998f12d68d86fcb7d",
+            "url": "https://cdn.modrinth.com/data/OGG107yG/versions/cKML34qJ/mekanism_enchantable-forge-1.20.1-v0.1.3.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:mekanism_extras:f3a2e6c5",
+          "name": "mekanism_extras-1.20.1-1.5.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2063983,
+            "MD5": "f3a2e6c501c53f16f6c7e17d7e64057a",
+            "url": "https://cdn.modrinth.com/data/HUZkxNTQ/versions/9T6CetkG/mekanism_extras-1.20.1-1.5.0.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:mezz_config:89d8d8f4",
+          "name": "mezz_config-1.20.1-forge-0.7.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 387068,
+            "MD5": "89d8d8f4b587c5a64cd9d2f5fab0dddd",
+            "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/wcPo3ErK/mezz_config-1.20.1-forge-0.7.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:modernfix-forge:271be492",
+          "name": "modernfix-forge-5.27.93+mc1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1012808,
+            "MD5": "271be492b95b343e9aa1a195a4aeda53",
+            "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/PJeJimdc/modernfix-forge-5.27.93%2Bmc1.20.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:moonlight:c80b924d",
+          "name": "moonlight-1.20-2.16.39-forge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1423451,
+            "MD5": "c80b924d3430e6dd61371ff5ac17f312",
+            "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/rF6052yd/moonlight-1.20-2.16.39-forge.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:oculus-mc:1dd89163",
+          "name": "oculus-mc1.20.1-1.8.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2851119,
+            "MD5": "1dd891634ac21591b5a692471f112572",
+            "url": "https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:pipez-forge:051f03af",
+          "name": "pipez-forge-1.20.1-1.2.26",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 431616,
+            "MD5": "051f03af19707ad8e9a29a0d6cb31f67",
+            "url": "https://cdn.modrinth.com/data/iRmWy6ga/versions/Mtjt7u5h/pipez-forge-1.20.1-1.2.26.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:player-animation-lib-forge:46f85541",
+          "name": "player-animation-lib-forge-1.0.2-rc1+1.20",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 181437,
+            "MD5": "46f8554181d4d240075ea4919d01fd01",
+            "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/xe2EVE6q/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:polymorph-forge:1920ae2f",
+          "name": "polymorph-forge-0.49.11+1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 301935,
+            "MD5": "1920ae2f01cf42eae705ab5530671d7d",
+            "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/5lNATnbO/polymorph-forge-0.49.11%2B1.20.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:pufferfish_unofficial_additions:e2d1123e",
+          "name": "pufferfish_unofficial_additions-1.20.1-2.2.4-all",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 230329,
+            "MD5": "e2d1123e6fcd6038ae0f52838072d954",
+            "url": "https://cdn.modrinth.com/data/IAao6ECB/versions/zBxbtY3a/pufferfish_unofficial_additions-1.20.1-2.2.4-all.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:puffish_attributes:2156c02c",
+          "name": "puffish_attributes-0.8.2-1.20-forge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 237815,
+            "MD5": "2156c02cb57aae6758222f3bc66409d8",
+            "url": "https://cdn.modrinth.com/data/FCFcFw09/versions/IG5KY4Qf/puffish_attributes-0.8.2-1.20-forge.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:puffish_skills:cb96a929",
+          "name": "puffish_skills-0.19.2-1.20-forge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 646512,
+            "MD5": "cb96a929d147a63c7e63be1be1fcacad",
+            "url": "https://cdn.modrinth.com/data/hqQqvaa4/versions/zfbPzmtb/puffish_skills-0.19.2-1.20-forge.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:rpgleveling:eb81904f",
+          "name": "rpgleveling-1.3.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 90554,
+            "MD5": "eb81904f3d50441fe871bc96a12bf9d7",
+            "url": "https://cdn.modrinth.com/data/a5gSoH7l/versions/n97mN2rp/rpgleveling-1.3.2.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:sophisticatedbackpacks:3413faa3",
+          "name": "sophisticatedbackpacks-1.20.1-3.26.21.2256",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1234018,
+            "MD5": "3413faa35c9532760248df5cfa9d6b27",
+            "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/gKcE0zFj/sophisticatedbackpacks-1.20.1-3.26.21.2256.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:sophisticatedcore:9198f995",
+          "name": "sophisticatedcore-1.20.1-1.5.33.2475",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1783674,
+            "MD5": "9198f995a5631c3423bc0fd436602af0",
+            "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/rFTJElZC/sophisticatedcore-1.20.1-1.5.33.2475.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:sophisticatedstorage:6acfe192",
+          "name": "sophisticatedstorage-1.20.1-1.5.19.2243",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2104736,
+            "MD5": "6acfe192efe401be4839c062a218d72e",
+            "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/ggHmyFPj/sophisticatedstorage-1.20.1-1.5.19.2243.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:squatgrow-forge:156f37d2",
+          "name": "squatgrow-forge-5.3.0+mc1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 33811,
+            "MD5": "156f37d244c716714a03cdb2ab7d6b8b",
+            "url": "https://cdn.modrinth.com/data/b5JMdB5V/versions/GqQjv0rk/squatgrow-forge-5.3.0%2Bmc1.20.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:superbwarfare:5d88e742",
+          "name": "superbwarfare-0.8.9.2-mc1.20.1-65d985a64-all",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 42118965,
+            "MD5": "5d88e7423b4849f3dc145f45e88de9eb",
+            "url": "https://cdn.modrinth.com/data/Cd3DYqzn/versions/81Iyv9ao/superbwarfare-0.8.9.2-mc1.20.1-65d985a64-all.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:supermartijn:cbece619",
+          "name": "supermartijn642configlib-1.1.8-forge-mc1.20",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 206584,
+            "MD5": "cbece61946d4e059e90806c19dd66082",
+            "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/ZKor79dR/supermartijn642configlib-1.1.8-forge-mc1.20.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:supermartijn:4d50ce40",
+          "name": "supermartijn642corelib-1.1.26b-forge-mc1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 599964,
+            "MD5": "4d50ce407cb0bede88761d4c387456f2",
+            "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/IezBcT86/supermartijn642corelib-1.1.26b-forge-mc1.20.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:tcompat:c4a9f300",
+          "name": "tcompat-1.20.1-2.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 16391106,
+            "MD5": "c4a9f3005c2fc51b5f3c2f7fa2b4baeb",
+            "url": "https://cdn.modrinth.com/data/7dqAlUms/versions/rPvJmwfO/tcompat-1.20.1-2.1.0.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:tconjei:8533b9e7",
+          "name": "tconjei-1.20.1-1.6.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 43249,
+            "MD5": "8533b9e728c13892e687612b7f12727d",
+            "url": "https://cdn.modrinth.com/data/DhBtjMiv/versions/1wiGg9QB/tconjei-1.20.1-1.6.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:tenshilib:122615fb",
+          "name": "tenshilib-1.20.1-1.7.6-forge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 465737,
+            "MD5": "122615fbf09e2af75d94d6cb3c305093",
+            "url": "https://cdn.modrinth.com/data/P2rffivS/versions/5elJ9ZTS/tenshilib-1.20.1-1.7.6-forge.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:ticex-mc:20dc7d57",
+          "name": "ticex-mc1.20.1-0.7.1-all",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4906133,
+            "MD5": "20dc7d5741eda9fb5c94b0a78017e3d9",
+            "url": "https://cdn.modrinth.com/data/ZDgJ7ogS/versions/PFQI81hP/ticex-mc1.20.1-0.7.1-all.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:tofucreate:1adf582a",
+          "name": "tofucreate-1.20.1-1.0.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 131634,
+            "MD5": "1adf582ab78341b96993ea31c0e02ee3",
+            "url": "https://cdn.modrinth.com/data/SNoLi0im/versions/LN0rWFCY/tofucreate-1.20.1-1.0.0.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:tofudelight:c8ba19f3",
+          "name": "tofudelight-1.20.1-4.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 74324,
+            "MD5": "c8ba19f36cd2d6d0473d723ec648db73",
+            "url": "https://cdn.modrinth.com/data/aRSw5ou4/versions/ERIpMgna/tofudelight-1.20.1-4.1.0.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:toms_extensions:b3d272db",
+          "name": "toms_extensions-0.2.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 142836,
+            "MD5": "b3d272dba4bb402b91f4e0938c9a2076",
+            "url": "https://cdn.modrinth.com/data/PAFek9AE/versions/iO1X0Ckd/toms_extensions-0.2.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:toms_storage:9fac0628",
+          "name": "toms_storage-1.20-1.7.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 520148,
+            "MD5": "9fac0628fc9767b1bc50dbae38851e11",
+            "url": "https://cdn.modrinth.com/data/XZNI4Cpy/versions/XELeoPjZ/toms_storage-1.20-1.7.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:trashcans:4dbf611a",
+          "name": "trashcans-1.1.2-forge-mc1.20.4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 169011,
+            "MD5": "4dbf611a845e08541bb2a3d60eabc76c",
+            "url": "https://cdn.modrinth.com/data/4QrnfueM/versions/6PALthRw/trashcans-1.1.2-forge-mc1.20.4.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:urushi:0d87fcdf",
+          "name": "urushi-1.20.1-6.6.3",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 12334824,
+            "MD5": "0d87fcdf44ab16cf5c7fe23fcab1ea5d",
+            "url": "https://cdn.modrinth.com/data/Tf60af6f/versions/hwMSIM0N/urushi-1.20.1-6.6.3.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:waystones-forge:d61d808c",
+          "name": "waystones-forge-1.20.1-14.1.21",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 536782,
+            "MD5": "d61d808c97ffd5a48c8b58969219b557",
+            "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/Y0IgdaoP/waystones-forge-1.20.1-14.1.21.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:wind_spellbooks:abfca9f1",
+          "name": "wind_spellbooks-1.20.1-1.0.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 482113,
+            "MD5": "abfca9f1570a2c95c677420ee8375691",
+            "url": "https://cdn.modrinth.com/data/nTApwmMc/versions/Rnn55z6s/wind_spellbooks-1.20.1-1.0.0.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:xaerominimap-forge:90ad4deb",
+          "name": "xaerominimap-forge-1.20.1-26.6.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2196194,
+            "MD5": "90ad4deb039c88524e63d9a6f361c37d",
+            "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/dB6E0CY9/xaerominimap-forge-1.20.1-26.6.0.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:xaeroworldmap-forge:68adfbd2",
+          "name": "xaeroworldmap-forge-1.20.1-1.47.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1429424,
+            "MD5": "68adfbd2bb723adddf2b71ba8e15e51f",
+            "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/KtEupJvB/xaeroworldmap-forge-1.20.1-1.47.0.jar"
+          }
+        },
+        {
+          "id": "file:datapacks/Create_Experience_Backport.zip",
+          "name": "Create_Experience_Backport",
+          "type": "File",
+          "artifact": {
+            "size": 845,
+            "MD5": "b8a09cadd6a3be9167bdcbccce78c9a2",
+            "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/datapacks/Create_Experience_Backport.zip",
+            "path": "datapacks/Create_Experience_Backport.zip"
+          }
+        }
+      ]
+    }
+  ]
+}
