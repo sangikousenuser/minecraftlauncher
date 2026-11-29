@@ -50,6 +50,7 @@ if(!isDev){
                 if(process.platform === 'darwin'){
                     info.darwindownload = `https://github.com/sangikousenuser/minecraftlauncher/releases/download/v${info.version}/Friends-Modpack-Launcher-setup-${info.version}${process.arch === 'arm64' ? '-arm64' : '-x64'}.dmg`
                     showUpdateUI(info)
+                    promptUpdate(info, false)
                 }
                 
                 populateSettingsUpdateInformation(info)
@@ -62,6 +63,7 @@ if(!isDev){
                     }
                 })
                 showUpdateUI(info)
+                promptUpdate(info, true)
                 break
             case 'update-not-available':
                 loggerAutoUpdater.info('No new update found.')
@@ -102,6 +104,52 @@ if(!isDev){
  */
 function changeAllowPrerelease(val){
     ipcRenderer.send('autoUpdateAction', 'allowPrereleaseChange', val)
+}
+
+/**
+ * アップデートの案内ダイアログ（バージョンごとに 1 回だけ）。
+ * Windows / Linux: ダウンロード済みなら「今すぐ更新」で再起動して更新。
+ *                  「後で」でも、ランチャーを閉じたときに自動で更新される。
+ * Mac: 署名していないアプリは自動で入れ替えられないので、新しい dmg のダウンロードを案内する。
+ */
+const promptedUpdateVersions = new Set()
+function promptUpdate(info, downloaded){
+    if(promptedUpdateVersions.has(info.version)) return
+    // 他のダイアログ表示中は少し待ってから出す
+    if(isOverlayVisible()){
+        setTimeout(() => promptUpdate(info, downloaded), 10000)
+        return
+    }
+    promptedUpdateVersions.add(info.version)
+    if(downloaded){
+        setOverlayContent(
+            'アップデート準備完了',
+            `新しいバージョン ${info.version} をダウンロードしました。<br>今すぐランチャーを再起動して更新しますか？<br><br>「後で」を選んでも、ランチャーを閉じたときに自動で更新されます。`,
+            '今すぐ更新',
+            '後で'
+        )
+        setOverlayHandler(() => {
+            toggleOverlay(false)
+            if(!isDev){
+                ipcRenderer.send('autoUpdateAction', 'installUpdateNow')
+            }
+        })
+    } else {
+        setOverlayContent(
+            '新しいバージョンがあります',
+            `新しいバージョン ${info.version} があります。<br>ダウンロードした dmg を開いて、アプリを入れ替えてください。`,
+            'ダウンロード',
+            '後で'
+        )
+        setOverlayHandler(() => {
+            toggleOverlay(false)
+            shell.openExternal(info.darwindownload)
+        })
+    }
+    setDismissHandler(() => {
+        toggleOverlay(false)
+    })
+    toggleOverlay(true, true)
 }
 
 function showUpdateUI(info){
