@@ -870,6 +870,16 @@
           }
         },
         {
+          "id": "modpack.main-forge:compatfix:b329bc92",
+          "name": "compatfix-1.8.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 12462,
+            "MD5": "b329bc922f53e81a17f363a55cc9c558",
+            "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/mods/compatfix-1.8.0.jar"
+          }
+        },
+        {
           "id": "modpack.main-forge:constructionwand:e17b0f6b",
           "name": "constructionwand-1.20.1-2.11",
           "type": "ForgeMod",
