@@ -343,8 +343,9 @@
           "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/6E4ps2ER/jei-1.20.1-forge-15.74.0.234.jar"
         },
         {
-          "name": "kotlinforforge-4.13.0-all",
-          "src": "files/mods/kotlinforforge-4.13.0-all.jar"
+          "name": "Kotlin for Forge",
+          "modrinth": "kotlin-for-forge",
+          "version": "4.12.0"
         },
         {
           "name": "l2complements-2.6.1",
