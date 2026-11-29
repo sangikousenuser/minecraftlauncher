@@ -3966,3 +3966,23 @@ input:checked + .toggleSwitchSlider:before {
 .rotating {
     animation: rotating 10s linear infinite;
 }
+/*******************************************************************************
+ * シンプル表示（Friends Modpack Launcher）
+ * 起動画面から使わない要素を隠す。要素自体は JS が参照しているので削除せず非表示にする。
+ * 元に戻したいときはこのブロックを消せばよい。
+ ******************************************************************************/
+
+/* 左上のロゴ */
+#landingContainer > #upper > #left #image_seal_container { visibility: hidden; }
+
+/* 右上の SNS リンク（GitHub / X / Instagram / YouTube / Discord）と区切り線 */
+#externalMedia,
+#mediaContent .mediaDivider { display: none !important; }
+
+/* 左下の Mojang ステータス（とその前の区切り線） */
+#mojangStatusWrapper,
+#landingContainer > #lower > #left .bot_divider { display: none !important; }
+
+/* 中央下のニュースボタンとニュース欄 */
+#landingContainer > #lower > #center #newsButton,
+#newsContainer { display: none !important; }
