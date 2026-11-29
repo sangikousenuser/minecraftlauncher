@@ -48,12 +48,13 @@ linux:
   category: 'Game'
 
 
-# GitHub Releases に公開する（下書きにしない）。ランチャーの自動更新はここを見に行く。
+# GitHub Releases にアップロードする。ランチャーの自動更新はここを見に行く。
+# 3 OS のビルドを下書きに集め、全部そろってから GitHub Actions の publish ジョブで公開する。
 publish:
   provider: github
   owner: sangikousenuser
   repo: minecraftlauncher
-  releaseType: release
+  releaseType: draft
 
 directories:
   buildResources: 'build'

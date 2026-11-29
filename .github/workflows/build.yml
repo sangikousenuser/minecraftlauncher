@@ -2,25 +2,55 @@ name: Build
 
 # ランチャー本体のビルド。タグ (v1.0.0 など) を push した時か、手動実行でのみ動く。
 # modpack/ の更新ではビルドしない。
+#
+# 流れ: 下書きのリリースを 1 回だけ作る → 3 OS でビルドして下書きにアップロード
+#       → 全部成功したら公開する。
+# 途中で失敗しても下書きのままなので、壊れたリリースが「最新」として配られることはない。
 on:
   push:
     tags: ['v*']
   workflow_dispatch:
+    inputs:
+      tag:
+        description: 'ビルドし直すタグ（例: v1.0.2）'
+        required: true
+
+permissions:
+  contents: write
+
+env:
+  TAG: ${{ github.event.inputs.tag || github.ref_name }}
 
 jobs:
-  release:
+  create-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create draft release (once)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if gh release view "$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "リリース $TAG は既にあるので、下書きに戻して再利用します"
+            gh release edit "$TAG" -R "$GITHUB_REPOSITORY" --draft=true
+          else
+            gh release create "$TAG" -R "$GITHUB_REPOSITORY" --draft --verify-tag --title "${TAG#v}" --notes ""
+          fi
+
+  build:
+    needs: create-release
     runs-on: ${{ matrix.os }}
 
-    permissions:
-      contents: write
-
     strategy:
+      # 1 つ失敗しても他の OS は最後までビルドする（原因を見やすくするため）
+      fail-fast: false
       matrix:
         os: [macos-latest, ubuntu-latest, windows-latest]
 
     steps:
       - name: Check out Git repository
         uses: actions/checkout@v6
+        with:
+          ref: ${{ env.TAG }}
 
       - name: Set up Node
         uses: actions/setup-node@v6
@@ -36,8 +66,24 @@ jobs:
         run: npm ci
         shell: bash
 
-      - name: Build
+      - name: Build and upload to the draft release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npm run dist
+        # 上で作った下書きに追加する（electron-builder.yml の releaseType: draft。公開は最後のジョブ）
+        run: npm run dist -- --publish always --config.publish.releaseType=draft
         shell: bash
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          assets=$(gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json assets -q '.assets[].name')
+          echo "$assets"
+          for f in latest.yml latest-mac.yml latest-linux.yml Friends-Modpack-Launcher-setup.exe; do
+            echo "$assets" | grep -qx "$f" || { echo "::error::$f がありません。公開を中止します"; exit 1; }
+          done
+          gh release edit "$TAG" -R "$GITHUB_REPOSITORY" --draft=false --latest
