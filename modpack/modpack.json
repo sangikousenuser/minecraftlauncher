@@ -538,6 +538,14 @@
         {
           "name": "cei-fixed-experience-1.0.1",
           "src": "files/mods/cei-fixed-experience-1.0.1.jar"
+        },
+        {
+          "name": "spark-1.10.53-forge",
+          "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/4FXHDE9F/spark-1.10.53-forge.jar"
+        },
+        {
+          "name": "tabtps-forge-mc1.20.1-1.4.0",
+          "url": "https://cdn.modrinth.com/data/6n5IVh64/versions/ZFrePqej/tabtps-forge-mc1.20.1-1.4.0.jar"
         }
       ],
       "files": [
