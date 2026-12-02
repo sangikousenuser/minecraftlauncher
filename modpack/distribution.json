@@ -1620,6 +1620,26 @@
           }
         },
         {
+          "id": "modpack.main-forge:spark:95dcd3b5",
+          "name": "spark-1.10.53-forge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3114590,
+            "MD5": "95dcd3b5400cc5eb5d0478a744e6ef98",
+            "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/4FXHDE9F/spark-1.10.53-forge.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:tabtps-forge-mc:eee60b60",
+          "name": "tabtps-forge-mc1.20.1-1.4.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2763049,
+            "MD5": "eee60b60484f84dd52b38d2cf3894c2b",
+            "url": "https://cdn.modrinth.com/data/6n5IVh64/versions/ZFrePqej/tabtps-forge-mc1.20.1-1.4.0.jar"
+          }
+        },
+        {
           "id": "file:datapacks/Create_Experience_Backport.zip",
           "name": "Create_Experience_Backport",
           "type": "File",
