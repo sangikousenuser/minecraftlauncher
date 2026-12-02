@@ -1590,6 +1590,36 @@
           }
         },
         {
+          "id": "modpack.main-forge:createlazytick:a776b18f",
+          "name": "CreateLazyTick-2.7.34-6.0.x-forge-1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 458911,
+            "MD5": "a776b18f6d03bd35078fe6e3e4f808b7",
+            "url": "https://cdn.modrinth.com/data/Z0d7hFh4/versions/iH7tWHJh/CreateLazyTick-2.7.34-6.0.x-forge-1.20.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:storagedrawers-forge:ab722233",
+          "name": "StorageDrawers-forge-1.20.1-12.15.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1205433,
+            "MD5": "ab722233f55c06c459a6bf0c864ed96c",
+            "url": "https://cdn.modrinth.com/data/guitPqEi/versions/53npfO5m/StorageDrawers-forge-1.20.1-12.15.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:cei-fixed-experience:e84f11a7",
+          "name": "cei-fixed-experience-1.0.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 7145,
+            "MD5": "e84f11a75c9497bd7537e82499458f1e",
+            "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/mods/cei-fixed-experience-1.0.1.jar"
+          }
+        },
+        {
           "id": "file:datapacks/Create_Experience_Backport.zip",
           "name": "Create_Experience_Backport",
           "type": "File",
