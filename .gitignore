@@ -11,3 +11,4 @@
 # CurseForge 限定などで公開リポジトリから再配布しない MOD（--relink で公式 URL に切り替える）
 /modpack/files/mods/*
 !/modpack/files/mods/compatfix-1.8.0.jar
+!/modpack/files/mods/cei-fixed-experience-1.0.1.jar

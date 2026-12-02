@@ -526,6 +526,18 @@
         {
           "name": "xaeroworldmap-forge-1.20.1-1.47.0",
           "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/KtEupJvB/xaeroworldmap-forge-1.20.1-1.47.0.jar"
+        },
+        {
+          "name": "CreateLazyTick-2.7.34-6.0.x-forge-1.20.1",
+          "url": "https://cdn.modrinth.com/data/Z0d7hFh4/versions/iH7tWHJh/CreateLazyTick-2.7.34-6.0.x-forge-1.20.1.jar"
+        },
+        {
+          "name": "StorageDrawers-forge-1.20.1-12.15.1",
+          "url": "https://cdn.modrinth.com/data/guitPqEi/versions/53npfO5m/StorageDrawers-forge-1.20.1-12.15.1.jar"
+        },
+        {
+          "name": "cei-fixed-experience-1.0.1",
+          "src": "files/mods/cei-fixed-experience-1.0.1.jar"
         }
       ],
       "files": [
