@@ -1,0 +1,8 @@
+name = "kotlinforforge-4.13.0-all"
+filename = "kotlinforforge-4.13.0-all.jar"
+side = "both"
+
+[download]
+url = "https://thedarkcolour.github.io/KotlinForForge/thedarkcolour/kotlinforforge/4.13.0/kotlinforforge-4.13.0-all.jar"
+hash-format = "md5"
+hash = "07e9ed4ebfbdf94b1049287d229ba81b"

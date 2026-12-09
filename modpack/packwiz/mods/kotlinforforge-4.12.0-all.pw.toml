@@ -1,8 +1,0 @@
-name = "Kotlin for Forge"
-filename = "kotlinforforge-4.12.0-all.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/ordsPcFz/versions/Zsh14XeQ/kotlinforforge-4.12.0-all.jar"
-hash-format = "md5"
-hash = "d6a40dede74edbe646b34a1bafd53b4d"

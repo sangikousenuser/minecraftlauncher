@@ -1,0 +1,8 @@
+name = "Dungeon Crawl-1.20.1-2.3.15"
+filename = "Dungeon Crawl-1.20.1-2.3.15.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/q0rRg4lH/versions/MJrfb4gi/Dungeon%20Crawl-1.20.1-2.3.15.jar"
+hash-format = "md5"
+hash = "f53b840d17a5805630ec199087babe4b"

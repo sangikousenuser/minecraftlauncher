@@ -1,0 +1,8 @@
+name = "Easy Gunpowder 1.0-1.20.1"
+filename = "Easy_Gunpowder_1.0-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/mods/Easy_Gunpowder_1.0-1.20.1.jar"
+hash-format = "md5"
+hash = "0a6dd99427704306b2bec320c68dec19"

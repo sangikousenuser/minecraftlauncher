@@ -1,0 +1,8 @@
+name = "L_Enders_Cataclysm-3.31"
+filename = "L_Enders_Cataclysm-3.31.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/46KJle7n/versions/C3H0azzB/L_Enders_Cataclysm-3.31.jar"
+hash-format = "md5"
+hash = "a296c93419f679f0da7100da6e6e35af"

@@ -1,0 +1,8 @@
+name = "harvest-with-ease-forge-1.20.1-9.4.0"
+filename = "harvest-with-ease-forge-1.20.1-9.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/W4Ajthd2/versions/TqAYmcOy/harvest-with-ease-forge-1.20.1-9.4.0.jar"
+hash-format = "md5"
+hash = "950b88e72eed64960f6fe7168c14ce64"

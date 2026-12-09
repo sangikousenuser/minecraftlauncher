@@ -1,0 +1,8 @@
+name = "DungeonsArise-1.20.x-2.1.58-release"
+filename = "DungeonsArise-1.20.x-2.1.58-release.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8DfbfASn/versions/6hQpx5Tc/DungeonsArise-1.20.x-2.1.58-release.jar"
+hash-format = "md5"
+hash = "6ac48d0cf2ce763824f96f6d26963219"

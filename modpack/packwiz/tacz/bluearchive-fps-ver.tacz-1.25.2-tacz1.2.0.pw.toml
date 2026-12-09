@@ -1,0 +1,8 @@
+name = "BlueArchive-FPS-Ver.TaCZ-1.25.2-tacz1.2.0"
+filename = "BlueArchive-FPS-Ver.TaCZ-1.25.2-tacz1.2.0.zip"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/tacz/BlueArchive-FPS-Ver.TaCZ-1.25.2-tacz1.2.0.zip"
+hash-format = "md5"
+hash = "46f3d083bd7e56e7e75566773a03c690"

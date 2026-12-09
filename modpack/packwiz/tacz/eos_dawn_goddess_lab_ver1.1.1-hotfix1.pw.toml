@@ -1,0 +1,8 @@
+name = "EOS_Dawn Goddess Lab ver1.1.1-hotfix1"
+filename = "EOS_Dawn_Goddess_Lab_ver1.1.1-hotfix1.zip"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/tacz/EOS_Dawn_Goddess_Lab_ver1.1.1-hotfix1.zip"
+hash-format = "md5"
+hash = "234f9a8e229853c6e8f4b84f1e4da738"

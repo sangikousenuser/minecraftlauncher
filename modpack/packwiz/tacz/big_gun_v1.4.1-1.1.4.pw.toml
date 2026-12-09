@@ -1,0 +1,8 @@
+name = "big_gun_v1.4.1-1.1.4"
+filename = "big_gun_v1.4.1-1.1.4.zip"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/tacz/big_gun_v1.4.1-1.1.4.zip"
+hash-format = "md5"
+hash = "fc001f32db91d3b8d2401685e0ead89d"

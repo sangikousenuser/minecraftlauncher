@@ -1,0 +1,8 @@
+name = "soulslike-weaponry-1.4.10-1.20.1-forge"
+filename = "soulslike-weaponry-1.4.10-1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oX6SohLj/versions/smKwvZlP/soulslike-weaponry-1.4.10-1.20.1-forge.jar"
+hash-format = "md5"
+hash = "9c379b111a8c4572eeff5750b2ced947"

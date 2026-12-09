@@ -1,0 +1,8 @@
+name = "ftb-essentials-forge-2001.2.4"
+filename = "ftb-essentials-forge-2001.2.4.jar"
+side = "both"
+
+[download]
+url = "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-essentials-forge/2001.2.4/ftb-essentials-forge-2001.2.4.jar"
+hash-format = "md5"
+hash = "c46c0af33a0452001e8628075b341eb2"

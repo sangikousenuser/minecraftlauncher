@@ -1,0 +1,8 @@
+name = "cobweb-forge-1.20.1-1.0.1"
+filename = "cobweb-forge-1.20.1-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dQcfqGbl/versions/6tcgyNkq/cobweb-forge-1.20.1-1.0.1.jar"
+hash-format = "md5"
+hash = "f50d6a936ecb746b08042678f7eaacab"

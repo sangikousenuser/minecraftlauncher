@@ -1,0 +1,8 @@
+name = "tacznpcs-2.1.0-1.20.1"
+filename = "tacznpcs-2.1.0-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/A3oZ8vhW/versions/Nvq2rJvB/tacznpcs-2.1.0-1.20.1.jar"
+hash-format = "md5"
+hash = "d4f01000adadb9a10f76733342021b22"

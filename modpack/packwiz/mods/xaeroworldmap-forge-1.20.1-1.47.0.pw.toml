@@ -1,8 +1,0 @@
-name = "xaeroworldmap-forge-1.20.1-1.47.0"
-filename = "xaeroworldmap-forge-1.20.1-1.47.0.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/NcUtCpym/versions/KtEupJvB/xaeroworldmap-forge-1.20.1-1.47.0.jar"
-hash-format = "md5"
-hash = "68adfbd2bb723adddf2b71ba8e15e51f"

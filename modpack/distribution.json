@@ -370,6 +370,16 @@
           }
         },
         {
+          "id": "modpack.main-forge:attributefix-forge:e43cd5f7",
+          "name": "AttributeFix-Forge-1.20.1-21.0.5",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 19499,
+            "MD5": "e43cd5f7fc4b04e20127359e5bf9af80",
+            "url": "https://cdn.modrinth.com/data/lOOpEntO/versions/ihWybkI9/AttributeFix-Forge-1.20.1-21.0.5.jar"
+          }
+        },
+        {
           "id": "modpack.main-forge:bookshelf-forge:984cc53b",
           "name": "Bookshelf-Forge-1.20.1-20.2.15",
           "type": "ForgeMod",
@@ -380,23 +390,13 @@
           }
         },
         {
-          "id": "modpack.main-forge:botania:d220ce67",
-          "name": "Botania-1.20.1-456-FORGE",
+          "id": "modpack.main-forge:clumps-forge:7a71806a",
+          "name": "Clumps-forge-1.20.1-12.0.0.4",
           "type": "ForgeMod",
           "artifact": {
-            "size": 12226445,
-            "MD5": "d220ce67db728fe237bda7cf778839c0",
-            "url": "https://cdn.modrinth.com/data/pfjLUfGv/versions/npY4sRWF/Botania-1.20.1-456-FORGE.jar"
-          }
-        },
-        {
-          "id": "modpack.main-forge:botanypots-forge:41150185",
-          "name": "BotanyPots-Forge-1.20.1-13.0.43",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 1050211,
-            "MD5": "41150185ad7b2e35ed92d496aa3c07e0",
-            "url": "https://cdn.modrinth.com/data/U6BUTZ7K/versions/GHNPFUnp/BotanyPots-Forge-1.20.1-13.0.43.jar"
+            "size": 20300,
+            "MD5": "7a71806a1167d866608fc2e8c7d62041",
+            "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/nAHGB5ls/Clumps-forge-1.20.1-12.0.0.4.jar"
           }
         },
         {
@@ -417,6 +417,16 @@
             "size": 229172,
             "MD5": "81462a456cb1edf85c5f94f9c5edcdaf",
             "url": "https://cdn.modrinth.com/data/V8HM9qmm/versions/YQproBHx/ColossalChests-1.20.1-1.8.7.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:createlazytick:a776b18f",
+          "name": "CreateLazyTick-2.7.34-6.0.x-forge-1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 458911,
+            "MD5": "a776b18f6d03bd35078fe6e3e4f808b7",
+            "url": "https://cdn.modrinth.com/data/Z0d7hFh4/versions/iH7tWHJh/CreateLazyTick-2.7.34-6.0.x-forge-1.20.1.jar"
           }
         },
         {
@@ -450,13 +460,33 @@
           }
         },
         {
-          "id": "modpack.main-forge:enhancedvisuals_forge:8df8c904",
-          "name": "EnhancedVisuals_FORGE_v1.8.2_mc1.20.1",
+          "id": "modpack.main-forge:dungeon-crawl:f53b840d",
+          "name": "Dungeon Crawl-1.20.1-2.3.15",
           "type": "ForgeMod",
           "artifact": {
-            "size": 4726286,
-            "MD5": "8df8c9043267068df9f4e52de0116c93",
-            "url": "https://cdn.modrinth.com/data/KjL0jE2w/versions/m3cjYtkA/EnhancedVisuals_FORGE_v1.8.2_mc1.20.1.jar"
+            "size": 758123,
+            "MD5": "f53b840d17a5805630ec199087babe4b",
+            "url": "https://cdn.modrinth.com/data/q0rRg4lH/versions/MJrfb4gi/Dungeon%20Crawl-1.20.1-2.3.15.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:dungeonsarise:6ac48d0c",
+          "name": "DungeonsArise-1.20.x-2.1.58-release",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 8762342,
+            "MD5": "6ac48d0cf2ce763824f96f6d26963219",
+            "url": "https://cdn.modrinth.com/data/8DfbfASn/versions/6hQpx5Tc/DungeonsArise-1.20.x-2.1.58-release.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:easy_gunpowder:0a6dd994",
+          "name": "Easy Gunpowder 1.0-1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 5443,
+            "MD5": "0a6dd99427704306b2bec320c68dec19",
+            "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/mods/Easy_Gunpowder_1.0-1.20.1.jar"
           }
         },
         {
@@ -497,6 +527,16 @@
             "size": 276231,
             "MD5": "413f7d427a16254ec8e08f78094a206d",
             "url": "https://cdn.modrinth.com/data/uEfK2CXF/versions/jW52tbTk/JustEnoughResources-1.20.1-1.4.0.247.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:l_enders_cataclysm:a296c934",
+          "name": "L_Enders_Cataclysm-3.31",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 73916104,
+            "MD5": "a296c93419f679f0da7100da6e6e35af",
+            "url": "https://cdn.modrinth.com/data/46KJle7n/versions/C3H0azzB/L_Enders_Cataclysm-3.31.jar"
           }
         },
         {
@@ -640,16 +680,6 @@
           }
         },
         {
-          "id": "modpack.main-forge:mythicbotany:6c2b6b72",
-          "name": "MythicBotany-1.20.1-4.0.4",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 2233413,
-            "MD5": "6c2b6b72de2b8641bd1ca82556b62ae2",
-            "url": "https://cdn.modrinth.com/data/7tl2Pt3c/versions/1IR2M8cY/MythicBotany-1.20.1-4.0.4.jar"
-          }
-        },
-        {
           "id": "modpack.main-forge:nesm:557928fd",
           "name": "NESM-1.20.1-1.0.1",
           "type": "ForgeMod",
@@ -690,6 +720,16 @@
           }
         },
         {
+          "id": "modpack.main-forge:sjap_resharpened:ee2fca90",
+          "name": "SJAP_Resharpened-1.20.1-1.2.16",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3429269,
+            "MD5": "ee2fca90bb65aca545590619384bac9b",
+            "url": "https://cdn.modrinth.com/data/UVAZ3yo1/versions/8sQVFT14/SJAP_Resharpened-1.20.1-1.2.16.jar"
+          }
+        },
+        {
           "id": "modpack.main-forge:slashbladeresharped:7854fe87",
           "name": "SlashBladeResharped-1.20.1-1.9.65",
           "type": "ForgeMod",
@@ -697,6 +737,16 @@
             "size": 3852898,
             "MD5": "7854fe87f3b2498eeffc2c7f202c75b7",
             "url": "https://cdn.modrinth.com/data/8T53F0sy/versions/pdMMavGH/SlashBladeResharped-1.20.1-1.9.65.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:storagedrawers-forge:ab722233",
+          "name": "StorageDrawers-forge-1.20.1-12.15.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1205433,
+            "MD5": "ab722233f55c06c459a6bf0c864ed96c",
+            "url": "https://cdn.modrinth.com/data/guitPqEi/versions/53npfO5m/StorageDrawers-forge-1.20.1-12.15.1.jar"
           }
         },
         {
@@ -727,16 +777,6 @@
             "size": 10490699,
             "MD5": "0d05f43780451ea9da74cb078ecb7b56",
             "url": "https://cdn.modrinth.com/data/69rMY8bC/versions/1Uu5lEoE/TofuCraftReload-1.20.1-5.18.4.1.jar"
-          }
-        },
-        {
-          "id": "modpack.main-forge:torcherino-forge:c9354b94",
-          "name": "Torcherino-forge-1.20.1-20.0.0",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 120237,
-            "MD5": "c9354b94ffeee17d1979b420cf525d8e",
-            "url": "https://cdn.modrinth.com/data/BUIMWY7q/versions/wawVsjXv/Torcherino-forge-1.20.1-20.0.0.jar"
           }
         },
         {
@@ -800,16 +840,6 @@
           }
         },
         {
-          "id": "modpack.main-forge:aster_risk:de88a315",
-          "name": "aster_risk-1.5.1-forge-1.20.1",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 1918165,
-            "MD5": "de88a315420fd3cdf48a224ba6e7f7b6",
-            "url": "https://mediafilez.forgecdn.net/files/8704/648/aster_risk-1.5.1-forge-1.20.1.jar"
-          }
-        },
-        {
           "id": "modpack.main-forge:azurelib-neo:7f6e4c48",
           "name": "azurelib-neo-1.20.1-3.2.9",
           "type": "ForgeMod",
@@ -860,6 +890,16 @@
           }
         },
         {
+          "id": "modpack.main-forge:cei-fixed-experience:e84f11a7",
+          "name": "cei-fixed-experience-1.0.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 7145,
+            "MD5": "e84f11a75c9497bd7537e82499458f1e",
+            "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/mods/cei-fixed-experience-1.0.1.jar"
+          }
+        },
+        {
           "id": "modpack.main-forge:cloth-config:ca5de5ac",
           "name": "cloth-config-11.1.136-forge",
           "type": "ForgeMod",
@@ -870,13 +910,13 @@
           }
         },
         {
-          "id": "modpack.main-forge:compatfix:b329bc92",
-          "name": "compatfix-1.8.0",
+          "id": "modpack.main-forge:cobweb-forge:f50d6a93",
+          "name": "cobweb-forge-1.20.1-1.0.1",
           "type": "ForgeMod",
           "artifact": {
-            "size": 12462,
-            "MD5": "b329bc922f53e81a17f363a55cc9c558",
-            "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/mods/compatfix-1.8.0.jar"
+            "size": 87042,
+            "MD5": "f50d6a936ecb746b08042678f7eaacab",
+            "url": "https://cdn.modrinth.com/data/dQcfqGbl/versions/6tcgyNkq/cobweb-forge-1.20.1-1.0.1.jar"
           }
         },
         {
@@ -980,26 +1020,6 @@
           }
         },
         {
-          "id": "modpack.main-forge:embeddium:1dfb2ee4",
-          "name": "embeddium-0.3.31+mc1.20.1",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 1320675,
-            "MD5": "1dfb2ee49ce9ad5d484ff3eea0d628b7",
-            "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar"
-          }
-        },
-        {
-          "id": "modpack.main-forge:entityculling-forge:c256f485",
-          "name": "entityculling-forge-1.12.1-mc1.20.1",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 1528604,
-            "MD5": "c256f485ce2fa6440149b1e28c3ed4fd",
-            "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/Udu5Sovd/entityculling-forge-1.12.1-mc1.20.1.jar"
-          }
-        },
-        {
           "id": "modpack.main-forge:epic-structures-villages:73041c1e",
           "name": "epic-structures-villages-2.0.0",
           "type": "ForgeMod",
@@ -1017,6 +1037,16 @@
             "size": 123034,
             "MD5": "f52f538207a4829d7060550092ce2383",
             "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:ftb-essentials-forge:c46c0af3",
+          "name": "ftb-essentials-forge-2001.2.4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 157732,
+            "MD5": "c46c0af33a0452001e8628075b341eb2",
+            "url": "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-essentials-forge/2001.2.4/ftb-essentials-forge-2001.2.4.jar"
           }
         },
         {
@@ -1057,6 +1087,16 @@
             "size": 9414827,
             "MD5": "0d892c2b4af52459ac6a639040374916",
             "url": "https://cdn.modrinth.com/data/Ck4E7v7R/versions/i7Tp1AHw/guideme-20.1.15.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:harvest-with-ease-forge:950b88e7",
+          "name": "harvest-with-ease-forge-1.20.1-9.4.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 483484,
+            "MD5": "950b88e72eed64960f6fe7168c14ce64",
+            "url": "https://cdn.modrinth.com/data/W4Ajthd2/versions/TqAYmcOy/harvest-with-ease-forge-1.20.1-9.4.0.jar"
           }
         },
         {
@@ -1130,13 +1170,13 @@
           }
         },
         {
-          "id": "modpack.main-forge:kotlin-for-forge:4.12.0",
-          "name": "Kotlin for Forge",
+          "id": "modpack.main-forge:kotlinforforge:07e9ed4e",
+          "name": "kotlinforforge-4.13.0-all",
           "type": "ForgeMod",
           "artifact": {
-            "size": 7442998,
-            "MD5": "d6a40dede74edbe646b34a1bafd53b4d",
-            "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/Zsh14XeQ/kotlinforforge-4.12.0-all.jar"
+            "size": 8078549,
+            "MD5": "07e9ed4ebfbdf94b1049287d229ba81b",
+            "url": "https://thedarkcolour.github.io/KotlinForForge/thedarkcolour/kotlinforforge/4.13.0/kotlinforforge-4.13.0-all.jar"
           }
         },
         {
@@ -1300,16 +1340,6 @@
           }
         },
         {
-          "id": "modpack.main-forge:oculus-mc:1dd89163",
-          "name": "oculus-mc1.20.1-1.8.0",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 2851119,
-            "MD5": "1dd891634ac21591b5a692471f112572",
-            "url": "https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar"
-          }
-        },
-        {
           "id": "modpack.main-forge:pipez-forge:051f03af",
           "name": "pipez-forge-1.20.1-1.2.26",
           "type": "ForgeMod",
@@ -1370,13 +1400,13 @@
           }
         },
         {
-          "id": "modpack.main-forge:rpgleveling:eb81904f",
-          "name": "rpgleveling-1.3.2",
+          "id": "modpack.main-forge:ranged_weapon_api-forge:0e149fe8",
+          "name": "ranged_weapon_api-forge-2.3.4+1.20.1",
           "type": "ForgeMod",
           "artifact": {
-            "size": 90554,
-            "MD5": "eb81904f3d50441fe871bc96a12bf9d7",
-            "url": "https://cdn.modrinth.com/data/a5gSoH7l/versions/n97mN2rp/rpgleveling-1.3.2.jar"
+            "size": 794579,
+            "MD5": "0e149fe839587b71ea3efa5678f39273",
+            "url": "https://cdn.modrinth.com/data/AqaIIO6D/versions/2Md2M2d5/ranged_weapon_api-forge-2.3.4%2B1.20.1.jar"
           }
         },
         {
@@ -1407,6 +1437,26 @@
             "size": 2104736,
             "MD5": "6acfe192efe401be4839c062a218d72e",
             "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/ggHmyFPj/sophisticatedstorage-1.20.1-1.5.19.2243.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:soulslike-weaponry:9c379b11",
+          "name": "soulslike-weaponry-1.4.10-1.20.1-forge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 54758074,
+            "MD5": "9c379b111a8c4572eeff5750b2ced947",
+            "url": "https://cdn.modrinth.com/data/oX6SohLj/versions/smKwvZlP/soulslike-weaponry-1.4.10-1.20.1-forge.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:spark:95dcd3b5",
+          "name": "spark-1.10.53-forge",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3114590,
+            "MD5": "95dcd3b5400cc5eb5d0478a744e6ef98",
+            "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/4FXHDE9F/spark-1.10.53-forge.jar"
           }
         },
         {
@@ -1447,6 +1497,36 @@
             "size": 599964,
             "MD5": "4d50ce407cb0bede88761d4c387456f2",
             "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/IezBcT86/supermartijn642corelib-1.1.26b-forge-mc1.20.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:tabtps-forge-mc:eee60b60",
+          "name": "tabtps-forge-mc1.20.1-1.4.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2763049,
+            "MD5": "eee60b60484f84dd52b38d2cf3894c2b",
+            "url": "https://cdn.modrinth.com/data/6n5IVh64/versions/ZFrePqej/tabtps-forge-mc1.20.1-1.4.0.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:tacz-forge:8b7de98c",
+          "name": "tacz-forge-1.20.1-1.2.0-hotfix2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 68743903,
+            "MD5": "8b7de98cc70a83baa25220f853434ae0",
+            "url": "https://cdn.modrinth.com/data/SzzJttH8/versions/AZ6eoM0j/tacz-forge-1.20.1-1.2.0-hotfix2.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:tacznpcs:d4f01000",
+          "name": "tacznpcs-2.1.0-1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 84383,
+            "MD5": "d4f01000adadb9a10f76733342021b22",
+            "url": "https://cdn.modrinth.com/data/A3oZ8vhW/versions/Nvq2rJvB/tacznpcs-2.1.0-1.20.1.jar"
           }
         },
         {
@@ -1570,73 +1650,23 @@
           }
         },
         {
-          "id": "modpack.main-forge:xaerominimap-forge:90ad4deb",
-          "name": "xaerominimap-forge-1.20.1-26.6.0",
+          "id": "modpack.main-forge:compatfix:b329bc92",
+          "name": "compatfix-1.8.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 2196194,
-            "MD5": "90ad4deb039c88524e63d9a6f361c37d",
-            "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/dB6E0CY9/xaerominimap-forge-1.20.1-26.6.0.jar"
+            "size": 12462,
+            "MD5": "b329bc922f53e81a17f363a55cc9c558",
+            "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/mods/compatfix-1.8.0.jar"
           }
         },
         {
-          "id": "modpack.main-forge:xaeroworldmap-forge:68adfbd2",
-          "name": "xaeroworldmap-forge-1.20.1-1.47.0",
+          "id": "modpack.main-forge:enhancedvisuals_forge:8df8c904",
+          "name": "EnhancedVisuals_FORGE_v1.8.2_mc1.20.1",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1429424,
-            "MD5": "68adfbd2bb723adddf2b71ba8e15e51f",
-            "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/KtEupJvB/xaeroworldmap-forge-1.20.1-1.47.0.jar"
-          }
-        },
-        {
-          "id": "modpack.main-forge:createlazytick:a776b18f",
-          "name": "CreateLazyTick-2.7.34-6.0.x-forge-1.20.1",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 458911,
-            "MD5": "a776b18f6d03bd35078fe6e3e4f808b7",
-            "url": "https://cdn.modrinth.com/data/Z0d7hFh4/versions/iH7tWHJh/CreateLazyTick-2.7.34-6.0.x-forge-1.20.1.jar"
-          }
-        },
-        {
-          "id": "modpack.main-forge:storagedrawers-forge:ab722233",
-          "name": "StorageDrawers-forge-1.20.1-12.15.1",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 1205433,
-            "MD5": "ab722233f55c06c459a6bf0c864ed96c",
-            "url": "https://cdn.modrinth.com/data/guitPqEi/versions/53npfO5m/StorageDrawers-forge-1.20.1-12.15.1.jar"
-          }
-        },
-        {
-          "id": "modpack.main-forge:cei-fixed-experience:e84f11a7",
-          "name": "cei-fixed-experience-1.0.1",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 7145,
-            "MD5": "e84f11a75c9497bd7537e82499458f1e",
-            "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/mods/cei-fixed-experience-1.0.1.jar"
-          }
-        },
-        {
-          "id": "modpack.main-forge:spark:95dcd3b5",
-          "name": "spark-1.10.53-forge",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 3114590,
-            "MD5": "95dcd3b5400cc5eb5d0478a744e6ef98",
-            "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/4FXHDE9F/spark-1.10.53-forge.jar"
-          }
-        },
-        {
-          "id": "modpack.main-forge:tabtps-forge-mc:eee60b60",
-          "name": "tabtps-forge-mc1.20.1-1.4.0",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 2763049,
-            "MD5": "eee60b60484f84dd52b38d2cf3894c2b",
-            "url": "https://cdn.modrinth.com/data/6n5IVh64/versions/ZFrePqej/tabtps-forge-mc1.20.1-1.4.0.jar"
+            "size": 4726286,
+            "MD5": "8df8c9043267068df9f4e52de0116c93",
+            "url": "https://cdn.modrinth.com/data/KjL0jE2w/versions/m3cjYtkA/EnhancedVisuals_FORGE_v1.8.2_mc1.20.1.jar"
           }
         },
         {
@@ -1648,6 +1678,39 @@
             "MD5": "b8a09cadd6a3be9167bdcbccce78c9a2",
             "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/datapacks/Create_Experience_Backport.zip",
             "path": "datapacks/Create_Experience_Backport.zip"
+          }
+        },
+        {
+          "id": "file:tacz/BlueArchive-FPS-Ver.TaCZ-1.25.2-tacz1.2.0.zip",
+          "name": "BlueArchive-FPS-Ver.TaCZ-1.25.2-tacz1.2.0",
+          "type": "File",
+          "artifact": {
+            "size": 25761213,
+            "MD5": "46f3d083bd7e56e7e75566773a03c690",
+            "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/tacz/BlueArchive-FPS-Ver.TaCZ-1.25.2-tacz1.2.0.zip",
+            "path": "tacz/BlueArchive-FPS-Ver.TaCZ-1.25.2-tacz1.2.0.zip"
+          }
+        },
+        {
+          "id": "file:tacz/big_gun_v1.4.1-1.1.4.zip",
+          "name": "big_gun_v1.4.1-1.1.4",
+          "type": "File",
+          "artifact": {
+            "size": 2127046,
+            "MD5": "fc001f32db91d3b8d2401685e0ead89d",
+            "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/tacz/big_gun_v1.4.1-1.1.4.zip",
+            "path": "tacz/big_gun_v1.4.1-1.1.4.zip"
+          }
+        },
+        {
+          "id": "file:tacz/EOS_Dawn_Goddess_Lab_ver1.1.1-hotfix1.zip",
+          "name": "EOS_Dawn Goddess Lab ver1.1.1-hotfix1",
+          "type": "File",
+          "artifact": {
+            "size": 15677704,
+            "MD5": "234f9a8e229853c6e8f4b84f1e4da738",
+            "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/tacz/EOS_Dawn_Goddess_Lab_ver1.1.1-hotfix1.zip",
+            "path": "tacz/EOS_Dawn_Goddess_Lab_ver1.1.1-hotfix1.zip"
           }
         }
       ]

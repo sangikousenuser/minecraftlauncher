@@ -1,0 +1,8 @@
+name = "SJAP_Resharpened-1.20.1-1.2.16"
+filename = "SJAP_Resharpened-1.20.1-1.2.16.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UVAZ3yo1/versions/8sQVFT14/SJAP_Resharpened-1.20.1-1.2.16.jar"
+hash-format = "md5"
+hash = "ee2fca90bb65aca545590619384bac9b"

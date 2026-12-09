@@ -1,0 +1,8 @@
+name = "AttributeFix-Forge-1.20.1-21.0.5"
+filename = "AttributeFix-Forge-1.20.1-21.0.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lOOpEntO/versions/ihWybkI9/AttributeFix-Forge-1.20.1-21.0.5.jar"
+hash-format = "md5"
+hash = "e43cd5f7fc4b04e20127359e5bf9af80"
