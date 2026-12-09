@@ -557,6 +557,18 @@
         {
           "name": "EnhancedVisuals_FORGE_v1.8.2_mc1.20.1",
           "url": "https://cdn.modrinth.com/data/KjL0jE2w/versions/m3cjYtkA/EnhancedVisuals_FORGE_v1.8.2_mc1.20.1.jar"
+        },
+        {
+          "name": "embeddium-0.3.31+mc1.20.1",
+          "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar",
+          "required": false,
+          "enabledByDefault": true
+        },
+        {
+          "name": "entityculling-forge-1.12.3-mc1.20.1",
+          "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/cpYS7AdN/entityculling-forge-1.12.3-mc1.20.1.jar",
+          "required": false,
+          "enabledByDefault": true
         }
       ],
       "files": [
