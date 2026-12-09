@@ -206,8 +206,18 @@ hash = "8dd2787290f6c99dff1a6cd668f2708bd823b644de5d00be78ea72a67940eb39"
 metafile = true
 
 [[files]]
+file = "mods/embeddium-0.3.31-mc1.20.1.pw.toml"
+hash = "e4c7bfc3b350b321c6ff1d4145ce44f37634590904646977e8392151faca1172"
+metafile = true
+
+[[files]]
 file = "mods/enhancedvisuals_forge_v1.8.2_mc1.20.1.pw.toml"
 hash = "26fbfcf76ef5722d240b347e0c763612ca03f8bce758265f224bb0d6f176e74a"
+metafile = true
+
+[[files]]
+file = "mods/entityculling-forge-1.12.3-mc1.20.1.pw.toml"
+hash = "faa8ce6c4b2d9a578c7597aa252431214ed3ba4a854d3805ffdf37ce23cc4a5d"
 metafile = true
 
 [[files]]

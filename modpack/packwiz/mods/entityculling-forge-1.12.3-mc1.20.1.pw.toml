@@ -1,0 +1,12 @@
+name = "entityculling-forge-1.12.3-mc1.20.1"
+filename = "entityculling-forge-1.12.3-mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NNAgCjsB/versions/cpYS7AdN/entityculling-forge-1.12.3-mc1.20.1.jar"
+hash-format = "md5"
+hash = "e5d3e26630043a503d6095ab2f21e67d"
+
+[option]
+optional = true
+default = true

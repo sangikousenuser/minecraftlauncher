@@ -1,0 +1,12 @@
+name = "embeddium-0.3.31+mc1.20.1"
+filename = "embeddium-0.3.31+mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar"
+hash-format = "md5"
+hash = "1dfb2ee49ce9ad5d484ff3eea0d628b7"
+
+[option]
+optional = true
+default = true

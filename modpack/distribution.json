@@ -1670,6 +1670,34 @@
           }
         },
         {
+          "id": "modpack.main-forge:embeddium:1dfb2ee4",
+          "name": "embeddium-0.3.31+mc1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1320675,
+            "MD5": "1dfb2ee49ce9ad5d484ff3eea0d628b7",
+            "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar"
+          },
+          "required": {
+            "value": false,
+            "def": true
+          }
+        },
+        {
+          "id": "modpack.main-forge:entityculling-forge:e5d3e266",
+          "name": "entityculling-forge-1.12.3-mc1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1532642,
+            "MD5": "e5d3e26630043a503d6095ab2f21e67d",
+            "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/cpYS7AdN/entityculling-forge-1.12.3-mc1.20.1.jar"
+          },
+          "required": {
+            "value": false,
+            "def": true
+          }
+        },
+        {
           "id": "file:datapacks/Create_Experience_Backport.zip",
           "name": "Create_Experience_Backport",
           "type": "File",
