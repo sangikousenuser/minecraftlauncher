@@ -1,0 +1,8 @@
+name = "lootr-forge-1.20-0.7.35.94"
+filename = "lootr-forge-1.20-0.7.35.94.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EltpO5cN/versions/mWTXC1ZX/lootr-forge-1.20-0.7.35.94.jar"
+hash-format = "md5"
+hash = "56dd6966de4ba641cf00ef5b9ce8d2d7"

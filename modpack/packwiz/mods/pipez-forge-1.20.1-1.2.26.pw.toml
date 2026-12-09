@@ -1,0 +1,8 @@
+name = "pipez-forge-1.20.1-1.2.26"
+filename = "pipez-forge-1.20.1-1.2.26.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iRmWy6ga/versions/Mtjt7u5h/pipez-forge-1.20.1-1.2.26.jar"
+hash-format = "md5"
+hash = "051f03af19707ad8e9a29a0d6cb31f67"

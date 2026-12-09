@@ -1,0 +1,8 @@
+name = "Bookshelf-Forge-1.20.1-20.2.15"
+filename = "Bookshelf-Forge-1.20.1-20.2.15.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uy4Cnpcm/versions/7eS5OIHj/Bookshelf-Forge-1.20.1-20.2.15.jar"
+hash-format = "md5"
+hash = "984cc53b314436f57e3bf72b8a1ba62b"

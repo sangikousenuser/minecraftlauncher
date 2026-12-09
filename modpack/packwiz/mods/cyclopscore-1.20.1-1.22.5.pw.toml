@@ -1,0 +1,8 @@
+name = "CyclopsCore-1.20.1-1.22.5"
+filename = "CyclopsCore-1.20.1-1.22.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Z9DM0LJ4/versions/YapwTrss/CyclopsCore-1.20.1-1.22.5.jar"
+hash-format = "md5"
+hash = "a4988217f9658b753e4aa90dedb8eab1"

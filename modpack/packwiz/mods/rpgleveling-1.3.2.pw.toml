@@ -1,0 +1,8 @@
+name = "rpgleveling-1.3.2"
+filename = "rpgleveling-1.3.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/a5gSoH7l/versions/n97mN2rp/rpgleveling-1.3.2.jar"
+hash-format = "md5"
+hash = "eb81904f3d50441fe871bc96a12bf9d7"

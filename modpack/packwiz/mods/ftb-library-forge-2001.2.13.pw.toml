@@ -1,0 +1,8 @@
+name = "ftb-library-forge-2001.2.13"
+filename = "ftb-library-forge-2001.2.13.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8226/927/ftb-library-forge-2001.2.13.jar"
+hash-format = "md5"
+hash = "9de2c76938392445e735a98b352da9d4"

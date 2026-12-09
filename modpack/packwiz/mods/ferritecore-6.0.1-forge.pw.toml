@@ -1,0 +1,8 @@
+name = "ferritecore-6.0.1-forge"
+filename = "ferritecore-6.0.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar"
+hash-format = "md5"
+hash = "f52f538207a4829d7060550092ce2383"

@@ -1,0 +1,8 @@
+name = "Cognition-v2.4.12-1.20.1"
+filename = "Cognition-v2.4.12-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9GdSY2FZ/versions/UFKszA5B/Cognition-v2.4.12-1.20.1.jar"
+hash-format = "md5"
+hash = "918d8b2aeb27ad3d7588d2255132abc0"

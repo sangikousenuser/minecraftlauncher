@@ -1,0 +1,8 @@
+name = "MekanismGenerators-1.20.1-10.4.16.80"
+filename = "MekanismGenerators-1.20.1-10.4.16.80.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OFVYKsAk/versions/Th4Czz4N/MekanismGenerators-1.20.1-10.4.16.80.jar"
+hash-format = "md5"
+hash = "5ecedb27379b4543b28c0860f9c2fbf4"

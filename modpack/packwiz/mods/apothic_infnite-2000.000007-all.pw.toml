@@ -1,0 +1,8 @@
+name = "apothic_infnite-2000.000007-all"
+filename = "apothic_infnite-2000.000007-all.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8569/361/apothic_infnite-2000.000007-all.jar"
+hash-format = "md5"
+hash = "ee73cbeb2978bbd0fa7352480f9a7035"

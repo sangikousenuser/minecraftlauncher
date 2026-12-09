@@ -1,0 +1,8 @@
+name = "aster_risk-1.5.1-forge-1.20.1"
+filename = "aster_risk-1.5.1-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8704/648/aster_risk-1.5.1-forge-1.20.1.jar"
+hash-format = "md5"
+hash = "de88a315420fd3cdf48a224ba6e7f7b6"

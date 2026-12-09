@@ -1,0 +1,8 @@
+name = "improvedmobs-1.20.1-1.13.7-forge"
+filename = "improvedmobs-1.20.1-1.13.7-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/23MovWyi/versions/hQPzm4z2/improvedmobs-1.20.1-1.13.7-forge.jar"
+hash-format = "md5"
+hash = "d7bcb806095c847fcbde0345231f6085"

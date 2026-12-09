@@ -1,0 +1,8 @@
+name = "JustEnoughResources-1.20.1-1.4.0.247"
+filename = "JustEnoughResources-1.20.1-1.4.0.247.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uEfK2CXF/versions/jW52tbTk/JustEnoughResources-1.20.1-1.4.0.247.jar"
+hash-format = "md5"
+hash = "413f7d427a16254ec8e08f78094a206d"

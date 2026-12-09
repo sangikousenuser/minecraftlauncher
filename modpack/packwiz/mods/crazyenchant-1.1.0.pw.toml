@@ -1,0 +1,8 @@
+name = "crazyenchant-1.1.0"
+filename = "crazyenchant-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8271/832/crazyenchant-1.1.0.jar"
+hash-format = "md5"
+hash = "c25ef60ffcbf5b890f841159e1efae7e"

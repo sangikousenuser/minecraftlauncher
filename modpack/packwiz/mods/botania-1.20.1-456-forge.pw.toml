@@ -1,0 +1,8 @@
+name = "Botania-1.20.1-456-FORGE"
+filename = "Botania-1.20.1-456-FORGE.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pfjLUfGv/versions/npY4sRWF/Botania-1.20.1-456-FORGE.jar"
+hash-format = "md5"
+hash = "d220ce67db728fe237bda7cf778839c0"

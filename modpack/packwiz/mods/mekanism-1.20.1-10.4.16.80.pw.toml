@@ -1,0 +1,8 @@
+name = "Mekanism-1.20.1-10.4.16.80"
+filename = "Mekanism-1.20.1-10.4.16.80.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ce6I4WUE/versions/uxe1WQp4/Mekanism-1.20.1-10.4.16.80.jar"
+hash-format = "md5"
+hash = "3791fb5cf1e8b6f583d3a00d5115d1ee"

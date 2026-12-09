@@ -1,0 +1,8 @@
+name = "l2complements-2.6.1"
+filename = "l2complements-2.6.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oPrh2Lz3/versions/TvdiYrC4/l2complements-2.6.1.jar"
+hash-format = "md5"
+hash = "39a20693b7856351e75774f5334fb172"

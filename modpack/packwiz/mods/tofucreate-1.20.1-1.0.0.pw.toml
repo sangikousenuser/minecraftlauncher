@@ -1,0 +1,8 @@
+name = "tofucreate-1.20.1-1.0.0"
+filename = "tofucreate-1.20.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SNoLi0im/versions/LN0rWFCY/tofucreate-1.20.1-1.0.0.jar"
+hash-format = "md5"
+hash = "1adf582ab78341b96993ea31c0e02ee3"

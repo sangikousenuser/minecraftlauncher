@@ -1,0 +1,8 @@
+name = "carryon-forge-1.20.1-2.1.2.7"
+filename = "carryon-forge-1.20.1-2.1.2.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/joEfVgkn/versions/edGQD16r/carryon-forge-1.20.1-2.1.2.7.jar"
+hash-format = "md5"
+hash = "8956b37c2ae11cc5522c8404a262c6b7"

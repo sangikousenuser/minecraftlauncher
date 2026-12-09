@@ -1,0 +1,8 @@
+name = "Patchouli-1.20.1-85-FORGE"
+filename = "Patchouli-1.20.1-85-FORGE.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nU0bVIaL/versions/94dtOLgZ/Patchouli-1.20.1-85-FORGE.jar"
+hash-format = "md5"
+hash = "78bd223d069fa9491e940d99a8f426b3"

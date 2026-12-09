@@ -1,0 +1,8 @@
+name = "ColossalChests-1.20.1-1.8.7"
+filename = "ColossalChests-1.20.1-1.8.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/V8HM9qmm/versions/YQproBHx/ColossalChests-1.20.1-1.8.7.jar"
+hash-format = "md5"
+hash = "81462a456cb1edf85c5f94f9c5edcdaf"

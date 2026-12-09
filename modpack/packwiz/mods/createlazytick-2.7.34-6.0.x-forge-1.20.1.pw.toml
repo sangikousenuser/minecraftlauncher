@@ -1,0 +1,8 @@
+name = "CreateLazyTick-2.7.34-6.0.x-forge-1.20.1"
+filename = "CreateLazyTick-2.7.34-6.0.x-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Z0d7hFh4/versions/iH7tWHJh/CreateLazyTick-2.7.34-6.0.x-forge-1.20.1.jar"
+hash-format = "md5"
+hash = "a776b18f6d03bd35078fe6e3e4f808b7"

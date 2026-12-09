@@ -1,0 +1,12 @@
+name = "身内MODサーバー"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "6662b09e01f66c32d767041f642358aee80d4975437cd3f5054b638fdc13a388"
+
+[versions]
+minecraft = "1.20.1"
+forge = "47.4.28"

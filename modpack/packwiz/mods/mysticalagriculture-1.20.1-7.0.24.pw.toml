@@ -1,0 +1,8 @@
+name = "MysticalAgriculture-1.20.1-7.0.24"
+filename = "MysticalAgriculture-1.20.1-7.0.24.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/C95ReXie/versions/EEilTecF/MysticalAgriculture-1.20.1-7.0.24.jar"
+hash-format = "md5"
+hash = "a18226569270fc377fe3caf1089a3426"

@@ -1,0 +1,8 @@
+name = "pufferfish_unofficial_additions-1.20.1-2.2.4-all"
+filename = "pufferfish_unofficial_additions-1.20.1-2.2.4-all.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/IAao6ECB/versions/zBxbtY3a/pufferfish_unofficial_additions-1.20.1-2.2.4-all.jar"
+hash-format = "md5"
+hash = "e2d1123e6fcd6038ae0f52838072d954"

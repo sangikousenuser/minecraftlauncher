@@ -1,0 +1,8 @@
+name = "trashcans-1.1.2-forge-mc1.20.4"
+filename = "trashcans-1.1.2-forge-mc1.20.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4QrnfueM/versions/6PALthRw/trashcans-1.1.2-forge-mc1.20.4.jar"
+hash-format = "md5"
+hash = "4dbf611a845e08541bb2a3d60eabc76c"

@@ -1,0 +1,8 @@
+name = "SlashBladeResharped-1.20.1-1.9.65"
+filename = "SlashBladeResharped-1.20.1-1.9.65.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8T53F0sy/versions/pdMMavGH/SlashBladeResharped-1.20.1-1.9.65.jar"
+hash-format = "md5"
+hash = "7854fe87f3b2498eeffc2c7f202c75b7"

@@ -1,0 +1,8 @@
+name = "cei-fixed-experience-1.0.1"
+filename = "cei-fixed-experience-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/mods/cei-fixed-experience-1.0.1.jar"
+hash-format = "md5"
+hash = "e84f11a75c9497bd7537e82499458f1e"

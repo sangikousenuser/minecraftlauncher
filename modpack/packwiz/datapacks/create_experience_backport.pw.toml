@@ -1,0 +1,8 @@
+name = "Create_Experience_Backport"
+filename = "Create_Experience_Backport.zip"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/datapacks/Create_Experience_Backport.zip"
+hash-format = "md5"
+hash = "b8a09cadd6a3be9167bdcbccce78c9a2"

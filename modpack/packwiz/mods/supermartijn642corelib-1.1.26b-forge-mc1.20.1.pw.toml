@@ -1,0 +1,8 @@
+name = "supermartijn642corelib-1.1.26b-forge-mc1.20.1"
+filename = "supermartijn642corelib-1.1.26b-forge-mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rOUBggPv/versions/IezBcT86/supermartijn642corelib-1.1.26b-forge-mc1.20.1.jar"
+hash-format = "md5"
+hash = "4d50ce407cb0bede88761d4c387456f2"

@@ -1,0 +1,8 @@
+name = "mezz_config-1.20.1-forge-0.7.1"
+filename = "mezz_config-1.20.1-forge-0.7.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7tEfOcA7/versions/wcPo3ErK/mezz_config-1.20.1-forge-0.7.1.jar"
+hash-format = "md5"
+hash = "89d8d8f4b587c5a64cd9d2f5fab0dddd"

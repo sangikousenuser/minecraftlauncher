@@ -1,0 +1,8 @@
+name = "advancedae_addon-20.1.1"
+filename = "advancedae_addon-20.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/JaPlnBPl/versions/qpkxoVDv/advancedae_addon-20.1.1.jar"
+hash-format = "md5"
+hash = "182a2dc41d5d8b5dfcde7693d531ac0c"

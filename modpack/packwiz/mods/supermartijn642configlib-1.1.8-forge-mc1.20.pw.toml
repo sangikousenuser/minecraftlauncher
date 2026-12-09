@@ -1,0 +1,8 @@
+name = "supermartijn642configlib-1.1.8-forge-mc1.20"
+filename = "supermartijn642configlib-1.1.8-forge-mc1.20.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LN9BxssP/versions/ZKor79dR/supermartijn642configlib-1.1.8-forge-mc1.20.jar"
+hash-format = "md5"
+hash = "cbece61946d4e059e90806c19dd66082"

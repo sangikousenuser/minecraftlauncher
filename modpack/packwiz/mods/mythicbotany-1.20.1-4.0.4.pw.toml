@@ -1,0 +1,8 @@
+name = "MythicBotany-1.20.1-4.0.4"
+filename = "MythicBotany-1.20.1-4.0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7tl2Pt3c/versions/1IR2M8cY/MythicBotany-1.20.1-4.0.4.jar"
+hash-format = "md5"
+hash = "6c2b6b72de2b8641bd1ca82556b62ae2"

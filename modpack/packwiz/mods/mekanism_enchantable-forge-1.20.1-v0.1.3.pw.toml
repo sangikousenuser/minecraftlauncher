@@ -1,0 +1,8 @@
+name = "mekanism_enchantable-forge-1.20.1-v0.1.3"
+filename = "mekanism_enchantable-forge-1.20.1-v0.1.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OGG107yG/versions/cKML34qJ/mekanism_enchantable-forge-1.20.1-v0.1.3.jar"
+hash-format = "md5"
+hash = "d4f84e1b57b74aa998f12d68d86fcb7d"

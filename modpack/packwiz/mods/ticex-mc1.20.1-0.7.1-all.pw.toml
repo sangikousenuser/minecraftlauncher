@@ -1,0 +1,8 @@
+name = "ticex-mc1.20.1-0.7.1-all"
+filename = "ticex-mc1.20.1-0.7.1-all.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZDgJ7ogS/versions/PFQI81hP/ticex-mc1.20.1-0.7.1-all.jar"
+hash-format = "md5"
+hash = "20dc7d5741eda9fb5c94b0a78017e3d9"

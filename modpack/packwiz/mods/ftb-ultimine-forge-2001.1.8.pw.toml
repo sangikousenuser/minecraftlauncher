@@ -1,0 +1,8 @@
+name = "ftb-ultimine-forge-2001.1.8"
+filename = "ftb-ultimine-forge-2001.1.8.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7880/472/ftb-ultimine-forge-2001.1.8.jar"
+hash-format = "md5"
+hash = "a96e4705c8ce3bcac03608153ecceb05"

@@ -1,0 +1,8 @@
+name = "TofuCraftReload-1.20.1-5.18.4.1"
+filename = "TofuCraftReload-1.20.1-5.18.4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/69rMY8bC/versions/1Uu5lEoE/TofuCraftReload-1.20.1-5.18.4.1.jar"
+hash-format = "md5"
+hash = "0d05f43780451ea9da74cb078ecb7b56"

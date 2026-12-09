@@ -1,0 +1,8 @@
+name = "curios-forge-5.14.1+1.20.1"
+filename = "curios-forge-5.14.1+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar"
+hash-format = "md5"
+hash = "2fdcc97cbc66c4b2492b407c792e7159"

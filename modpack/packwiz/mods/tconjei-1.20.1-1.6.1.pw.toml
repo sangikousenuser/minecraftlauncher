@@ -1,0 +1,8 @@
+name = "tconjei-1.20.1-1.6.1"
+filename = "tconjei-1.20.1-1.6.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DhBtjMiv/versions/1wiGg9QB/tconjei-1.20.1-1.6.1.jar"
+hash-format = "md5"
+hash = "8533b9e728c13892e687612b7f12727d"

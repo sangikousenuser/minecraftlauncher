@@ -1,0 +1,8 @@
+name = "mlrm-1.20.1-1.2"
+filename = "mlrm-1.20.1-1.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6229/445/mlrm-1.20.1-1.2.jar"
+hash-format = "md5"
+hash = "fa02a9338840c09da75efd973b44a8ef"

@@ -1,0 +1,8 @@
+name = "mekanism_optimizer-1.20.1-1.4.1"
+filename = "mekanism_optimizer-1.20.1-1.4.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9394/800/mekanism_optimizer-1.20.1-1.4.1.jar"
+hash-format = "md5"
+hash = "50b8286491a9484c40b746bbb35e7c8e"

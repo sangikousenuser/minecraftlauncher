@@ -1,0 +1,8 @@
+name = "l2hostility-2.5.19"
+filename = "l2hostility-2.5.19.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/CbV689EN/versions/ou0FsY4Y/l2hostility-2.5.19.jar"
+hash-format = "md5"
+hash = "5027cb40b76b2f427fc9ebfe9eb5b9af"

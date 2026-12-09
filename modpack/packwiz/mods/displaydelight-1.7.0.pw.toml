@@ -1,0 +1,8 @@
+name = "displaydelight-1.7.0"
+filename = "displaydelight-1.7.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yXepZhp8/versions/fbMqu6gy/displaydelight-1.7.0.jar"
+hash-format = "md5"
+hash = "3044fc6236cdf15c20da48addafaee79"

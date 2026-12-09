@@ -1,0 +1,8 @@
+name = "puffish_skills-0.19.2-1.20-forge"
+filename = "puffish_skills-0.19.2-1.20-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hqQqvaa4/versions/zfbPzmtb/puffish_skills-0.19.2-1.20-forge.jar"
+hash-format = "md5"
+hash = "cb96a929d147a63c7e63be1be1fcacad"

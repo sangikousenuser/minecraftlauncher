@@ -1,0 +1,8 @@
+name = "Re-Avaritia-forge-1.20.1-1.4.4-release"
+filename = "Re-Avaritia-forge-1.20.1-1.4.4-release.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/QeB3NRC5/versions/PIZk2hki/Re-Avaritia-forge-1.20.1-1.4.4-release.jar"
+hash-format = "md5"
+hash = "57575c967c697cda48d418ba7ee57895"

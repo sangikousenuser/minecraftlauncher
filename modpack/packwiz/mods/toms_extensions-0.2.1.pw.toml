@@ -1,0 +1,8 @@
+name = "toms_extensions-0.2.1"
+filename = "toms_extensions-0.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PAFek9AE/versions/iO1X0Ckd/toms_extensions-0.2.1.jar"
+hash-format = "md5"
+hash = "b3d272dba4bb402b91f4e0938c9a2076"

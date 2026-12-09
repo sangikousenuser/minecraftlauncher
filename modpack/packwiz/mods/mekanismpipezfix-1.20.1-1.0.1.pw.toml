@@ -1,0 +1,8 @@
+name = "MekanismPipezFix-1.20.1-1.0.1"
+filename = "MekanismPipezFix-1.20.1-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TXcBL9V3/versions/WjsK3QoO/MekanismPipezFix-1.20.1-1.0.1.jar"
+hash-format = "md5"
+hash = "a80ed62bfb5638eef5a18471e3fca528"

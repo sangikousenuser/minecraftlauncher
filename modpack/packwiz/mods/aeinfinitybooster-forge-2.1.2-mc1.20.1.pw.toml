@@ -1,0 +1,8 @@
+name = "aeinfinitybooster-forge-2.1.2+mc1.20.1"
+filename = "aeinfinitybooster-forge-2.1.2+mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VQhDBNs8/versions/vBYlXz92/aeinfinitybooster-forge-2.1.2%2Bmc1.20.1.jar"
+hash-format = "md5"
+hash = "bf98b403b78cc85354b44d63b5a90bc9"

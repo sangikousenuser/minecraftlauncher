@@ -1,0 +1,8 @@
+name = "puffish_attributes-0.8.2-1.20-forge"
+filename = "puffish_attributes-0.8.2-1.20-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FCFcFw09/versions/IG5KY4Qf/puffish_attributes-0.8.2-1.20-forge.jar"
+hash-format = "md5"
+hash = "2156c02cb57aae6758222f3bc66409d8"

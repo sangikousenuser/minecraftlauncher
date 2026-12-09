@@ -1,0 +1,8 @@
+name = "compatfix-1.8.0"
+filename = "compatfix-1.8.0.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/mods/compatfix-1.8.0.jar"
+hash-format = "md5"
+hash = "b329bc922f53e81a17f363a55cc9c558"

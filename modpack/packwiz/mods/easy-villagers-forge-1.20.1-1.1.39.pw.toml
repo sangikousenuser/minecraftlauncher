@@ -1,0 +1,8 @@
+name = "easy-villagers-forge-1.20.1-1.1.39"
+filename = "easy-villagers-forge-1.20.1-1.1.39.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Kaov2qgi/versions/mmqcSSvf/easy-villagers-forge-1.20.1-1.1.39.jar"
+hash-format = "md5"
+hash = "4d1877983b93513d1a3682f67c3c5a2b"

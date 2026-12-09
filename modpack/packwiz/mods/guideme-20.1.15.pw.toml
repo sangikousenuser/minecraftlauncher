@@ -1,0 +1,8 @@
+name = "guideme-20.1.15"
+filename = "guideme-20.1.15.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ck4E7v7R/versions/i7Tp1AHw/guideme-20.1.15.jar"
+hash-format = "md5"
+hash = "0d892c2b4af52459ac6a639040374916"

@@ -1,0 +1,8 @@
+name = "jei-1.20.1-forge-15.74.0.234"
+filename = "jei-1.20.1-forge-15.74.0.234.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/u6dRKJwZ/versions/6E4ps2ER/jei-1.20.1-forge-15.74.0.234.jar"
+hash-format = "md5"
+hash = "1776262e184bcc5ec265b30987efa70f"

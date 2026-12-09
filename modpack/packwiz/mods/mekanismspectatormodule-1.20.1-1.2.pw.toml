@@ -1,0 +1,8 @@
+name = "MekanismSpectatorModule-1.20.1-1.2"
+filename = "MekanismSpectatorModule-1.20.1-1.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6369/802/MekanismSpectatorModule-1.20.1-1.2.jar"
+hash-format = "md5"
+hash = "617892992cbdd09837b3e071d2eb9e1b"

@@ -1,0 +1,8 @@
+name = "tabtps-forge-mc1.20.1-1.4.0"
+filename = "tabtps-forge-mc1.20.1-1.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6n5IVh64/versions/ZFrePqej/tabtps-forge-mc1.20.1-1.4.0.jar"
+hash-format = "md5"
+hash = "eee60b60484f84dd52b38d2cf3894c2b"

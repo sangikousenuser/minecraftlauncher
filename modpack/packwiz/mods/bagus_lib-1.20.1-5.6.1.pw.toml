@@ -1,0 +1,8 @@
+name = "bagus_lib-1.20.1-5.6.1"
+filename = "bagus_lib-1.20.1-5.6.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/95nSN4Rd/versions/EutpppUn/bagus_lib-1.20.1-5.6.1.jar"
+hash-format = "md5"
+hash = "169b60e1fa35f0ba689a3d5c7d3021e1"

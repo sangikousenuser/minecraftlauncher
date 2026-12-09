@@ -1,0 +1,8 @@
+name = "MekanismAdditions-1.20.1-10.4.16.80"
+filename = "MekanismAdditions-1.20.1-10.4.16.80.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/a6F3uASn/versions/RFiZ24he/MekanismAdditions-1.20.1-10.4.16.80.jar"
+hash-format = "md5"
+hash = "af32e56e97b39d670c9b6cd0bbced4b7"

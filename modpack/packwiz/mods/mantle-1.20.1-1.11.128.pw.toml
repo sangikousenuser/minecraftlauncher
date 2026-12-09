@@ -1,0 +1,8 @@
+name = "Mantle-1.20.1-1.11.128"
+filename = "Mantle-1.20.1-1.11.128.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Cg6Uc79H/versions/WWRIIbP8/Mantle-1.20.1-1.11.128.jar"
+hash-format = "md5"
+hash = "cecaa22f3af88f2a32d16549c2832135"

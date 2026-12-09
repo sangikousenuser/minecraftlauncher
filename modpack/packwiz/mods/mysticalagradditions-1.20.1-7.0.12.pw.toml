@@ -1,0 +1,8 @@
+name = "MysticalAgradditions-1.20.1-7.0.12"
+filename = "MysticalAgradditions-1.20.1-7.0.12.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pl0jGXIx/versions/48qKWNA7/MysticalAgradditions-1.20.1-7.0.12.jar"
+hash-format = "md5"
+hash = "ffc54a21effcee517c6eb5dd40087c9b"

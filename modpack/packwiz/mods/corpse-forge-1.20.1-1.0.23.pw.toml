@@ -1,0 +1,8 @@
+name = "corpse-forge-1.20.1-1.0.23"
+filename = "corpse-forge-1.20.1-1.0.23.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WrpuIfhw/versions/7fc0hJN6/corpse-forge-1.20.1-1.0.23.jar"
+hash-format = "md5"
+hash = "dd13eed6de02864d464437c640ff7452"

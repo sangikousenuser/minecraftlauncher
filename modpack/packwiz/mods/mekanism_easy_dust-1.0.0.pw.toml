@@ -1,0 +1,8 @@
+name = "mekanism_easy_dust-1.0.0"
+filename = "mekanism_easy_dust-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7210/647/mekanism_easy_dust-1.0.0.jar"
+hash-format = "md5"
+hash = "ad6a179ba1899512f9766483ea1c6e56"

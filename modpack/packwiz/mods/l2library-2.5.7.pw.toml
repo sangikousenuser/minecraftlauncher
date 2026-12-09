@@ -1,0 +1,8 @@
+name = "l2library-2.5.7"
+filename = "l2library-2.5.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4Vh3BQ3F/versions/sQK4WsgJ/l2library-2.5.7.jar"
+hash-format = "md5"
+hash = "c8c3b1f4d32e423d8c3e22af55572b2c"

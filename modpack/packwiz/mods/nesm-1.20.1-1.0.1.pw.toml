@@ -1,0 +1,8 @@
+name = "NESM-1.20.1-1.0.1"
+filename = "NESM-1.20.1-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7273/546/NESM-1.20.1-1.0.1.jar"
+hash-format = "md5"
+hash = "557928fd0bc39f75fa899c67d1ae003e"

@@ -8,6 +8,7 @@ on:
       - 'modpack/**'
       - '!modpack/distribution.json'
       - '!modpack/generated/**'
+      - '!modpack/packwiz/**'
   workflow_dispatch:
 
 permissions:
@@ -36,11 +37,14 @@ jobs:
           CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
         run: node modpack/build-distribution.mjs
 
+      - name: Generate packwiz pack (Prism Launcher / Modrinth App)
+        run: node modpack/build-packwiz.mjs
+
       - name: Commit changes
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add modpack/distribution.json modpack/generated
+          git add -A modpack/distribution.json modpack/generated modpack/packwiz
           if git diff --cached --quiet; then
             echo "変更なし"
           else

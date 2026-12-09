@@ -1,0 +1,8 @@
+name = "constructs_casting-2.2.5"
+filename = "constructs_casting-2.2.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nuBOPsPE/versions/UYAU4ZNo/constructs_casting-2.2.5.jar"
+hash-format = "md5"
+hash = "a624652a910cc02873247297e582f89b"

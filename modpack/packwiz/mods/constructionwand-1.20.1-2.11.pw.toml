@@ -1,0 +1,8 @@
+name = "constructionwand-1.20.1-2.11"
+filename = "constructionwand-1.20.1-2.11.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bV2crgLh/versions/XCgKj8gL/constructionwand-1.20.1-2.11.jar"
+hash-format = "md5"
+hash = "e17b0f6b4fa378d6750a9030a5aca9e0"

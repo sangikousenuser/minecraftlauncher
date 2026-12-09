@@ -1,0 +1,8 @@
+name = "tenshilib-1.20.1-1.7.6-forge"
+filename = "tenshilib-1.20.1-1.7.6-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/P2rffivS/versions/5elJ9ZTS/tenshilib-1.20.1-1.7.6-forge.jar"
+hash-format = "md5"
+hash = "122615fbf09e2af75d94d6cb3c305093"

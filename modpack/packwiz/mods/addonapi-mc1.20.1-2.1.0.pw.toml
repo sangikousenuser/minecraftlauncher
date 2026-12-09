@@ -1,0 +1,8 @@
+name = "addonapi-mc1.20.1-2.1.0"
+filename = "addonapi-mc1.20.1-2.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1keAhoAI/versions/rIm6xwhy/addonapi-mc1.20.1-2.1.0.jar"
+hash-format = "md5"
+hash = "40872d2d4f7cbf5fe52cb488a4b51d5a"

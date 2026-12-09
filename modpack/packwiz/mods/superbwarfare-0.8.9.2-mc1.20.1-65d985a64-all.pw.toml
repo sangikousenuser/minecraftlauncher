@@ -1,0 +1,8 @@
+name = "superbwarfare-0.8.9.2-mc1.20.1-65d985a64-all"
+filename = "superbwarfare-0.8.9.2-mc1.20.1-65d985a64-all.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Cd3DYqzn/versions/81Iyv9ao/superbwarfare-0.8.9.2-mc1.20.1-65d985a64-all.jar"
+hash-format = "md5"
+hash = "5d88e7423b4849f3dc145f45e88de9eb"

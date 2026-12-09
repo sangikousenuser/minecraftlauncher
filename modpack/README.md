@@ -9,7 +9,9 @@ modpack/
 ├─ files/                   ← GitHub から直接配る物（Modrinth に無い MOD、データパック等）
 ├─ distribution.json        ← 自動生成（手で編集しない）
 ├─ generated/               ← 自動生成（Forge/Fabric の version.json）
+├─ packwiz/                 ← 自動生成（Prism Launcher / Modrinth App 用）
 ├─ build-distribution.mjs   ← 生成スクリプト
+├─ build-packwiz.mjs        ← packwiz 形式の生成スクリプト
 └─ import-folder.mjs        ← mods フォルダの一括取り込み
 ```
 
@@ -85,6 +87,45 @@ CurseForge の API はキーが必要です。
 
 Forge は公式インストーラーを各プレイヤーの PC で初回だけ自動実行します（Minecraft 本体の改変ファイルを配布しないため）。
 NeoForge は Helios の仕組み上まだ対応していません。
+
+## Prism Launcher / Modrinth App で使う
+
+このランチャーを使わない人向けに、同じ内容を [packwiz](https://packwiz.infra.link/) 形式でも書き出しています（`packwiz/`、Actions が自動生成）。
+プロファイルに packwiz-installer を仕込むと、**起動するたびに** MOD をこのリポジトリの内容に合わせます
+（追加・更新・リストから消した MOD の削除。プレイヤーが自分で入れた MOD は消しません）。
+
+パック URL:
+
+```
+https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/packwiz/pack.toml
+```
+
+### Prism Launcher
+
+1. 「インスタンスを追加」→ Minecraft **1.20.1**、Mod ローダー **Forge 47.4.28** で作成
+2. [packwiz-installer-bootstrap.jar](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest) をダウンロードし、
+   インスタンスのフォルダ（「フォルダーを開く」で出る `minecraft` フォルダ）に置く
+3. インスタンスの「編集」→ 設定 → カスタムコマンド → 「起動前コマンド」にチェックを入れて次を入力
+   ```
+   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/packwiz/pack.toml
+   ```
+4. 起動すると更新ウィンドウが出て MOD が入ります
+
+### Modrinth App
+
+1. プロファイルを作成（Minecraft **1.20.1** / **Forge**、バージョンは 47.4.28 を選ぶ）
+2. packwiz-installer-bootstrap.jar をプロファイルのフォルダ（「フォルダーを開く」）に置く
+3. プロファイルの設定 → 「起動フック（Launch hooks）」の「Pre-launch」に次を入力
+   ```
+   java -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/packwiz/pack.toml
+   ```
+   `java` が見つからないと言われたら、Java 17 以上の `java` のフルパスに置き換えてください
+
+### このランチャーとの違い
+
+- Forge のバージョンは自動では変わりません。`modpack.json` で Forge を上げたら、各自プロファイルの Forge も合わせてください。
+- データパックは `.minecraft/datapacks/` に置かれるだけで、**ワールドへのコピーはされません**。必要なら手動で各ワールドの `datapacks/` に入れてください。
+- サーバーアドレスの自動登録・自動接続はありません（合言葉の仕組みはこのランチャー専用です）。
 
 ## サーバーアドレス（非公開）
 

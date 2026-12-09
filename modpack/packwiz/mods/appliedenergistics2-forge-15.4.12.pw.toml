@@ -1,0 +1,8 @@
+name = "appliedenergistics2-forge-15.4.12"
+filename = "appliedenergistics2-forge-15.4.12.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XxWD5pD3/versions/QRpVsqDI/appliedenergistics2-forge-15.4.12.jar"
+hash-format = "md5"
+hash = "5883aefc479c0a8e5fd5530ba782c24a"

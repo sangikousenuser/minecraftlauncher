@@ -1,0 +1,8 @@
+name = "mekccupgrades-1.5.0"
+filename = "mekccupgrades-1.5.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8093/792/mekccupgrades-1.5.0.jar"
+hash-format = "md5"
+hash = "c570cb13fad0e45078a8788ad72d2999"
