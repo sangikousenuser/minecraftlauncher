@@ -17,6 +17,8 @@ import { fileURLToPath } from 'node:url'
 
 const HERE = dirname(fileURLToPath(import.meta.url))
 const DISTRO_PATH = join(HERE, 'distribution.json')
+const MANIFEST_PATH = join(HERE, 'modpack.json')
+const SIDES = new Set(['client', 'server', 'both'])
 const OUT_DIR = join(HERE, 'packwiz')
 
 /** TOML の基本文字列 */
@@ -44,11 +46,11 @@ function optionOf(mod) {
     return `\n[option]\noptional = true\ndefault = ${r.def !== false}\n`
 }
 
-function metafile(mod, fileName) {
+function metafile(mod, fileName, side) {
     const a = mod.artifact
     return `name = ${q(mod.name)}
 filename = ${q(fileName)}
-side = "both"
+side = ${q(side)}
 
 [download]
 url = ${q(a.url)}
@@ -72,6 +74,17 @@ async function main() {
         versions.fabric = loader.id.split(':')[2]
     }
 
+    // modpack.json の "side"（client / server / both）を名前で引く。
+    // packwiz-installer は -s server で起動するとクライアント専用のもの（Embeddium など）を入れない。
+    const manifest = JSON.parse(await readFile(MANIFEST_PATH, 'utf8'))
+    const mServer = manifest.servers.find(s => s.id === server.id) ?? {}
+    const sideByName = new Map()
+    for (const e of [...(mServer.mods ?? []), ...(mServer.files ?? [])]) {
+        const side = e.side ?? 'both'
+        if (!SIDES.has(side)) throw new Error(`"side" は client / server / both のどれか: ${e.name} → ${side}`)
+        if (e.name) sideByName.set(e.name, side)
+    }
+
     const files = new Map() // メタファイルの相対パス → 中身
     for (const mod of server.modules) {
         let dir, fileName
@@ -87,7 +100,7 @@ async function main() {
         }
         let rel = `${dir === '.' ? '' : dir + '/'}${slug(fileName)}.pw.toml`
         for (let i = 2; files.has(rel); i++) rel = `${dir === '.' ? '' : dir + '/'}${slug(fileName)}-${i}.pw.toml`
-        files.set(rel, metafile(mod, fileName))
+        files.set(rel, metafile(mod, fileName, sideByName.get(mod.name) ?? 'both'))
     }
 
     await rm(OUT_DIR, { recursive: true, force: true })

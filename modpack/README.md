@@ -12,6 +12,7 @@ modpack/
 ├─ packwiz/                 ← 自動生成（Prism Launcher / Modrinth App 用）
 ├─ build-distribution.mjs   ← 生成スクリプト
 ├─ build-packwiz.mjs        ← packwiz 形式の生成スクリプト
+├─ server/                  ← サーバーを GitHub から同期する設定スクリプト
 └─ import-folder.mjs        ← mods フォルダの一括取り込み
 ```
 
@@ -126,6 +127,25 @@ https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack
 - Forge のバージョンは自動では変わりません。`modpack.json` で Forge を上げたら、各自プロファイルの Forge も合わせてください。
 - データパックは `.minecraft/datapacks/` に置かれるだけで、**ワールドへのコピーはされません**。必要なら手動で各ワールドの `datapacks/` に入れてください。
 - サーバーアドレスの自動登録・自動接続はありません（合言葉の仕組みはこのランチャー専用です）。
+
+## サーバーの MOD も GitHub から同期する
+
+サーバーも packwiz で同じパックを読み、起動のたびに MOD・ガンパックを合わせられます。
+クライアント専用の MOD（Embeddium など）は `modpack.json` で `"side": "client"` を付けておくと、サーバーには入りません
+（サーバー専用なら `"side": "server"`）。
+
+初回だけ、サーバーを止めてから `server/setup-server.sh` を実行します。
+
+```bash
+sudo bash setup-server.sh /opt/mcsmanager/daemon/data/InstanceData/<インスタンスID> --fresh-mods
+```
+
+- フォルダ全体を `~/server-backups/` にバックアップしてから、Forge を pack.toml のバージョンに合わせ、
+  起動前に同期する `run.sh` を書きます。`--fresh-mods` は今の `mods/` を退避して空にします（初回の入れ替え用）。
+- 以後は `modpack.json` を push → サーバーを再起動、だけで MOD が更新されます。
+- Forge のバージョンを上げたときは `setup-server.sh` をもう一度実行してください（`--fresh-mods` は不要）。
+- 外した MOD がディメンションを追加していた場合（例: Mythic Botany の Alfheim）、ワールドが
+  「Missing tag ... / Failed to load datapacks」で起動しなくなります。`server/strip-dimensions.py` で level.dat から外してください。
 
 ## サーバーアドレス（非公開）
 
