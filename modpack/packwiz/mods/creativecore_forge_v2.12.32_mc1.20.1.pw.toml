@@ -1,8 +1,0 @@
-name = "CreativeCore_FORGE_v2.12.32_mc1.20.1"
-filename = "CreativeCore_FORGE_v2.12.32_mc1.20.1.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/OsZiaDHq/versions/IbFWHI5h/CreativeCore_FORGE_v2.12.32_mc1.20.1.jar"
-hash-format = "md5"
-hash = "7aabe100af362d0df92d8ea1dbc2667b"

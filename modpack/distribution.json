@@ -430,16 +430,6 @@
           }
         },
         {
-          "id": "modpack.main-forge:creativecore_forge:7aabe100",
-          "name": "CreativeCore_FORGE_v2.12.32_mc1.20.1",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 1158417,
-            "MD5": "7aabe100af362d0df92d8ea1dbc2667b",
-            "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/IbFWHI5h/CreativeCore_FORGE_v2.12.32_mc1.20.1.jar"
-          }
-        },
-        {
           "id": "modpack.main-forge:cucumber:d7d34a75",
           "name": "Cucumber-1.20.1-7.0.16",
           "type": "ForgeMod",
@@ -677,16 +667,6 @@
             "size": 2372822,
             "MD5": "a18226569270fc377fe3caf1089a3426",
             "url": "https://cdn.modrinth.com/data/C95ReXie/versions/EEilTecF/MysticalAgriculture-1.20.1-7.0.24.jar"
-          }
-        },
-        {
-          "id": "modpack.main-forge:nesm:557928fd",
-          "name": "NESM-1.20.1-1.0.1",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 62318,
-            "MD5": "557928fd0bc39f75fa899c67d1ae003e",
-            "url": "https://mediafilez.forgecdn.net/files/7273/546/NESM-1.20.1-1.0.1.jar"
           }
         },
         {
@@ -1657,16 +1637,6 @@
             "size": 12462,
             "MD5": "b329bc922f53e81a17f363a55cc9c558",
             "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/mods/compatfix-1.8.0.jar"
-          }
-        },
-        {
-          "id": "modpack.main-forge:enhancedvisuals_forge:8df8c904",
-          "name": "EnhancedVisuals_FORGE_v1.8.2_mc1.20.1",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 4726286,
-            "MD5": "8df8c9043267068df9f4e52de0116c93",
-            "url": "https://cdn.modrinth.com/data/KjL0jE2w/versions/m3cjYtkA/EnhancedVisuals_FORGE_v1.8.2_mc1.20.1.jar"
           }
         },
         {

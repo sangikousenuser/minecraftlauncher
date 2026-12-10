@@ -156,11 +156,6 @@ hash = "8c4909977e5f747f95a31999a5218cae984a80f1fd560d4dbf3c58eb18bab887"
 metafile = true
 
 [[files]]
-file = "mods/creativecore_forge_v2.12.32_mc1.20.1.pw.toml"
-hash = "86607415d215a0ab2fbeeba773cc47ae3132a409a5a0ef1a5811970df5753ddb"
-metafile = true
-
-[[files]]
 file = "mods/cucumber-1.20.1-7.0.16.pw.toml"
 hash = "acee36c5ce649440074f801f44f09175b61ec4e95d9c8564c653d144b67b6dc5"
 metafile = true
@@ -208,11 +203,6 @@ metafile = true
 [[files]]
 file = "mods/embeddium-0.3.31-mc1.20.1.pw.toml"
 hash = "3b2f255adb8382c707fcad4aba6877614c67885753aa660b1d8c9a4620fbb010"
-metafile = true
-
-[[files]]
-file = "mods/enhancedvisuals_forge_v1.8.2_mc1.20.1.pw.toml"
-hash = "26fbfcf76ef5722d240b347e0c763612ca03f8bce758265f224bb0d6f176e74a"
 metafile = true
 
 [[files]]
@@ -473,11 +463,6 @@ metafile = true
 [[files]]
 file = "mods/mysticalagriculture-1.20.1-7.0.24.pw.toml"
 hash = "9e401aca0c7227f35164b50ecf5d3ded67ccf33b51fa5dfc94dde228f36d72c4"
-metafile = true
-
-[[files]]
-file = "mods/nesm-1.20.1-1.0.1.pw.toml"
-hash = "cad9cf38f38d6a42dea6695561c2b4691a4eae82fb0c82d925f6976ef93d2f45"
 metafile = true
 
 [[files]]
