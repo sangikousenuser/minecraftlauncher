@@ -71,6 +71,11 @@ hash = "4ecd8f3dda29a1a67eb9adeb5d28695a1b7e562a4c8db1c455ec57692e663f06"
 metafile = true
 
 [[files]]
+file = "mods/betterpingdisplay-1.20.1-1.1.pw.toml"
+hash = "f167036cd4de32c220736d29b7cd74fcf9b61c1b05798d53697f2a8cadf412a1"
+metafile = true
+
+[[files]]
 file = "mods/biggerstacks-1.20.1-2026.06.17-all.pw.toml"
 hash = "7dd1cadb931f7445160237765418df33e99f4d531531c09a8fd288181202256a"
 metafile = true

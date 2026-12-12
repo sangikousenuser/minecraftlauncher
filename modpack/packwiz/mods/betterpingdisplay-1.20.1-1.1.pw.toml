@@ -1,0 +1,12 @@
+name = "BetterPingDisplay-1.20.1-1.1"
+filename = "BetterPingDisplay-1.20.1-1.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZvaHbwoZ/versions/jXuIS25Y/BetterPingDisplay-1.20.1-1.1.jar"
+hash-format = "md5"
+hash = "2a331e8f5a7cc2609d67f7975fba7d7e"
+
+[option]
+optional = true
+default = true

@@ -1668,6 +1668,20 @@
           }
         },
         {
+          "id": "modpack.main-forge:betterpingdisplay:2a331e8f",
+          "name": "BetterPingDisplay-1.20.1-1.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 15889,
+            "MD5": "2a331e8f5a7cc2609d67f7975fba7d7e",
+            "url": "https://cdn.modrinth.com/data/ZvaHbwoZ/versions/jXuIS25Y/BetterPingDisplay-1.20.1-1.1.jar"
+          },
+          "required": {
+            "value": false,
+            "def": true
+          }
+        },
+        {
           "id": "file:datapacks/Create_Experience_Backport.zip",
           "name": "Create_Experience_Backport",
           "type": "File",
