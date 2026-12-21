@@ -28,23 +28,23 @@
       },
       "modules": [
         {
-          "id": "net.minecraftforge:forge:1.20.1-47.4.28:installer",
-          "name": "Minecraft Forge 1.20.1-47.4.28",
+          "id": "net.minecraftforge:forge:1.20.1-47.4.32:installer",
+          "name": "Minecraft Forge 1.20.1-47.4.32",
           "type": "Forge",
           "artifact": {
-            "size": 8859760,
-            "MD5": "868ef4dec1c70f360b77200282702e3d",
-            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-installer.jar"
+            "size": 8879649,
+            "MD5": "cce18a587852a51b7c631ee274e7d71c",
+            "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.32/forge-1.20.1-47.4.32-installer.jar"
           },
           "subModules": [
             {
-              "id": "1.20.1-forge-47.4.28",
+              "id": "1.20.1-forge-47.4.32",
               "name": "Forge (version.json)",
               "type": "VersionManifest",
               "artifact": {
                 "size": 14028,
-                "MD5": "e6c7530cc46e204799772db14baa331f",
-                "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/generated/forge/1.20.1-forge-47.4.28.json"
+                "MD5": "c8ddba0ea0627549b9cf6009db4051f9",
+                "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/generated/forge/1.20.1-forge-47.4.32.json"
               }
             },
             {
@@ -318,23 +318,23 @@
               }
             },
             {
-              "id": "net.minecraftforge:fmlloader:1.20.1-47.4.28",
+              "id": "net.minecraftforge:fmlloader:1.20.1-47.4.32",
               "name": "Forge (fmlloader)",
               "type": "Library",
               "artifact": {
-                "size": 270955,
-                "MD5": "ed8c927a9604ea95fcd80e155fa09ceb",
-                "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/1.20.1-47.4.28/fmlloader-1.20.1-47.4.28.jar"
+                "size": 270956,
+                "MD5": "4faa20e89c9393dc14b552d110ffef16",
+                "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/1.20.1-47.4.32/fmlloader-1.20.1-47.4.32.jar"
               }
             },
             {
-              "id": "net.minecraftforge:fmlearlydisplay:1.20.1-47.4.28",
+              "id": "net.minecraftforge:fmlearlydisplay:1.20.1-47.4.32",
               "name": "Forge (fmlearlydisplay)",
               "type": "Library",
               "artifact": {
                 "size": 170512,
-                "MD5": "eb6c9b1a51fc133d55345ed72add8a02",
-                "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/1.20.1-47.4.28/fmlearlydisplay-1.20.1-47.4.28.jar"
+                "MD5": "c9af965dfcf02150d3c7fc28a6ad88e1",
+                "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlearlydisplay/1.20.1-47.4.32/fmlearlydisplay-1.20.1-47.4.32.jar"
               }
             }
           ]
@@ -877,6 +877,16 @@
             "size": 7145,
             "MD5": "e84f11a75c9497bd7537e82499458f1e",
             "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/mods/cei-fixed-experience-1.0.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:chunkloaders:c5522e61",
+          "name": "chunkloaders-1.2.9-forge-mc1.20.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 155478,
+            "MD5": "c5522e61b188ce0637ea042116e39e85",
+            "url": "https://cdn.modrinth.com/data/t1VgucWo/versions/hfQ3VSpz/chunkloaders-1.2.9-forge-mc1.20.1.jar"
           }
         },
         {
@@ -1679,6 +1689,46 @@
           "required": {
             "value": false,
             "def": true
+          }
+        },
+        {
+          "id": "modpack.main-forge:apotheoticadditions:9300c0f2",
+          "name": "ApotheoticAdditionsV2.2.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1350250,
+            "MD5": "9300c0f2615cbe1d6ca5473258392103",
+            "url": "https://mediafilez.forgecdn.net/files/6393/313/ApotheoticAdditionsV2.2.2.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:apotheosis_modern_ragnarok-forge:c079a6f2",
+          "name": "apotheosis_modern_ragnarok-forge-1.20.1-tacz1.2.0-8.0.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3575654,
+            "MD5": "c079a6f2ddce77df5b8613622dac748f",
+            "url": "https://mediafilez.forgecdn.net/files/10106/373/apotheosis_modern_ragnarok-forge-1.20.1-tacz1.2.0-8.0.1.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:fallen_gems_affixes:95c37277",
+          "name": "fallen_gems_affixes-1.20.1-2.1.5",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1627428,
+            "MD5": "95c372772a375c8437ddbff06a4bdfa6",
+            "url": "https://mediafilez.forgecdn.net/files/8634/223/fallen_gems_affixes-1.20.1-2.1.5.jar"
+          }
+        },
+        {
+          "id": "modpack.main-forge:fallen_lib:3bf86e2c",
+          "name": "fallen_lib-1.4.6",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 320263,
+            "MD5": "3bf86e2cf7783ed1c49bb0f2705a74df",
+            "url": "https://mediafilez.forgecdn.net/files/8590/455/fallen_lib-1.4.6.jar"
           }
         },
         {

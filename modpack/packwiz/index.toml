@@ -31,6 +31,16 @@ hash = "931e18f5e77662dbdf67d7e945e7f8530d59bd4b72434cb6e7270b6251fd0993"
 metafile = true
 
 [[files]]
+file = "mods/apotheosis_modern_ragnarok-forge-1.20.1-tacz1.2.0-8.0.1.pw.toml"
+hash = "465b146257e7d001262066729448d23670013ef85efd655202456f5202efbffd"
+metafile = true
+
+[[files]]
+file = "mods/apotheoticadditionsv2.2.2.pw.toml"
+hash = "96b6cef16b86b9303956614e2ec190d7ae3171ca5b88bcff4c645d5d45eb9c58"
+metafile = true
+
+[[files]]
 file = "mods/apothic_infnite-2000.000007-all.pw.toml"
 hash = "44ed34ac371b7aab74b761f487ec1d97a87e13b0fbd5b17936eb6a04e4442f5c"
 metafile = true
@@ -93,6 +103,11 @@ metafile = true
 [[files]]
 file = "mods/cei-fixed-experience-1.0.1.pw.toml"
 hash = "419f8b3c543a9bd199b185548b601480a7b8d1b5f0c284cac9db99673cc417b7"
+metafile = true
+
+[[files]]
+file = "mods/chunkloaders-1.2.9-forge-mc1.20.1.pw.toml"
+hash = "93c5ef034911ee40dc6f31a8a372e22194dc71794f056cc87157f276ec99c386"
 metafile = true
 
 [[files]]
@@ -218,6 +233,16 @@ metafile = true
 [[files]]
 file = "mods/epic-structures-villages-2.0.0.pw.toml"
 hash = "42f9ffed2f337bc7f6c22586400aeeed73ebbd55570c59f46476d3934fb32b0c"
+metafile = true
+
+[[files]]
+file = "mods/fallen_gems_affixes-1.20.1-2.1.5.pw.toml"
+hash = "ebeab27c74e9f34fa88e23fb9bdfbcc19245223988d8d054e628c89ef20efb32"
+metafile = true
+
+[[files]]
+file = "mods/fallen_lib-1.4.6.pw.toml"
+hash = "89bec63033d40017ee6cfdcf095290c3e914ba551bacab176691cee0dc038f1f"
 metafile = true
 
 [[files]]

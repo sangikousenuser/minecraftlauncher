@@ -1,0 +1,8 @@
+name = "ApotheoticAdditionsV2.2.2"
+filename = "ApotheoticAdditionsV2.2.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/6393/313/ApotheoticAdditionsV2.2.2.jar"
+hash-format = "md5"
+hash = "9300c0f2615cbe1d6ca5473258392103"

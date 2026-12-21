@@ -1,0 +1,8 @@
+name = "fallen_lib-1.4.6"
+filename = "fallen_lib-1.4.6.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8590/455/fallen_lib-1.4.6.jar"
+hash-format = "md5"
+hash = "3bf86e2cf7783ed1c49bb0f2705a74df"

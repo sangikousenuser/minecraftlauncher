@@ -1,0 +1,8 @@
+name = "apotheosis_modern_ragnarok-forge-1.20.1-tacz1.2.0-8.0.1"
+filename = "apotheosis_modern_ragnarok-forge-1.20.1-tacz1.2.0-8.0.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10106/373/apotheosis_modern_ragnarok-forge-1.20.1-tacz1.2.0-8.0.1.jar"
+hash-format = "md5"
+hash = "c079a6f2ddce77df5b8613622dac748f"

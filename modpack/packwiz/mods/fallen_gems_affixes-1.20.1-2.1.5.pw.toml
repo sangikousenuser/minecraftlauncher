@@ -1,0 +1,8 @@
+name = "fallen_gems_affixes-1.20.1-2.1.5"
+filename = "fallen_gems_affixes-1.20.1-2.1.5.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8634/223/fallen_gems_affixes-1.20.1-2.1.5.jar"
+hash-format = "md5"
+hash = "95c372772a375c8437ddbff06a4bdfa6"
