@@ -10,9 +10,9 @@
       "addressEncrypted": {
         "alg": "aes-256-gcm/scrypt",
         "salt": "NLluKVzF9hOSvOKTnrbP7w==",
-        "iv": "hTcJXRmC80y1KLL6",
-        "tag": "USfssGDqNeXwnDfkyF+Ctw==",
-        "data": "QQJXiAj+UKXBK9r5zu4=",
+        "iv": "w1EvROfvXbCbyuTr",
+        "tag": "ncKyISf6mOUzrzBsh9UJDA==",
+        "data": "GZP3779OhPiVxls6kA==",
         "hint": "Discord で共有された合言葉"
       },
       "minecraftVersion": "1.20.1",
