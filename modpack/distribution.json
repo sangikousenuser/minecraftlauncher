@@ -1650,6 +1650,16 @@
           }
         },
         {
+          "id": "modpack.main-forge:spelllimit:729fb614",
+          "name": "spelllimit-1.1.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 15163,
+            "MD5": "729fb614c5d3afef45825a83033afdca",
+            "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/mods/spelllimit-1.1.0.jar"
+          }
+        },
+        {
           "id": "modpack.main-forge:embeddium:1dfb2ee4",
           "name": "embeddium-0.3.31+mc1.20.1",
           "type": "ForgeMod",

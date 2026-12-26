@@ -581,6 +581,11 @@ hash = "b8ff7bcff87111246e80e3b56fecd2d743ada738251d32ad31e0eee6cd20a98b"
 metafile = true
 
 [[files]]
+file = "mods/spelllimit-1.1.0.pw.toml"
+hash = "0a8b9b6940a17c7bf503df734466b9a1ce5b9e6fb1d019902e046a46940aa409"
+metafile = true
+
+[[files]]
 file = "mods/squatgrow-forge-5.3.0-mc1.20.1.pw.toml"
 hash = "0eb509ab9a5e44b02245050863f18fab36622bae776565314168a9b921ccca9c"
 metafile = true
