@@ -4,9 +4,9 @@ license="All Rights Reserved"
 
 [[mods]]
 modId="spelllimit"
-version="1.1.0"
+version="1.2.0"
 displayName="Spell Limit (server)"
-description='''Server only. Iron's Spellbooks' Spectral Hammer digs its whole area in one tick, which hangs the server at high spell power. This spreads big hammers over many ticks (up to radius 250 / depth 500). Stop your own with /hammerstop.'''
+description='''Server only. Iron's Spellbooks' Spectral Hammer digs its whole area in one tick, which hangs the server at high spell power. This spreads big hammers over many ticks and several threads (up to radius 250 / depth 500). Stop your own with /hammerstop. Also makes the worlds' shared random thread-safe, because TaCZ NPCs crashes the server when villages are generated.'''
 displayTest="IGNORE_ALL_VERSION"
 
 [[dependencies.spelllimit]]

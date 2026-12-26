@@ -6,6 +6,12 @@ import java.util.ArrayDeque;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
+import java.util.concurrent.ConcurrentLinkedQueue;
+import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.util.concurrent.TimeUnit;
+import java.util.concurrent.atomic.AtomicInteger;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.network.chat.Component;
@@ -27,7 +33,8 @@ import org.apache.logging.log4j.Logger;
  * Iron's Spellbooks' Spectral Hammer digs a (2r+1) x (2r+1) x (d+1) box whose size follows the
  * caster's spell power. It searches, breaks and collects the whole box in one tick, so stacked gems
  * hang the server until the watchdog kills it. Hammers bigger than SMALL_* are taken over here: the
- * entity keeps its animation and sound, and a {@link DigJob} digs the same blocks over many ticks.
+ * entity keeps its animation and sound, and a {@link DigJob} digs the same blocks over many ticks,
+ * several chunks at a time.
  *
  * Minecraft members use their SRG names (m_..., f_...) because the jar is built without Gradle.
  */
@@ -51,6 +58,18 @@ public class SpellLimit {
     private static final String HAMMER =
             "io.redspace.ironsspellbooks.entity.spells.spectral_hammer.SpectralHammer";
 
+    /** How many chunks are dug at the same time, counting the server thread. More than the CPU has gains nothing. */
+    static volatile int parallel = Math.max(1, Integer.getInteger("spelllimit.parallel",
+            Math.min(16, Runtime.getRuntime().availableProcessors())));
+    private static final AtomicInteger WORKERS = new AtomicInteger();
+    /** Threads start when needed and end after a minute without work. */
+    private static final ExecutorService POOL = Executors.newCachedThreadPool(task -> {
+        Thread thread = new Thread(task, "spelllimit-" + WORKERS.incrementAndGet());
+        thread.setContextClassLoader(SpellLimit.class.getClassLoader());
+        thread.setDaemon(true);
+        return thread;
+    });
+
     private static final List<DigJob> JOBS = new ArrayList<>();
     private static final ArrayDeque<DigJob> NEW_JOBS = new ArrayDeque<>();
     private static long tickStart;
@@ -60,7 +79,8 @@ public class SpellLimit {
         MinecraftForge.EVENT_BUS.addListener(SpellLimit::onTick);
         MinecraftForge.EVENT_BUS.addListener(SpellLimit::onStopping);
         MinecraftForge.EVENT_BUS.addListener(SpellLimit::onCommands);
-        LOG.info("Spectral Hammer digs up to radius {} / depth {}, spread over ticks", MAX_RADIUS, MAX_DEPTH);
+        MinecraftForge.EVENT_BUS.addListener(SafeRandom::onLoad);
+        LOG.info("Spectral Hammer digs up to radius {} / depth {}, {} chunks at a time", MAX_RADIUS, MAX_DEPTH, parallel);
     }
 
     private static void onJoin(EntityJoinLevelEvent event) {
@@ -119,26 +139,75 @@ public class SpellLimit {
             DigJob job = it.next();
             // Time that one job leaves unused goes to the ones after it.
             long share = Math.max(0, begin + budget - System.nanoTime()) / left;
-            if (job.tick(now, System.nanoTime() + share)) {
-                job.finish("finished");
+            try {
+                if (job.tick(now, tickStart, System.nanoTime() + share)) {
+                    it.remove();
+                }
+            } catch (RuntimeException e) {
+                LOG.error("Giving up on a Spectral Hammer", e);
                 it.remove();
+                job.finishNow("failed");
             }
         }
     }
 
+    /**
+     * Runs the work on up to {@link #parallel} threads, this one included, and returns when all of it is
+     * done. Nothing else happens on the server thread meanwhile, which is what makes it safe.
+     */
+    static void runAll(ServerLevel level, List<Runnable> work) {
+        ConcurrentLinkedQueue<Runnable> open = new ConcurrentLinkedQueue<>(work);
+        ConcurrentLinkedQueue<Throwable> errors = new ConcurrentLinkedQueue<>();
+        Runnable worker = () -> {
+            for (Runnable next; (next = open.poll()) != null;) {
+                try {
+                    next.run();
+                } catch (Throwable e) {
+                    errors.add(e);
+                }
+            }
+        };
+        int helpers = Math.min(parallel, work.size()) - 1;
+        CountDownLatch running = new CountDownLatch(Math.max(0, helpers));
+        for (int i = 0; i < helpers; i++) {
+            POOL.execute(() -> {
+                try {
+                    worker.run();
+                } finally {
+                    running.countDown();
+                }
+            });
+        }
+        worker.run();
+        try {
+            while (!running.await(2, TimeUnit.SECONDS)) {
+                // Not expected: a worker asked the server thread for a chunk. Answer, or both wait forever.
+                LOG.warn("Digging threads are waiting for the server thread");
+                while (level.m_7726_().m_8466_()) {
+                }
+            }
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+        }
+        if (!errors.isEmpty()) {
+            throw new IllegalStateException("Digging failed", errors.peek());
+        }
+    }
+
     private static void onStopping(ServerStoppingEvent event) {
-        stop(null, "stopped by the server shutting down");
+        for (DigJob job : JOBS) {
+            job.finishNow("stopped by the server shutting down");
+        }
+        JOBS.clear();
         NEW_JOBS.clear();
     }
 
     /** Ends the owner's digs, or everybody's if owner is null; what was dug so far is dropped. */
     private static int stop(Player owner, String why) {
         int stopped = 0;
-        for (Iterator<DigJob> it = JOBS.iterator(); it.hasNext();) {
-            DigJob job = it.next();
-            if (owner == null || job.isOwnedBy(owner)) {
+        for (DigJob job : JOBS) {
+            if (job.isDigging() && (owner == null || job.isOwnedBy(owner))) {
                 job.finish(why);
-                it.remove();
                 stopped++;
             }
         }
