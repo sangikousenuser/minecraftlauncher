@@ -551,6 +551,11 @@
           "src": "files/mods/compatfix-1.8.0.jar"
         },
         {
+          "name": "spelllimit-1.1.0",
+          "src": "files/mods/spelllimit-1.1.0.jar",
+          "side": "server"
+        },
+        {
           "name": "embeddium-0.3.31+mc1.20.1",
           "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar",
           "required": false,

@@ -1,0 +1,17 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="spelllimit"
+version="1.1.0"
+displayName="Spell Limit (server)"
+description='''Server only. Iron's Spellbooks' Spectral Hammer digs its whole area in one tick, which hangs the server at high spell power. This spreads big hammers over many ticks (up to radius 250 / depth 500). Stop your own with /hammerstop.'''
+displayTest="IGNORE_ALL_VERSION"
+
+[[dependencies.spelllimit]]
+modId="irons_spellbooks"
+mandatory=false
+versionRange="[1.20.1-3,)"
+ordering="AFTER"
+side="BOTH"
