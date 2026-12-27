@@ -80,6 +80,7 @@ public class SpellLimit {
         MinecraftForge.EVENT_BUS.addListener(SpellLimit::onStopping);
         MinecraftForge.EVENT_BUS.addListener(SpellLimit::onCommands);
         MinecraftForge.EVENT_BUS.addListener(SafeRandom::onLoad);
+        MinecraftForge.EVENT_BUS.addListener(SafeGoals::onJoin);
         LOG.info("Spectral Hammer digs up to radius {} / depth {}, {} chunks at a time", MAX_RADIUS, MAX_DEPTH, parallel);
     }
 
