@@ -1,0 +1,8 @@
+name = "spelllimit-1.3.0"
+filename = "spelllimit-1.3.0.jar"
+side = "server"
+
+[download]
+url = "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/mods/spelllimit-1.3.0.jar"
+hash-format = "md5"
+hash = "c8f0b2845616732e3a64f9586cab612f"
