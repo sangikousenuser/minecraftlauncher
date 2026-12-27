@@ -581,8 +581,8 @@ hash = "b8ff7bcff87111246e80e3b56fecd2d743ada738251d32ad31e0eee6cd20a98b"
 metafile = true
 
 [[files]]
-file = "mods/spelllimit-1.3.0.pw.toml"
-hash = "e54e92f3fb5db46bc249809f94eb3a232bdc9af79f50f684e0602948d53d3c46"
+file = "mods/spelllimit-1.5.0.pw.toml"
+hash = "c1a2ddeda2d63aaff7bedb5e2761022c8d50eb5c7de43e696559cee142141908"
 metafile = true
 
 [[files]]
