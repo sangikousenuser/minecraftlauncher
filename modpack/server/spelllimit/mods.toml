@@ -4,9 +4,9 @@ license="All Rights Reserved"
 
 [[mods]]
 modId="spelllimit"
-version="1.3.0"
+version="1.5.0"
 displayName="Spell Limit (server)"
-description='''Server only. Iron's Spellbooks' Spectral Hammer digs its whole area in one tick, which hangs the server at high spell power. This spreads big hammers over many ticks and several threads (up to radius 250 / depth 500). Stop your own with /hammerstop. Also makes the worlds' shared random thread-safe, because TaCZ NPCs crashes the server when villages are generated, and lets mobs change their AI goals while running them, because skeletons killed by thorns crash the server.'''
+description='''Server only. Iron's Spellbooks' Spectral Hammer digs its whole area in one tick, which hangs the server at high spell power. This spreads big hammers over many ticks and several threads (up to radius 250 / depth 500). Stop your own with /hammerstop. Also makes the worlds' shared random thread-safe, because TaCZ NPCs crashes the server when villages are generated, and lets mobs change their AI goals while running them, because skeletons killed by thorns crash the server. Mobs move at most 10 blocks per tick, because throwing one much faster (Rebounding 100) hangs the server. One hit causes at most 1000 more, because effects that answer each other hang or crash the server (Multihits with Magic Transform armor, Stormveil on mobs standing together). Tom's Simple Storage terminals read their chests 4 times a second instead of 20.'''
 displayTest="IGNORE_ALL_VERSION"
 
 [[dependencies.spelllimit]]

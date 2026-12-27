@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "jp.taro.spelllimit.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": ["ElectricCherryMixin", "EntityMixin", "ExtraHitsMixin", "LivingEntityMixin", "StorageTerminalMenuMixin", "StorageTerminalMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
