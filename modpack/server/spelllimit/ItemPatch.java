@@ -2,11 +2,16 @@ package jp.taro.spelllimit;
 
 import java.util.List;
 import java.util.Set;
+import org.apache.logging.log4j.LogManager;
+import org.objectweb.asm.Opcodes;
 import org.objectweb.asm.tree.AbstractInsnNode;
 import org.objectweb.asm.tree.AnnotationNode;
 import org.objectweb.asm.tree.ClassNode;
+import org.objectweb.asm.tree.InsnList;
+import org.objectweb.asm.tree.InsnNode;
 import org.objectweb.asm.tree.MethodInsnNode;
 import org.objectweb.asm.tree.MethodNode;
+import org.objectweb.asm.tree.VarInsnNode;
 import org.spongepowered.asm.mixin.extensibility.IMixinConfigPlugin;
 import org.spongepowered.asm.mixin.extensibility.IMixinInfo;
 
@@ -14,15 +19,22 @@ import org.spongepowered.asm.mixin.extensibility.IMixinInfo;
  * Urushi copied every dropped item twice a tick, only to ask the copy for its world and its block. The item itself gives
  * the same answers, so the copying is taken out: "this.copy()" becomes "this". If Urushi is gone or different, nothing
  * happens.
+ *
+ * Superb Warfare goes through every entity of the world for each projectile; it is given only the vehicles instead.
+ * See {@link Vehicles}.
  */
 public final class ItemPatch implements IMixinConfigPlugin {
     @Override
     public void postApply(String target, ClassNode node, String mixin, IMixinInfo info) {
+        if (mixin.endsWith(".LevelMixin")) {
+            onlyVehicles(node);
+            return;
+        }
         if (!mixin.endsWith(".UrushiItemMixin")) {
             return;
         }
         for (MethodNode method : node.methods) {
-            if (!method.name.endsWith("$tickInject") || !fromUrushi(method)) {
+            if (!method.name.endsWith("$tickInject") || !from(method, "com.iwaliner.urushi.mixin.ItemEntityMixin")) {
                 continue;
             }
             for (AbstractInsnNode step : method.instructions.toArray()) {
@@ -34,11 +46,33 @@ public final class ItemPatch implements IMixinConfigPlugin {
         }
     }
 
-    private static boolean fromUrushi(MethodNode method) {
+    private static void onlyVehicles(ClassNode node) {
+        for (MethodNode method : node.methods) {
+            if (!method.name.endsWith("$getEntities") || (method.access & Opcodes.ACC_STATIC) != 0
+                    || !from(method, "com.atsuishio.superbwarfare.mixins.LevelMixin")) {
+                continue;
+            }
+            for (AbstractInsnNode step : method.instructions.toArray()) {
+                if (step instanceof MethodInsnNode call && call.name.equals("m_142273_")
+                        && call.desc.equals("()Ljava/lang/Iterable;")) {
+                    InsnList instead = new InsnList();
+                    instead.add(new InsnNode(Opcodes.POP));
+                    instead.add(new VarInsnNode(Opcodes.ALOAD, 0));
+                    instead.add(new MethodInsnNode(Opcodes.INVOKESTATIC, "jp/taro/spelllimit/Vehicles", "in",
+                            "(Lnet/minecraft/world/level/Level;)Ljava/lang/Iterable;", false));
+                    method.instructions.insertBefore(step, instead);
+                    method.instructions.remove(step);
+                    LogManager.getLogger("spelllimit").info("Projectiles only look through the vehicles");
+                }
+            }
+        }
+    }
+
+    private static boolean from(MethodNode method, String mixin) {
         if (method.visibleAnnotations != null) {
             for (AnnotationNode note : method.visibleAnnotations) {
                 if (note.desc.endsWith("/MixinMerged;") && note.values != null
-                        && note.values.contains("com.iwaliner.urushi.mixin.ItemEntityMixin")) {
+                        && note.values.contains(mixin)) {
                     return true;
                 }
             }
