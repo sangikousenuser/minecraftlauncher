@@ -646,8 +646,8 @@ hash = "62834b548d45e88bc4b50ceb74890bfbafcfc562f894df0be1d4aae99e5dd096"
 metafile = true
 
 [[files]]
-file = "mods/terminalhelper-1.0.0.pw.toml"
-hash = "459e81c1b548a3bb6a28bee2ec9baf93ae7115640b1bbe564ffd6f6c581ec30c"
+file = "mods/terminalhelper-1.1.0.pw.toml"
+hash = "7d92ae52dfa74ab2e96bb950f1811c05a2610a60a5069c379d58be68dd93d7e8"
 metafile = true
 
 [[files]]
