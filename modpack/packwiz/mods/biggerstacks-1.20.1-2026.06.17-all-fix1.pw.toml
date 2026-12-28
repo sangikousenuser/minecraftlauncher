@@ -1,0 +1,8 @@
+name = "biggerstacks-1.20.1-2026.06.17-all-fix1"
+filename = "biggerstacks-1.20.1-2026.06.17-all-fix1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/mods/biggerstacks-1.20.1-2026.06.17-all-fix1.jar"
+hash-format = "md5"
+hash = "eaf3fb8d0003d2a24578248af67d9a21"
