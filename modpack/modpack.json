@@ -551,8 +551,8 @@
           "src": "files/mods/compatfix-1.8.0.jar"
         },
         {
-          "name": "spelllimit-1.5.0",
-          "src": "files/mods/spelllimit-1.5.0.jar",
+          "name": "spelllimit-1.7.0",
+          "src": "files/mods/spelllimit-1.7.0.jar",
           "side": "server"
         },
         {

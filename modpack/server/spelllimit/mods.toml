@@ -4,9 +4,9 @@ license="All Rights Reserved"
 
 [[mods]]
 modId="spelllimit"
-version="1.5.0"
+version="1.7.0"
 displayName="Spell Limit (server)"
-description='''Server only. Iron's Spellbooks' Spectral Hammer digs its whole area in one tick, which hangs the server at high spell power. This spreads big hammers over many ticks and several threads (up to radius 250 / depth 500). Stop your own with /hammerstop. Also makes the worlds' shared random thread-safe, because TaCZ NPCs crashes the server when villages are generated, and lets mobs change their AI goals while running them, because skeletons killed by thorns crash the server. Mobs move at most 10 blocks per tick, because throwing one much faster (Rebounding 100) hangs the server. One hit causes at most 1000 more, because effects that answer each other hang or crash the server (Multihits with Magic Transform armor, Stormveil on mobs standing together). Tom's Simple Storage terminals read their chests 4 times a second instead of 20.'''
+description='''Server only. Iron's Spellbooks' Spectral Hammer digs its whole area in one tick, which hangs the server at high spell power. This spreads big hammers over many ticks and several threads (up to radius 250 / depth 500). Stop your own with /hammerstop. Also makes the worlds' shared random thread-safe, because TaCZ NPCs crashes the server when villages are generated, and lets mobs change their AI goals while running them, because skeletons killed by thorns crash the server. Mobs move at most 10 blocks per tick, because throwing one much faster (Rebounding 100) hangs the server. One hit causes at most 1000 more, because effects that answer each other hang or crash the server (Multihits with Magic Transform armor, Stormveil on mobs standing together). Tom's Simple Storage terminals read their chests 4 times a second instead of 20. Crafting 512 items at once in Tom's, AE2 and vanilla crafting screens no longer searches the storage or the recipes thousands of times. Several players can craft at one Tom's crafting terminal at the same time. Piles of thousands of dropped items cost far less. Players are safe after joining until they move, because their game is still loading.'''
 displayTest="IGNORE_ALL_VERSION"
 
 [[dependencies.spelllimit]]

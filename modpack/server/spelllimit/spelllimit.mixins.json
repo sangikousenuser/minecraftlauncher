@@ -2,7 +2,8 @@
   "required": true,
   "minVersion": "0.8.5",
   "package": "jp.taro.spelllimit.mixin",
+  "plugin": "jp.taro.spelllimit.ItemPatch",
   "compatibilityLevel": "JAVA_17",
-  "mixins": ["ElectricCherryMixin", "EntityMixin", "ExtraHitsMixin", "LivingEntityMixin", "StorageTerminalMenuMixin", "StorageTerminalMixin"],
+  "mixins": ["ChestFacadeMixin", "CraftingGridMixin", "CraftingResultMixin", "CraftingTermSlotMixin", "CraftingTerminalMenuMixin", "CraftingTerminalMixin", "CraftingTerminalResultMixin", "ElectricCherryMixin", "EntityListMixin", "EntityMixin", "EntitySectionMixin", "ExtraHitsMixin", "ItemDataMixin", "ItemKeyMixin", "LevelMixin", "LivingEntityMixin", "PolymorphMixin", "RecipeManagerAccessor", "StorageScreenMixin", "StorageTerminalMenuMixin", "StorageTerminalMixin", "TofuLookupMixin", "UrushiItemMixin"],
   "injectors": { "defaultRequire": 1 }
 }
