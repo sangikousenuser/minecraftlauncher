@@ -4,6 +4,6 @@
   "package": "jp.taro.spelllimit.mixin",
   "plugin": "jp.taro.spelllimit.ItemPatch",
   "compatibilityLevel": "JAVA_17",
-  "mixins": ["ChestFacadeMixin", "CraftingGridMixin", "CraftingResultMixin", "CraftingTermSlotMixin", "CraftingTerminalMenuMixin", "CraftingTerminalMixin", "CraftingTerminalResultMixin", "ElectricCherryMixin", "EntityDataMixin", "EntityListMixin", "EntityLookupMixin", "EntityMixin", "EntitySectionMixin", "ExtraHitsMixin", "HeightmapMixin", "ItemDataMixin", "ItemKeyMixin", "LevelMixin", "LivingEntityMixin", "PolymorphMixin", "RecipeManagerAccessor", "StorageScreenMixin", "StorageTerminalMenuMixin", "StorageTerminalMixin", "TofuLookupMixin", "UrushiItemMixin"],
+  "mixins": ["ChestFacadeMixin", "CraftingGridMixin", "CraftingResultMixin", "CraftingTermSlotMixin", "CraftingTerminalMenuMixin", "CraftingTerminalMixin", "CraftingTerminalResultMixin", "ElectricCherryMixin", "EntityDataMixin", "EntityListMixin", "EntityLookupMixin", "EntityMixin", "EntitySectionMixin", "ExtraHitsMixin", "HeightmapMixin", "ItemDataMixin", "ItemKeyMixin", "LevelMixin", "LivingEntityMixin", "PolymorphMixin", "RecipeManagerAccessor", "StorageScreenMixin", "StorageTerminalMenuMixin", "StorageTerminalMixin", "TofuLookupMixin", "TransporterUpgradeMixin", "UrushiItemMixin"],
   "injectors": { "defaultRequire": 1 }
 }

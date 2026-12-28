@@ -11,6 +11,7 @@ import org.objectweb.asm.tree.InsnList;
 import org.objectweb.asm.tree.InsnNode;
 import org.objectweb.asm.tree.MethodInsnNode;
 import org.objectweb.asm.tree.MethodNode;
+import org.objectweb.asm.tree.TypeInsnNode;
 import org.objectweb.asm.tree.VarInsnNode;
 import org.spongepowered.asm.mixin.extensibility.IMixinConfigPlugin;
 import org.spongepowered.asm.mixin.extensibility.IMixinInfo;
@@ -22,12 +23,20 @@ import org.spongepowered.asm.mixin.extensibility.IMixinInfo;
  *
  * Superb Warfare goes through every entity of the world for each projectile; it is given only the vehicles instead.
  * See {@link Vehicles}.
+ *
+ * Mekanism Extras' radiance alloy makes ultimate logistical transporters absolute ones, but asked the wrong question of
+ * the new one ("are you one of Mekanism's own upgradeable pipes?") before handing over what the old one held. So its
+ * color, its connection settings and the items inside it were lost. Now it asks for its own kind.
  */
 public final class ItemPatch implements IMixinConfigPlugin {
     @Override
     public void postApply(String target, ClassNode node, String mixin, IMixinInfo info) {
         if (mixin.endsWith(".LevelMixin")) {
             onlyVehicles(node);
+            return;
+        }
+        if (mixin.endsWith(".TransporterUpgradeMixin")) {
+            keepTransporterContents(node);
             return;
         }
         if (!mixin.endsWith(".UrushiItemMixin")) {
@@ -41,6 +50,28 @@ public final class ItemPatch implements IMixinConfigPlugin {
                 if (step instanceof MethodInsnNode call && call.name.equals("m_32066_")
                         && call.desc.equals("()Lnet/minecraft/world/entity/item/ItemEntity;")) {
                     method.instructions.remove(step);
+                }
+            }
+        }
+    }
+
+    private static void keepTransporterContents(ClassNode node) {
+        String own = "com/jerry/mekanism_extras/common/content/network/transmitter/IExtraUpgradeableTransmitter";
+        for (MethodNode method : node.methods) {
+            if (!method.name.equals("onExtraAlloyInteraction")) {
+                continue;
+            }
+            TypeInsnNode asked = null;
+            for (AbstractInsnNode step : method.instructions.toArray()) {
+                if (!(step instanceof TypeInsnNode type)) {
+                    continue;
+                }
+                if (type.getOpcode() == Opcodes.INSTANCEOF) {
+                    asked = type;
+                } else if (type.getOpcode() == Opcodes.CHECKCAST && type.desc.equals(own) && asked != null
+                        && asked.desc.equals("mekanism/common/content/network/transmitter/IUpgradeableTransmitter")) {
+                    asked.desc = own;
+                    LogManager.getLogger("spelllimit").info("Upgraded logistical transporters keep their contents");
                 }
             }
         }
