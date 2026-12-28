@@ -231,8 +231,8 @@
           "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/dDN38ae7/balm-forge-1.20.1-7.3.44.jar"
         },
         {
-          "name": "biggerstacks-1.20.1-2026.06.17-all",
-          "url": "https://cdn.modrinth.com/data/hcK0pdrI/versions/uUorHnBg/biggerstacks-1.20.1-2026.06.17-all.jar"
+          "name": "biggerstacks-1.20.1-2026.06.17-all-fix1",
+          "src": "files/mods/biggerstacks-1.20.1-2026.06.17-all-fix1.jar"
         },
         {
           "name": "carryon-forge-1.20.1-2.1.2.7",
