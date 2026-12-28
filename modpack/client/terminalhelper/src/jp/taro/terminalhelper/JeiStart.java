@@ -1,6 +1,10 @@
 package jp.taro.terminalhelper;
 
+import java.util.HashMap;
+import java.util.Map;
 import java.util.Set;
+import mezz.jei.common.network.packets.PacketRecipeTransferResult;
+import mezz.jei.common.util.RegistryUtil;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.ReceivingLevelScreen;
 import org.apache.logging.log4j.LogManager;
@@ -13,6 +17,9 @@ import org.apache.logging.log4j.LogManager;
  * thread take turns; they never run at the same time, so nothing changes while the other one is using it. Plugins of
  * other mods are handed back to the game's thread, one per turn. Leaving, or anything else that needs JEI complete or
  * gone, first does the rest at once.
+ *
+ * <p>After leaving a server JEI is kept, and used again if the next join brings exactly the same data (see
+ * {@link Synced}).
  */
 public final class JeiStart {
     private static final boolean ENABLED = !Boolean.getBoolean("terminalhelper.jeiAtOnce");
@@ -24,6 +31,7 @@ public final class JeiStart {
             "Registering recipes/tconstruct:jei_plugin",
             "Registering recipes/hyperdaimc:jei",
             "Registering Runtime/jei:forge_gui");
+    private static final boolean KEEP = !Boolean.getBoolean("terminalhelper.jeiAnew");
     private static final boolean DEBUG = Boolean.getBoolean("terminalhelper.debug");
     private static final long MILLI = 1_000_000L;
 
@@ -43,6 +51,12 @@ public final class JeiStart {
     private JeiStart() {
     }
 
+    /** Between two joins: how to stop the JEI that is still there, and what the server had sent for it. */
+    private static Runnable keptStop;
+    private static Map<String, Object> keptFor;
+    private static Map<String, Object> startedFor;
+    private static boolean restarting;
+
     public static boolean isPending() {
         return worker != null;
     }
@@ -51,8 +65,70 @@ public final class JeiStart {
         return Thread.currentThread() == worker;
     }
 
+    /** JEI itself starts anew, for example because the languages or textures were loaded again. */
+    public static void restarting(boolean now) {
+        restarting = now;
+        if (now) {
+            dropKept();
+        }
+    }
+
+    /** Leaving a server: JEI stays as it is, in case the next join needs the very same contents. */
+    public static void stop(Runnable stop) {
+        finish();
+        if (!KEEP || restarting || startedFor == null) {
+            startedFor = null;
+            stop.run();
+            return;
+        }
+        PacketRecipeTransferResult.clearPendingRecipeTransfers();
+        keptStop = stop;
+        keptFor = startedFor;
+        startedFor = null;
+    }
+
+    private static void dropKept() {
+        Runnable stop = keptStop;
+        keptStop = null;
+        keptFor = null;
+        if (stop != null) {
+            stop.run();
+        }
+    }
+
+    private static Map<String, Object> wanted(Minecraft game) {
+        Map<String, Long> synced = Synced.current();
+        if (synced == null || game.m_91090_() || game.f_91073_ == null || game.f_91074_ == null) {
+            return null;
+        }
+        Map<String, Object> all = new HashMap<>(synced);
+        all.put("server", game.m_91089_() == null ? "" : game.m_91089_().f_105363_);
+        all.put("operator items", game.f_91066_.m_257871_().m_231551_());
+        all.put("features", game.f_91073_.m_246046_());
+        all.put("language", game.m_91102_().m_264236_());
+        return all;
+    }
+
     public static void begin(Runnable start) {
         Minecraft game = Minecraft.m_91087_();
+        Map<String, Object> wanted = wanted(game);
+        if (keptStop != null) {
+            if (wanted != null && wanted.equals(keptFor)) {
+                keptStop = null;
+                keptFor = null;
+                startedFor = wanted;
+                RegistryUtil.setRegistryAccess(game.f_91073_.m_9598_());
+                LogManager.getLogger("terminalhelper").info("Same recipes as before, JEI stays");
+                return;
+            }
+            if (wanted != null) {
+                Map<String, Object> before = keptFor;
+                LogManager.getLogger("terminalhelper").info("JEI is prepared anew, different: {}",
+                        wanted.keySet().stream().filter(k -> !wanted.get(k).equals(before.get(k))).toList());
+            }
+            dropKept();
+        }
+        startedFor = wanted;
         if (!ENABLED || worker != null || !game.m_18695_() || game.m_91265_() != null) {
             start.run();
             return;
@@ -139,6 +215,7 @@ public final class JeiStart {
             LogManager.getLogger("terminalhelper").info("JEI was ready {} ms after joining",
                     (System.nanoTime() - begun) / MILLI);
             if (startError != null) {
+                startedFor = null;
                 throw JeiStart.<RuntimeException>sneaky(startError);
             }
         }
