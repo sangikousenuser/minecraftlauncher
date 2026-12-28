@@ -577,6 +577,13 @@
           "side": "client"
         },
         {
+          "name": "terminalhelper-1.0.0",
+          "src": "files/mods/terminalhelper-1.0.0.jar",
+          "required": false,
+          "enabledByDefault": true,
+          "side": "client"
+        },
+        {
           "name": "ApotheoticAdditionsV2.2.2",
           "url": "https://mediafilez.forgecdn.net/files/6393/313/ApotheoticAdditionsV2.2.2.jar"
         },

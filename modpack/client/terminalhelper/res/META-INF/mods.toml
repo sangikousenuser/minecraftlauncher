@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="terminalhelper"
+version="1.0.0"
+displayName="Terminal Helper"
+displayTest="IGNORE_ALL_VERSION"
+description='''
+Tom's Simple Storage crafting terminals: go back to the previous recipe after crafting an ingredient, and open the
+wireless terminal from JEI when a recipe does not fit in the inventory's 2x2 grid.
+Less stutter in the terminal, and much shorter joining: JEI gets ready in small pieces while you already play. Client only.
+'''
+
+[[dependencies.terminalhelper]]
+modId="toms_storage"
+mandatory=true
+versionRange="[1.7.1,1.8)"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.terminalhelper]]
+modId="jei"
+mandatory=true
+versionRange="[15.20,16)"
+ordering="AFTER"
+side="CLIENT"

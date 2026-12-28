@@ -1,0 +1,6 @@
+{
+  "terminalhelper.back": "前の配置に戻す: %s",
+  "terminalhelper.more": "さらに前に %s 件",
+  "terminalhelper.opens_terminal": "2x2に入らないので、ワイヤレス端末を開いて並べます",
+  "terminalhelper.jei_loading": "JEIを準備中…"
+}
