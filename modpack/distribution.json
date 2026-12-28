@@ -1702,6 +1702,20 @@
           }
         },
         {
+          "id": "modpack.main-forge:terminalhelper:f9e336b5",
+          "name": "terminalhelper-1.0.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 36508,
+            "MD5": "f9e336b5d2ae8e49389c9f902531bfbe",
+            "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/mods/terminalhelper-1.0.0.jar"
+          },
+          "required": {
+            "value": false,
+            "def": true
+          }
+        },
+        {
           "id": "modpack.main-forge:apotheoticadditions:9300c0f2",
           "name": "ApotheoticAdditionsV2.2.2",
           "type": "ForgeMod",

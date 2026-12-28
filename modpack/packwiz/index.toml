@@ -646,6 +646,11 @@ hash = "62834b548d45e88bc4b50ceb74890bfbafcfc562f894df0be1d4aae99e5dd096"
 metafile = true
 
 [[files]]
+file = "mods/terminalhelper-1.0.0.pw.toml"
+hash = "459e81c1b548a3bb6a28bee2ec9baf93ae7115640b1bbe564ffd6f6c581ec30c"
+metafile = true
+
+[[files]]
 file = "mods/ticex-mc1.20.1-0.7.1-all.pw.toml"
 hash = "8b110f95694faa8a8aa6f5589f9d6cbc3da5a7f3b9af8f97785da3bddbc39592"
 metafile = true
