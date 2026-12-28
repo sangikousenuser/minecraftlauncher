@@ -1650,13 +1650,13 @@
           }
         },
         {
-          "id": "modpack.main-forge:spelllimit:565537e6",
-          "name": "spelllimit-1.7.0",
+          "id": "modpack.main-forge:spelllimit:2d9275f6",
+          "name": "spelllimit-1.8.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 90326,
-            "MD5": "565537e658451bd7005575c795ab02b0",
-            "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/mods/spelllimit-1.7.0.jar"
+            "size": 96803,
+            "MD5": "2d9275f6092c640d2367b55e417d2a46",
+            "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/mods/spelllimit-1.8.0.jar"
           }
         },
         {
