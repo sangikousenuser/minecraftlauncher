@@ -1702,13 +1702,13 @@
           }
         },
         {
-          "id": "modpack.main-forge:terminalhelper:27c7d997",
-          "name": "terminalhelper-1.1.0",
+          "id": "modpack.main-forge:terminalhelper:09bded21",
+          "name": "terminalhelper-1.1.1",
           "type": "ForgeMod",
           "artifact": {
-            "size": 43545,
-            "MD5": "27c7d9978ecc496425590ccb725ddd82",
-            "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/mods/terminalhelper-1.1.0.jar"
+            "size": 43593,
+            "MD5": "09bded218c3cddfca00c3b5af91a68b8",
+            "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/mods/terminalhelper-1.1.1.jar"
           },
           "required": {
             "value": false,
