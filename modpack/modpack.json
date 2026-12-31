@@ -577,8 +577,8 @@
           "side": "client"
         },
         {
-          "name": "terminalhelper-1.1.0",
-          "src": "files/mods/terminalhelper-1.1.0.jar",
+          "name": "terminalhelper-1.1.1",
+          "src": "files/mods/terminalhelper-1.1.1.jar",
           "required": false,
           "enabledByDefault": true,
           "side": "client"

@@ -31,6 +31,8 @@ public final class JeiStart {
             "Registering recipes/tconstruct:jei_plugin",
             "Registering recipes/hyperdaimc:jei",
             "Registering Runtime/jei:forge_gui");
+    /** The plugin that, at the end of its part, lets JEI draw on the screens. */
+    private static final String SCREENS = "jei:forge_gui";
     private static final boolean KEEP = !Boolean.getBoolean("terminalhelper.jeiAnew");
     private static final boolean DEBUG = Boolean.getBoolean("terminalhelper.debug");
     private static final long MILLI = 1_000_000L;
@@ -239,12 +241,16 @@ public final class JeiStart {
             return;
         }
         if (phase.equals("Sending Runtime")) {
-            // From here on JEI's screens are active although JEI is not complete, so no frame may come in between.
             noPause = true;
         }
         pause();
         if (LONG_CALLS.contains(phase + '/' + plugin)) {
             part.run();
+            if (plugin.equals(SCREENS)) {
+                // From here on JEI draws on the screens although JEI is not complete, which ends the game if a recipe
+                // is bookmarked. So all that is left has to be done before the next frame.
+                noPause = true;
+            }
             return;
         }
         errand = DEBUG ? timed(phase + '/' + plugin, part) : part;

@@ -4,7 +4,7 @@ license="MIT"
 
 [[mods]]
 modId="terminalhelper"
-version="1.1.0"
+version="1.1.1"
 displayName="Terminal Helper"
 displayTest="IGNORE_ALL_VERSION"
 description='''
