@@ -3,6 +3,7 @@ package jp.taro.terminalhelper;
 import com.tom.storagemod.gui.CraftingTerminalScreen;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
+import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.components.events.GuiEventListener;
 import net.minecraft.client.gui.screens.TitleScreen;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
@@ -17,11 +18,13 @@ public final class ClientEvents {
     private ClientEvents() {
     }
 
+    public static Button backButton(CraftingTerminalScreen screen) {
+        return new BackButton(screen);
+    }
+
     @SubscribeEvent
     public static void onScreen(ScreenEvent.Init.Post event) {
-        if (event.getScreen() instanceof CraftingTerminalScreen screen) {
-            event.addListener(new BackButton(screen));
-        } else if (event.getScreen() instanceof TitleScreen && ModList.get().isLoaded("jeresources")) {
+        if (event.getScreen() instanceof TitleScreen && ModList.get().isLoaded("jeresources")) {
             LootPreload.start();
         }
     }

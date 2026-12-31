@@ -10,6 +10,7 @@ public final class TerminalHelper {
     public TerminalHelper() {
         if (FMLEnvironment.dist.isClient()) {
             MinecraftForge.EVENT_BUS.register(ClientEvents.class);
+            MinecraftForge.EVENT_BUS.register(HistoryList.class);
         }
     }
 }
