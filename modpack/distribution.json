@@ -1702,17 +1702,41 @@
           }
         },
         {
-          "id": "modpack.main-forge:terminalhelper:09bded21",
-          "name": "terminalhelper-1.1.1",
+          "id": "modpack.main-forge:terminalhelper:1aa6e318",
+          "name": "terminalhelper-1.2.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 43593,
-            "MD5": "09bded218c3cddfca00c3b5af91a68b8",
-            "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/mods/terminalhelper-1.1.1.jar"
+            "size": 59476,
+            "MD5": "1aa6e3184dcee9e4e9baa4c009a05f83",
+            "url": "https://raw.githubusercontent.com/sangikousenuser/minecraftlauncher/main/modpack/files/mods/terminalhelper-1.2.0.jar"
           },
           "required": {
             "value": false,
             "def": true
+          }
+        },
+        {
+          "id": "modpack.main-forge:controlling-forge:dc94fc03",
+          "name": "Controlling-forge-1.20.1-12.0.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 115280,
+            "MD5": "dc94fc03e516d96aad393b26910c81ad",
+            "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/LH6Bi6Am/Controlling-forge-1.20.1-12.0.2.jar"
+          },
+          "required": {
+            "value": false,
+            "def": true
+          }
+        },
+        {
+          "id": "modpack.main-forge:searchables-forge:68fb3fa7",
+          "name": "Searchables-forge-1.20.1-1.0.3",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 77732,
+            "MD5": "68fb3fa702de7e10194c5b8a3d25b5b0",
+            "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/PM9yAW1G/Searchables-forge-1.20.1-1.0.3.jar"
           }
         },
         {

@@ -1,0 +1,8 @@
+name = "Searchables-forge-1.20.1-1.0.3"
+filename = "Searchables-forge-1.20.1-1.0.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/fuuu3xnx/versions/PM9yAW1G/Searchables-forge-1.20.1-1.0.3.jar"
+hash-format = "md5"
+hash = "68fb3fa702de7e10194c5b8a3d25b5b0"

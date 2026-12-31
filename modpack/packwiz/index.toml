@@ -151,6 +151,11 @@ hash = "536723336aa1c119d97d92113047f3eb3809d1ed7ca8e7d31f36a0ff8316ef69"
 metafile = true
 
 [[files]]
+file = "mods/controlling-forge-1.20.1-12.0.2.pw.toml"
+hash = "1c42b57328052a5817bffe07a2e22342bcd6a988e1e515e080488c54c96e441f"
+metafile = true
+
+[[files]]
 file = "mods/corpse-forge-1.20.1-1.0.23.pw.toml"
 hash = "cca025f99a85bae3cd89eedb0ac7d62567d716ac2db025ceb7468f390da91bbc"
 metafile = true
@@ -546,6 +551,11 @@ hash = "9378091c85b417e815f6250147dd235c3efd5541c8ad4de3e82b4bf097739f69"
 metafile = true
 
 [[files]]
+file = "mods/searchables-forge-1.20.1-1.0.3.pw.toml"
+hash = "47c86faa7c6a39d14dd5cddfd97c79765e60f21a930706a6ecf795a3dcc2d9c7"
+metafile = true
+
+[[files]]
 file = "mods/sjap_resharpened-1.20.1-1.2.16.pw.toml"
 hash = "3a1154763df32f63249c2babcb3d3f1a5fd359303bb4585ba4186188da55762e"
 metafile = true
@@ -646,8 +656,8 @@ hash = "62834b548d45e88bc4b50ceb74890bfbafcfc562f894df0be1d4aae99e5dd096"
 metafile = true
 
 [[files]]
-file = "mods/terminalhelper-1.1.1.pw.toml"
-hash = "d23562fe2b73d75b7521390e727554ca37c7ef2401f72aacd3b64e4d6ad4188c"
+file = "mods/terminalhelper-1.2.0.pw.toml"
+hash = "febdc4ec17081b43486e47fe85ef3125a730a9c26c0e60d2e278c835195613db"
 metafile = true
 
 [[files]]
